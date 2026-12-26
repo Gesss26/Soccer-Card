@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calcio a Carte - TV</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #0a0a15;
+  }
+  /* Il gioco gira in una finestra virtuale fissa, poi viene scalato */
+  #gioco {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    border: 0;
+    transform-origin: center center;
+  }
+</style>
+</head>
+<body>
+
+<iframe id="gioco" src="index.html" allow="fullscreen" allowfullscreen></iframe>
+
+<script>
+  // Dimensioni della "finestra PC" virtuale
+  var LARGHEZZA = 1600;
+  var ALTEZZA = 900;
+  // 1 = tutto schermo; 0.95 lascia un piccolo bordo se la TV taglia i lati
+  var MARGINE = 0.96;
+
+  var gioco = document.getElementById('gioco');
+  gioco.style.width = LARGHEZZA + 'px';
+  gioco.style.height = ALTEZZA + 'px';
+
+  function adatta() {
+    var scala = Math.min(window.innerWidth / LARGHEZZA,
+                         window.innerHeight / ALTEZZA) * MARGINE;
+    gioco.style.transform = 'translate(-50%, -50%) scale(' + scala + ')';
+  }
+
+  window.addEventListener('resize', adatta);
+  document.addEventListener('fullscreenchange', adatta);
+  adatta();
+</script>
+</body>
+</html>

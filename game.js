@@ -288,7 +288,7 @@ async function caricaDaGitHub() {
     var dati = r.contenuto;
     if (dati.ammonizioni && dati.ammonizioni.squadre) { ammonizioni = dati.ammonizioni; salvaAmmonizioniInLocalStorage(); }
     if (dati.campionato) localStorage.setItem('seriea2027_v1', JSON.stringify(dati.campionato));
-    if (dati.partitaInCorso) localStorage.setItem('calcio_carte_partita_in_corso_v2', JSON.stringify(dati.partitaInCorso));
+    if (dati.partitaInCorso) { window._bloccaSalvataggio = true; localStorage.setItem('calcio_carte_partita_in_corso_v2', JSON.stringify(dati.partitaInCorso)); setTimeout(function() { location.reload(); }, 800); }
     return true;
   } catch(e) { return false; }
 }
@@ -312,6 +312,8 @@ function èSqualificato(sqId, nome) { var g = getGiocatoreAmmonizioni(sqId, nome
 function esportaCampionato() {
   var dati = { versione: 1, data: new Date().toISOString(), campionato: null, ammonizioni: ammonizioni };
   try { var c = localStorage.getItem('seriea2027_v1'); if (c) dati.campionato = JSON.parse(c); } catch(e){}
+  salvaPartita();
+  try { var p = localStorage.getItem(CHIAVE_SALVATAGGIO); if (p) dati.partitaInCorso = JSON.parse(p); } catch(e){}
   var nomeFile = 'calcio_carte_salvataggio_' + new Date().toISOString().slice(0,10) + '.json';
   var blob = new Blob([JSON.stringify(dati, null, 2)], {type:'application/json'});
   var url = URL.createObjectURL(blob);
@@ -328,6 +330,7 @@ function importaCampionato(file) {
       if (!dati || typeof dati !== 'object') { alert('File non valido'); return; }
       if (dati.ammonizioni && dati.ammonizioni.squadre) { ammonizioni = dati.ammonizioni; salvaAmmonizioniInLocalStorage(); }
       if (dati.campionato) localStorage.setItem('seriea2027_v1', JSON.stringify(dati.campionato));
+      if (dati.partitaInCorso) { window._bloccaSalvataggio = true; localStorage.setItem(CHIAVE_SALVATAGGIO, JSON.stringify(dati.partitaInCorso)); }
       alert('✅ Importato! Ricaricamento...');
       setTimeout(function() { location.href = 'index.html'; }, 800);
     } catch(err) { alert('Errore: ' + err.message); }
@@ -400,6 +403,7 @@ function serializzaStato() {
   };
 }
 function salvaPartita() {
+  if (window._bloccaSalvataggio) return;
   if (!stato.giocatori || !stato.giocatori.tu || stato.giocatori.tu.length === 0) return;
   if (stato.partitaFinita) { try { localStorage.removeItem(CHIAVE_SALVATAGGIO); } catch(e){} return; }
   try { localStorage.setItem(CHIAVE_SALVATAGGIO, JSON.stringify(serializzaStato())); } catch(e) {}

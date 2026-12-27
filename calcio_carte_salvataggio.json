@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:20:16.361Z",
+  "data": "2026-12-27T10:20:23.063Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3786,7 +3786,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366812353,
+    "timestamp": 1798366819060,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3806,16 +3806,16 @@
       }
     },
     "tempo": 1,
-    "mano": 19,
+    "mano": 20,
     "maxMani": 23,
     "punteggio": {
       "tu": 1,
       "cpu": 0
     },
-    "zonaPalla": 1,
-    "possessore": "tu",
-    "giocatorePalla": "tu_10",
-    "metaContesa": "inf",
+    "zonaPalla": 4,
+    "possessore": "cpu",
+    "giocatorePalla": "cpu_7",
+    "metaContesa": "sup",
     "mazzi": {
       "tu": [
         {
@@ -5725,6 +5725,22 @@
       {
         "msg": "⚽ GOOOAL! Kolo Muani batte il portiere!",
         "classe": "goal"
+      },
+      {
+        "msg": "⚽ GOAL di Kolo Muani al 36'!",
+        "classe": "goal"
+      },
+      {
+        "msg": "🎙️ Kolo Muani esulta! TU 1-0 CPU.",
+        "classe": "goal"
+      },
+      {
+        "msg": "🎙️ Calcio d'inizio! CPU batte dal centro con Fitz-Jim.",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Fitz-Jim serve Braganca in Z4.",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -5736,6 +5752,6 @@
         "entrante": "Fortini"
       }
     ],
-    "secondiTrascorsi": 303
+    "secondiTrascorsi": 310
   }
 }

@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:19:29.092Z",
+  "data": "2026-12-27T10:19:42.568Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3786,7 +3786,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366765089,
+    "timestamp": 1798366778564,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3806,16 +3806,16 @@
       }
     },
     "tempo": 1,
-    "mano": 16,
+    "mano": 17,
     "maxMani": 23,
     "punteggio": {
       "tu": 0,
       "cpu": 0
     },
-    "zonaPalla": 4,
+    "zonaPalla": 3,
     "possessore": "tu",
-    "giocatorePalla": "tu_3",
-    "metaContesa": "sup",
+    "giocatorePalla": "tu_6",
+    "metaContesa": "inf",
     "mazzi": {
       "tu": [
         {
@@ -4003,18 +4003,6 @@
           "seme": "bandierina",
           "valore": 13,
           "label": "K"
-        },
-        {
-          "id": "c5",
-          "seme": "palla",
-          "valore": 9,
-          "label": "9"
-        },
-        {
-          "id": "c24",
-          "seme": "coppa",
-          "valore": 3,
-          "label": "3"
         }
       ],
       "cpu": [
@@ -4197,18 +4185,6 @@
           "seme": "coppa",
           "valore": 3,
           "label": "3"
-        },
-        {
-          "id": "c3",
-          "seme": "palla",
-          "valore": 11,
-          "label": "J"
-        },
-        {
-          "id": "c2",
-          "seme": "palla",
-          "valore": 12,
-          "label": "Q"
         }
       ]
     },
@@ -4309,6 +4285,12 @@
           "seme": "bandierina",
           "valore": 11,
           "label": "J"
+        },
+        {
+          "id": "c14",
+          "seme": "coppa",
+          "valore": 13,
+          "label": "K"
         }
       ],
       "cpu": [
@@ -4413,6 +4395,12 @@
           "seme": "bandierina",
           "valore": 10,
           "label": "10"
+        },
+        {
+          "id": "c22",
+          "seme": "coppa",
+          "valore": 5,
+          "label": "5"
         }
       ]
     },
@@ -4439,25 +4427,25 @@
           "label": "4"
         },
         {
-          "id": "c14",
-          "seme": "coppa",
-          "valore": 13,
-          "label": "K"
-        },
-        {
           "id": "c2",
           "seme": "palla",
           "valore": 12,
           "label": "Q"
+        },
+        {
+          "id": "c24",
+          "seme": "coppa",
+          "valore": 3,
+          "label": "3"
+        },
+        {
+          "id": "c5",
+          "seme": "palla",
+          "valore": 9,
+          "label": "9"
         }
       ],
       "cpu": [
-        {
-          "id": "c22",
-          "seme": "coppa",
-          "valore": 5,
-          "label": "5"
-        },
         {
           "id": "c38",
           "seme": "guantone",
@@ -4469,6 +4457,18 @@
           "seme": "palla",
           "valore": 3,
           "label": "3"
+        },
+        {
+          "id": "c2",
+          "seme": "palla",
+          "valore": 12,
+          "label": "Q"
+        },
+        {
+          "id": "c3",
+          "seme": "palla",
+          "valore": 11,
+          "label": "J"
         }
       ]
     },
@@ -4522,7 +4522,7 @@
           "zona": 2,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 7,
+          "stamina": 6,
           "staminaMax": 10,
           "falli": 1,
           "falliArea": 0,
@@ -4734,7 +4734,7 @@
           "zona": 4,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 7,
+          "stamina": 6,
           "staminaMax": 10,
           "falli": 1,
           "falliArea": 0,
@@ -5016,7 +5016,7 @@
       "cpu": []
     },
     "streak": {
-      "tu": 1,
+      "tu": 2,
       "cpu": 0
     },
     "statistiche": {
@@ -5028,8 +5028,8 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 2,
-        "contese": 9,
-        "vinte": 13,
+        "contese": 11,
+        "vinte": 14,
         "falli": 2,
         "ammonizioni": 0,
         "espulsioni": 0,
@@ -5617,6 +5617,34 @@
       {
         "msg": "🎙️ Kalulu serve Lucumì in Z4.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z4 superiore: Lucumì (TU) contro Braganca (CPU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Lucumì gioca K🏆 e impone il seme guida: Coppa",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Braganca risponde con 5🏆",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Lucumì K🏆 vs Braganca 5🏆 → vince Lucumì (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Lucumì vince il contrasto in Z4 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Lucumì serve McKennie in Z3.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Z3 inferiore: McKennie (TU) contro Fitz-Jim (CPU).",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -5628,6 +5656,6 @@
         "entrante": "Fortini"
       }
     ],
-    "secondiTrascorsi": 256
+    "secondiTrascorsi": 270
   }
 }

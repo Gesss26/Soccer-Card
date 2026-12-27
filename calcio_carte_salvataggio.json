@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:01:28.665Z",
+  "data": "2026-12-27T10:01:36.616Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3704,7 +3704,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365684664,
+    "timestamp": 1798365692606,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -4433,18 +4433,18 @@
           "nome": "Bremer"
         },
         {
-          "id": "tu_3",
+          "id": "tu_pan_1_sost",
           "squadra": "tu",
           "zona": 2,
-          "ruolo": "CEN",
+          "ruolo": "DIF",
           "portiere": false,
-          "stamina": 5,
+          "stamina": 10,
           "staminaMax": 10,
-          "falli": 2,
+          "falli": 0,
           "falliArea": 0,
           "ammonito": false,
           "espulso": false,
-          "nome": "Lucumì"
+          "nome": "Gatti"
         },
         {
           "id": "tu_4",
@@ -4728,7 +4728,7 @@
           "falli": 0,
           "ammonito": false,
           "espulso": false,
-          "entrato": false,
+          "entrato": true,
           "sostituito": false,
           "nome": "Gatti"
         },
@@ -4801,6 +4801,21 @@
           "entrato": false,
           "sostituito": false,
           "nome": "Alajbegovic"
+        },
+        {
+          "id": "tu_3_usc",
+          "squadra": "tu",
+          "ruolo": "CEN",
+          "portiere": false,
+          "stamina": 5,
+          "staminaMax": 10,
+          "falli": 2,
+          "falliArea": 0,
+          "ammonito": false,
+          "espulso": false,
+          "entrato": true,
+          "sostituito": true,
+          "nome": "Lucumì"
         }
       ],
       "cpu": [
@@ -4931,7 +4946,7 @@
         "falli": 4,
         "ammonizioni": 0,
         "espulsioni": 0,
-        "sostituzioni": 0,
+        "sostituzioni": 1,
         "bonusGuadagnati": 4,
         "bonusUsati": 3,
         "marcatori": [
@@ -5827,7 +5842,15 @@
         "classe": ""
       }
     ],
-    "cambi": [],
-    "secondiTrascorsi": 405
+    "cambi": [
+      {
+        "squadra": "tu",
+        "uscente": "Lucumì",
+        "staminaUscente": 5,
+        "cartelliniUscente": "·",
+        "entrante": "Gatti"
+      }
+    ],
+    "secondiTrascorsi": 412
   }
 }

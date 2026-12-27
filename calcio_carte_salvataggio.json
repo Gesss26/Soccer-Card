@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:59:42.409Z",
+  "data": "2026-12-27T10:59:55.942Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -753,7 +753,7 @@
             "squalificato": false
           },
           "Kalulu": {
-            "gialli": 3,
+            "gialli": 4,
             "squalificato": false
           },
           "Gatti": {
@@ -3855,7 +3855,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369178408,
+    "timestamp": 1798369191940,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -4074,12 +4074,6 @@
           "seme": "palla",
           "valore": 10,
           "label": "10"
-        },
-        {
-          "id": "c45",
-          "seme": "bandierina",
-          "valore": 8,
-          "label": "8"
         }
       ],
       "cpu": [
@@ -4268,12 +4262,6 @@
           "seme": "bandierina",
           "valore": 3,
           "label": "3"
-        },
-        {
-          "id": "c29",
-          "seme": "guantone",
-          "valore": 11,
-          "label": "J"
         }
       ]
     },
@@ -4380,6 +4368,12 @@
           "seme": "palla",
           "valore": 5,
           "label": "5"
+        },
+        {
+          "id": "c45",
+          "seme": "bandierina",
+          "valore": 8,
+          "label": "8"
         }
       ],
       "cpu": [
@@ -4484,6 +4478,12 @@
           "seme": "palla",
           "valore": 13,
           "label": "K"
+        },
+        {
+          "id": "c29",
+          "seme": "guantone",
+          "valore": 11,
+          "label": "J"
         }
       ]
     },
@@ -4497,7 +4497,6 @@
       "gol-super",
       "contrasto-sicuro",
       "parata-super",
-      "gol-super",
       "gol-super"
     ],
     "mani": {
@@ -4550,7 +4549,7 @@
           "zona": 0,
           "ruolo": "POR",
           "portiere": true,
-          "stamina": 7,
+          "stamina": 6,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4564,11 +4563,11 @@
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 6,
+          "stamina": 4,
           "staminaMax": 10,
-          "falli": 2,
-          "falliArea": 1,
-          "ammonito": false,
+          "falli": 4,
+          "falliArea": 2,
+          "ammonito": true,
           "espulso": false,
           "nome": "Kalulu"
         },
@@ -4832,7 +4831,7 @@
           "zona": 5,
           "ruolo": "ATT",
           "portiere": false,
-          "stamina": 7,
+          "stamina": 6,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -5073,7 +5072,7 @@
     },
     "streak": {
       "tu": 0,
-      "cpu": 2
+      "cpu": 0
     },
     "statistiche": {
       "tu": {
@@ -5086,8 +5085,8 @@
         "rigori": 0,
         "contese": 8,
         "vinte": 8,
-        "falli": 3,
-        "ammonizioni": 0,
+        "falli": 4,
+        "ammonizioni": 1,
         "espulsioni": 0,
         "sostituzioni": 0,
         "bonusGuadagnati": 2,
@@ -5096,20 +5095,20 @@
       },
       "cpu": {
         "gol": 0,
-        "tiri": 3,
+        "tiri": 4,
         "parate": 2,
         "angoli": 0,
         "pali": 1,
         "fuori": 0,
-        "rigori": 1,
-        "contese": 9,
-        "vinte": 9,
+        "rigori": 2,
+        "contese": 10,
+        "vinte": 10,
         "falli": 3,
         "ammonizioni": 0,
         "espulsioni": 0,
         "sostituzioni": 0,
-        "bonusGuadagnati": 2,
-        "bonusUsati": 1,
+        "bonusGuadagnati": 3,
+        "bonusUsati": 2,
         "marcatori": []
       }
     },
@@ -5669,9 +5668,49 @@
       {
         "msg": "🎙️ Pierotti serve Geubbels in Z1.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z1 superiore: Geubbels (CPU) contro Kalulu (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Geubbels gioca J🧤 → seme guida: Guantone",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Kalulu risponde con 8🚩 — FALLO!",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Geubbels J🧤 vs Kalulu 8🚩 → vince Geubbels (Attaccante col seme guida)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🟨 Fallo di Kalulu (4 falli totali, 2 in area)",
+        "classe": "parata"
+      },
+      {
+        "msg": "🟨 AMMONIZIONE per Kalulu (3 falli totali)",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Geubbels vince il contrasto in Z1 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "⚽ RIGORE per fallo del difensore in area!",
+        "classe": "goal"
+      },
+      {
+        "msg": "🧤 Vicario si prepara al tiro (stamina 6/10)",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Geubbels va al tiro SU RIGORE!",
+        "classe": "highlight"
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 271
+    "secondiTrascorsi": 285
   }
 }

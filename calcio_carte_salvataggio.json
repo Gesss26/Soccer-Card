@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T11:04:55.939Z",
+  "data": "2026-12-27T11:05:06.577Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3859,7 +3859,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369491930,
+    "timestamp": 1798369502577,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3887,9 +3887,9 @@
       "tu": 2,
       "cpu": 2
     },
-    "zonaPalla": 5,
-    "possessore": "cpu",
-    "giocatorePalla": "cpu_9",
+    "zonaPalla": 3,
+    "possessore": "tu",
+    "giocatorePalla": "tu_5",
     "metaContesa": "sup",
     "mazzi": {
       "tu": [
@@ -5137,7 +5137,7 @@
       "tu": {
         "gol": 2,
         "tiri": 5,
-        "parate": 2,
+        "parate": 3,
         "angoli": 0,
         "pali": 0,
         "fuori": 0,
@@ -6457,6 +6457,18 @@
       {
         "msg": "🎙️ Geubbels va al tiro!",
         "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Portiere sceglie gruppo 2 → settori 2,3,5,6.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Tiro di Geubbels: 2 + 5 + 7 = 14 → 5 (casella 5).",
+        "classe": ""
+      },
+      {
+        "msg": "🧤 PARATA! Il portiere ferma Geubbels.",
+        "classe": "parata"
       }
     ],
     "cambi": [
@@ -6489,6 +6501,6 @@
         "entrante": "Siebert"
       }
     ],
-    "secondiTrascorsi": 585
+    "secondiTrascorsi": 595
   }
 }

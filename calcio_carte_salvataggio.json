@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:03:13.663Z",
+  "data": "2026-12-27T10:03:32.018Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3712,7 +3712,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365789659,
+    "timestamp": 1798365808016,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3732,15 +3732,15 @@
       }
     },
     "tempo": 2,
-    "mano": 10,
+    "mano": 11,
     "maxMani": 23,
     "punteggio": {
-      "tu": 2,
+      "tu": 3,
       "cpu": 1
     },
-    "zonaPalla": 1,
-    "possessore": "tu",
-    "giocatorePalla": "tu_9",
+    "zonaPalla": 4,
+    "possessore": "cpu",
+    "giocatorePalla": "cpu_7",
     "metaContesa": "sup",
     "mazzi": {
       "tu": [
@@ -4558,7 +4558,7 @@
           "zona": 0,
           "ruolo": "POR",
           "portiere": true,
-          "stamina": 8,
+          "stamina": 7,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4970,13 +4970,13 @@
     },
     "statistiche": {
       "tu": {
-        "gol": 2,
-        "tiri": 5,
+        "gol": 3,
+        "tiri": 6,
         "parate": 0,
         "angoli": 0,
         "pali": 0,
         "fuori": 1,
-        "rigori": 3,
+        "rigori": 4,
         "contese": 17,
         "vinte": 22,
         "falli": 4,
@@ -4993,6 +4993,10 @@
           {
             "nome": "Kolo Muani",
             "minuto": 57
+          },
+          {
+            "nome": "Woltemade",
+            "minuto": 63
           }
         ]
       },
@@ -6088,6 +6092,46 @@
       {
         "msg": "⚽ RIGORE per fallo del difensore in area!",
         "classe": "goal"
+      },
+      {
+        "msg": "🧤 Butez si prepara al tiro (stamina 7/10)",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Woltemade va al tiro SU RIGORE!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Portiere tira 1 → settori 1,2,4,5.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Portiere sceglie gruppo 1 → settori 1,2,4,5.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Tiro di Woltemade: dado 7 (casella 7).",
+        "classe": ""
+      },
+      {
+        "msg": "⚽ GOOOAL! Woltemade batte il portiere!",
+        "classe": "goal"
+      },
+      {
+        "msg": "⚽ GOAL di Woltemade al 63'!",
+        "classe": "goal"
+      },
+      {
+        "msg": "🎙️ Woltemade esulta! TU 3-1 CPU.",
+        "classe": "goal"
+      },
+      {
+        "msg": "🎙️ Calcio d'inizio! CPU batte dal centro con Perrone.",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Perrone serve Diao in Z4.",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -6113,6 +6157,6 @@
         "entrante": "Kempf"
       }
     ],
-    "secondiTrascorsi": 510
+    "secondiTrascorsi": 528
   }
 }

@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:59:19.336Z",
+  "data": "2026-12-27T10:59:30.865Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3855,7 +3855,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369155335,
+    "timestamp": 1798369166862,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3877,15 +3877,15 @@
       }
     },
     "tempo": 1,
-    "mano": 16,
+    "mano": 17,
     "maxMani": 23,
     "punteggio": {
       "tu": 0,
       "cpu": 0
     },
-    "zonaPalla": 3,
+    "zonaPalla": 2,
     "possessore": "cpu",
-    "giocatorePalla": "cpu_6",
+    "giocatorePalla": "cpu_8",
     "metaContesa": "inf",
     "mazzi": {
       "tu": [
@@ -4086,12 +4086,6 @@
           "seme": "palla",
           "valore": 5,
           "label": "5"
-        },
-        {
-          "id": "c35",
-          "seme": "guantone",
-          "valore": 5,
-          "label": "5"
         }
       ],
       "cpu": [
@@ -4292,12 +4286,6 @@
           "seme": "bandierina",
           "valore": 4,
           "label": "4"
-        },
-        {
-          "id": "c26",
-          "seme": "guantone",
-          "valore": 14,
-          "label": "A"
         }
       ]
     },
@@ -4392,6 +4380,12 @@
           "seme": "guantone",
           "valore": 9,
           "label": "9"
+        },
+        {
+          "id": "c35",
+          "seme": "guantone",
+          "valore": 5,
+          "label": "5"
         }
       ],
       "cpu": [
@@ -4484,6 +4478,12 @@
           "seme": "guantone",
           "valore": 3,
           "label": "3"
+        },
+        {
+          "id": "c26",
+          "seme": "guantone",
+          "valore": 14,
+          "label": "A"
         }
       ]
     },
@@ -4634,7 +4634,7 @@
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 7,
+          "stamina": 6,
           "staminaMax": 10,
           "falli": 1,
           "falliArea": 0,
@@ -4790,7 +4790,7 @@
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 8,
+          "stamina": 7,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -5073,7 +5073,7 @@
     },
     "streak": {
       "tu": 0,
-      "cpu": 0
+      "cpu": 1
     },
     "statistiche": {
       "tu": {
@@ -5102,8 +5102,8 @@
         "pali": 1,
         "fuori": 0,
         "rigori": 1,
-        "contese": 7,
-        "vinte": 7,
+        "contese": 8,
+        "vinte": 8,
         "falli": 3,
         "ammonizioni": 0,
         "espulsioni": 0,
@@ -5621,9 +5621,33 @@
       {
         "msg": "🧤 PARATA! Il portiere ferma Kolo Muani.",
         "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Z3 inferiore: Ngom (CPU) contro McKennie (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Ngom gioca A🧤 → seme guida: Guantone",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ McKennie risponde con 5🧤",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Ngom A🧤 vs McKennie 5🧤 → vince Ngom (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Ngom vince il contrasto in Z3 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Ngom serve Pierotti in Z2.",
+        "classe": ""
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 248
+    "secondiTrascorsi": 259
   }
 }

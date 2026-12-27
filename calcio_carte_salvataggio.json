@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:05:02.570Z",
+  "data": "2026-12-27T10:05:16.450Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3712,7 +3712,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365898568,
+    "timestamp": 1798365912446,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3732,16 +3732,16 @@
       }
     },
     "tempo": 2,
-    "mano": 16,
+    "mano": 17,
     "maxMani": 23,
     "punteggio": {
       "tu": 3,
       "cpu": 1
     },
-    "zonaPalla": 2,
+    "zonaPalla": 1,
     "possessore": "tu",
-    "giocatorePalla": "tu_7",
-    "metaContesa": "sup",
+    "giocatorePalla": "tu_10",
+    "metaContesa": "inf",
     "mazzi": {
       "tu": [
         {
@@ -3809,12 +3809,6 @@
           "seme": "guantone",
           "valore": 3,
           "label": "3"
-        },
-        {
-          "id": "c39",
-          "seme": "bandierina",
-          "valore": 14,
-          "label": "A"
         }
       ],
       "cpu": [
@@ -3883,12 +3877,6 @@
           "seme": "coppa",
           "valore": 12,
           "label": "Q"
-        },
-        {
-          "id": "c31",
-          "seme": "guantone",
-          "valore": 9,
-          "label": "9"
         }
       ]
     },
@@ -4115,6 +4103,12 @@
           "seme": "bandierina",
           "valore": 12,
           "label": "Q"
+        },
+        {
+          "id": "c27",
+          "seme": "guantone",
+          "valore": 13,
+          "label": "K"
         }
       ],
       "cpu": [
@@ -4339,6 +4333,12 @@
           "seme": "bandierina",
           "valore": 8,
           "label": "8"
+        },
+        {
+          "id": "c31",
+          "seme": "guantone",
+          "valore": 9,
+          "label": "9"
         }
       ]
     },
@@ -4366,10 +4366,10 @@
           "label": "6"
         },
         {
-          "id": "c27",
-          "seme": "guantone",
-          "valore": 13,
-          "label": "K"
+          "id": "c39",
+          "seme": "bandierina",
+          "valore": 14,
+          "label": "A"
         }
       ],
       "cpu": [
@@ -4499,7 +4499,7 @@
           "zona": 4,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 8,
+          "stamina": 7,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4599,7 +4599,7 @@
           "zona": 2,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 7,
+          "stamina": 6,
           "staminaMax": 10,
           "falli": 1,
           "falliArea": 0,
@@ -4966,7 +4966,7 @@
       "cpu": []
     },
     "streak": {
-      "tu": 1,
+      "tu": 2,
       "cpu": 0
     },
     "statistiche": {
@@ -4978,8 +4978,8 @@
         "pali": 0,
         "fuori": 1,
         "rigori": 4,
-        "contese": 20,
-        "vinte": 26,
+        "contese": 21,
+        "vinte": 27,
         "falli": 5,
         "ammonizioni": 0,
         "espulsioni": 0,
@@ -6325,6 +6325,30 @@
       {
         "msg": "🎙️ Douglas Luiz serve Conceiçao in Z2.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z2 superiore: Conceiçao (TU) contro Yan Couto (CPU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Conceiçao gioca K🧤 e impone il seme guida: Guantone",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Yan Couto risponde con 9🧤",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Conceiçao K🧤 vs Yan Couto 9🧤 → vince Conceiçao (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Conceiçao vince il contrasto in Z2 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Conceiçao serve Kolo Muani in Z1.",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -6350,6 +6374,6 @@
         "entrante": "Kempf"
       }
     ],
-    "secondiTrascorsi": 618
+    "secondiTrascorsi": 632
   }
 }

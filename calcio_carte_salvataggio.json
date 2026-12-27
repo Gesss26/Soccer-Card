@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:59:55.942Z",
+  "data": "2026-12-27T11:00:02.762Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3855,7 +3855,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369191940,
+    "timestamp": 1798369198762,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3881,7 +3881,7 @@
     "maxMani": 23,
     "punteggio": {
       "tu": 0,
-      "cpu": 0
+      "cpu": 1
     },
     "zonaPalla": 1,
     "possessore": "cpu",
@@ -5094,7 +5094,7 @@
         "marcatori": []
       },
       "cpu": {
-        "gol": 0,
+        "gol": 1,
         "tiri": 4,
         "parate": 2,
         "angoli": 0,
@@ -5109,7 +5109,12 @@
         "sostituzioni": 0,
         "bonusGuadagnati": 3,
         "bonusUsati": 2,
-        "marcatori": []
+        "marcatori": [
+          {
+            "nome": "Geubbels",
+            "minuto": 34
+          }
+        ]
       }
     },
     "logCompleto": [
@@ -5708,9 +5713,17 @@
       {
         "msg": "🎙️ Geubbels va al tiro SU RIGORE!",
         "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Tiro di Geubbels: 3 + 2 + 4 = 9 → 9 (casella 9).",
+        "classe": ""
+      },
+      {
+        "msg": "⚽ GOOOAL! Geubbels batte il portiere!",
+        "classe": "goal"
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 285
+    "secondiTrascorsi": 291
   }
 }

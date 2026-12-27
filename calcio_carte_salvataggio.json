@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:19:57.566Z",
+  "data": "2026-12-27T10:20:02.037Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3786,7 +3786,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366793562,
+    "timestamp": 1798366798034,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3806,7 +3806,7 @@
       }
     },
     "tempo": 1,
-    "mano": 18,
+    "mano": 19,
     "maxMani": 23,
     "punteggio": {
       "tu": 0,
@@ -4407,6 +4407,12 @@
           "seme": "palla",
           "valore": 12,
           "label": "Q"
+        },
+        {
+          "id": "c3",
+          "seme": "palla",
+          "valore": 11,
+          "label": "J"
         }
       ]
     },
@@ -4456,12 +4462,6 @@
           "seme": "palla",
           "valore": 3,
           "label": "3"
-        },
-        {
-          "id": "c3",
-          "seme": "palla",
-          "valore": 11,
-          "label": "J"
         },
         {
           "id": "c24",
@@ -4619,7 +4619,7 @@
           "zona": 5,
           "ruolo": "ATT",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4663,7 +4663,7 @@
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -5015,7 +5015,7 @@
       "cpu": []
     },
     "streak": {
-      "tu": 0,
+      "tu": 1,
       "cpu": 0
     },
     "statistiche": {
@@ -5028,7 +5028,7 @@
         "fuori": 0,
         "rigori": 2,
         "contese": 12,
-        "vinte": 15,
+        "vinte": 16,
         "falli": 2,
         "ammonizioni": 0,
         "espulsioni": 0,
@@ -5680,6 +5680,18 @@
       {
         "msg": "🎙️ Kolo Muani gioca Q⚽ e impone il seme guida: Palla",
         "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Comert risponde con J⚽",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Kolo Muani Q⚽ vs Comert J⚽ → vince Kolo Muani (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Kolo Muani vince il contrasto in Z1 e avanza!",
+        "classe": "highlight"
       }
     ],
     "cambi": [
@@ -5691,6 +5703,6 @@
         "entrante": "Fortini"
       }
     ],
-    "secondiTrascorsi": 285
+    "secondiTrascorsi": 289
   }
 }

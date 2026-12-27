@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:04:29.287Z",
+  "data": "2026-12-27T10:04:36.327Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3712,7 +3712,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365865286,
+    "timestamp": 1798365872326,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3732,7 +3732,7 @@
       }
     },
     "tempo": 2,
-    "mano": 14,
+    "mano": 15,
     "maxMani": 23,
     "punteggio": {
       "tu": 3,
@@ -3821,12 +3821,6 @@
           "seme": "guantone",
           "valore": 13,
           "label": "K"
-        },
-        {
-          "id": "c41",
-          "seme": "bandierina",
-          "valore": 12,
-          "label": "Q"
         }
       ],
       "cpu": [
@@ -3907,12 +3901,6 @@
           "seme": "bandierina",
           "valore": 3,
           "label": "3"
-        },
-        {
-          "id": "c9",
-          "seme": "palla",
-          "valore": 5,
-          "label": "5"
         }
       ]
     },
@@ -4127,6 +4115,12 @@
           "seme": "palla",
           "valore": 10,
           "label": "10"
+        },
+        {
+          "id": "c7",
+          "seme": "palla",
+          "valore": 7,
+          "label": "7"
         }
       ],
       "cpu": [
@@ -4339,6 +4333,12 @@
           "seme": "palla",
           "valore": 2,
           "label": "2"
+        },
+        {
+          "id": "c9",
+          "seme": "palla",
+          "valore": 5,
+          "label": "5"
         }
       ]
     },
@@ -4349,8 +4349,7 @@
       "gol-super",
       "parata-super",
       "tiro-fuori-area",
-      "tiro-fuori-area",
-      "parata-super"
+      "tiro-fuori-area"
     ],
     "mani": {
       "tu": [
@@ -4367,10 +4366,10 @@
           "label": "6"
         },
         {
-          "id": "c7",
-          "seme": "palla",
-          "valore": 7,
-          "label": "7"
+          "id": "c41",
+          "seme": "bandierina",
+          "valore": 12,
+          "label": "Q"
         }
       ],
       "cpu": [
@@ -4542,7 +4541,7 @@
           "zona": 5,
           "ruolo": "ATT",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4586,7 +4585,7 @@
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4961,11 +4960,13 @@
     "invertiCoppie": true,
     "tuECasa": true,
     "bonus": {
-      "tu": [],
+      "tu": [
+        "parata-super"
+      ],
       "cpu": []
     },
     "streak": {
-      "tu": 2,
+      "tu": 0,
       "cpu": 0
     },
     "statistiche": {
@@ -4977,13 +4978,13 @@
         "pali": 0,
         "fuori": 1,
         "rigori": 4,
-        "contese": 19,
-        "vinte": 24,
+        "contese": 20,
+        "vinte": 25,
         "falli": 5,
         "ammonizioni": 0,
         "espulsioni": 0,
         "sostituzioni": 1,
-        "bonusGuadagnati": 6,
+        "bonusGuadagnati": 7,
         "bonusUsati": 5,
         "marcatori": [
           {
@@ -6252,6 +6253,26 @@
       {
         "msg": "🎙️ Yildiz serve Kolo Muani in Z1.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z1 inferiore: Kolo Muani (TU) contro Kaiki (CPU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Kolo Muani gioca 7⚽ e impone il seme guida: Palla",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Kaiki risponde con 5⚽",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Kolo Muani 7⚽ vs Kaiki 5⚽ → vince Kolo Muani (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Kolo Muani vince il contrasto in Z1 e avanza!",
+        "classe": "highlight"
       }
     ],
     "cambi": [
@@ -6277,6 +6298,6 @@
         "entrante": "Kempf"
       }
     ],
-    "secondiTrascorsi": 585
+    "secondiTrascorsi": 592
   }
 }

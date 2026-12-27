@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:21:16.262Z",
+  "data": "2026-12-27T10:21:22.773Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3786,7 +3786,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366872258,
+    "timestamp": 1798366878768,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3806,16 +3806,16 @@
       }
     },
     "tempo": 2,
-    "mano": 1,
+    "mano": 2,
     "maxMani": 23,
     "punteggio": {
       "tu": 1,
       "cpu": 0
     },
     "zonaPalla": 2,
-    "possessore": "tu",
-    "giocatorePalla": "tu_8",
-    "metaContesa": "inf",
+    "possessore": "cpu",
+    "giocatorePalla": "cpu_pan_3_sost",
+    "metaContesa": "sup",
     "mazzi": {
       "tu": [
         {
@@ -5872,6 +5872,14 @@
       {
         "msg": "⏸️ FINE PRIMO TEMPO. Risultato: 1-0",
         "classe": "goal"
+      },
+      {
+        "msg": "🎙️ Calcio d'inizio! CPU batte dal centro con Fitz-Jim.",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Fitz-Jim serve Gineitis in Z2.",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -5890,6 +5898,6 @@
         "entrante": "Gineitis"
       }
     ],
-    "secondiTrascorsi": 363
+    "secondiTrascorsi": 370
   }
 }

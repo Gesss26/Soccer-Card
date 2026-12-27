@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T11:07:02.992Z",
+  "data": "2026-12-27T11:07:10.933Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3859,7 +3859,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369618991,
+    "timestamp": 1798369626925,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3881,7 +3881,7 @@
       }
     },
     "tempo": 2,
-    "mano": 23,
+    "mano": 24,
     "maxMani": 23,
     "punteggio": {
       "tu": 2,
@@ -3898,12 +3898,6 @@
           "seme": "bandierina",
           "valore": 10,
           "label": "10"
-        },
-        {
-          "id": "c50",
-          "seme": "bandierina",
-          "valore": 3,
-          "label": "3"
         }
       ],
       "cpu": [
@@ -3912,12 +3906,6 @@
           "seme": "palla",
           "valore": 10,
           "label": "10"
-        },
-        {
-          "id": "c10",
-          "seme": "palla",
-          "valore": 4,
-          "label": "4"
         }
       ]
     },
@@ -4497,8 +4485,7 @@
       "contrasto-sicuro",
       "tiro-fuori-area",
       "contrasto-sicuro",
-      "tiro-fuori-area",
-      "gol-super"
+      "tiro-fuori-area"
     ],
     "mani": {
       "tu": [
@@ -4519,6 +4506,12 @@
           "seme": "guantone",
           "valore": 11,
           "label": "J"
+        },
+        {
+          "id": "c50",
+          "seme": "bandierina",
+          "valore": 3,
+          "label": "3"
         }
       ],
       "cpu": [
@@ -4539,6 +4532,12 @@
           "seme": "coppa",
           "valore": 7,
           "label": "7"
+        },
+        {
+          "id": "c10",
+          "seme": "palla",
+          "valore": 4,
+          "label": "4"
         }
       ]
     },
@@ -4676,7 +4675,7 @@
           "zona": 5,
           "ruolo": "ATT",
           "portiere": false,
-          "stamina": 7,
+          "stamina": 6,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4706,7 +4705,7 @@
           "zona": 0,
           "ruolo": "POR",
           "portiere": true,
-          "stamina": 6,
+          "stamina": 5,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4720,7 +4719,7 @@
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -5126,30 +5125,30 @@
     "bonus": {
       "tu": [
         "parata-super",
-        "contrasto-sicuro"
+        "gol-super"
       ],
       "cpu": []
     },
     "streak": {
-      "tu": 1,
+      "tu": 0,
       "cpu": 0
     },
     "statistiche": {
       "tu": {
         "gol": 2,
-        "tiri": 6,
+        "tiri": 7,
         "parate": 3,
         "angoli": 0,
         "pali": 0,
         "fuori": 0,
         "rigori": 3,
-        "contese": 23,
-        "vinte": 24,
+        "contese": 24,
+        "vinte": 25,
         "falli": 10,
         "ammonizioni": 1,
         "espulsioni": 0,
         "sostituzioni": 2,
-        "bonusGuadagnati": 5,
+        "bonusGuadagnati": 6,
         "bonusUsati": 3,
         "marcatori": [
           {
@@ -6754,6 +6753,22 @@
       {
         "msg": "🎙️ Nico Gonzalez serve Woltemade in Z1.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z1 superiore: Woltemade (TU) contro Siebert (CPU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Woltemade vince il contrasto in Z1 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🧤 Falcone si prepara al tiro (stamina 5/10)",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Woltemade va al tiro!",
+        "classe": "highlight"
       }
     ],
     "cambi": [
@@ -6786,6 +6801,6 @@
         "entrante": "Siebert"
       }
     ],
-    "secondiTrascorsi": 712
+    "secondiTrascorsi": 720
   }
 }

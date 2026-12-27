@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:02:16.176Z",
+  "data": "2026-12-27T10:02:23.601Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -305,6 +305,10 @@
             "squalificato": false
           },
           "Braunöder": {
+            "gialli": 1,
+            "squalificato": false
+          },
+          "Ramon": {
             "gialli": 1,
             "squalificato": false
           }
@@ -3704,7 +3708,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365732172,
+    "timestamp": 1798365739597,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3861,12 +3865,6 @@
           "seme": "bandierina",
           "valore": 11,
           "label": "J"
-        },
-        {
-          "id": "c24",
-          "seme": "coppa",
-          "valore": 3,
-          "label": "3"
         }
       ],
       "cpu": [
@@ -3995,12 +3993,6 @@
           "seme": "palla",
           "valore": 3,
           "label": "3"
-        },
-        {
-          "id": "c8",
-          "seme": "palla",
-          "valore": 6,
-          "label": "6"
         }
       ]
     },
@@ -4167,6 +4159,12 @@
           "seme": "guantone",
           "valore": 4,
           "label": "4"
+        },
+        {
+          "id": "c38",
+          "seme": "guantone",
+          "valore": 2,
+          "label": "2"
         }
       ],
       "cpu": [
@@ -4331,6 +4329,12 @@
           "seme": "palla",
           "valore": 13,
           "label": "K"
+        },
+        {
+          "id": "c8",
+          "seme": "palla",
+          "valore": 6,
+          "label": "6"
         }
       ]
     },
@@ -4348,12 +4352,6 @@
     "mani": {
       "tu": [
         {
-          "id": "c38",
-          "seme": "guantone",
-          "valore": 2,
-          "label": "2"
-        },
-        {
           "id": "c45",
           "seme": "bandierina",
           "valore": 8,
@@ -4364,6 +4362,12 @@
           "seme": "bandierina",
           "valore": 9,
           "label": "9"
+        },
+        {
+          "id": "c24",
+          "seme": "coppa",
+          "valore": 3,
+          "label": "3"
         }
       ],
       "cpu": [
@@ -4579,11 +4583,11 @@
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
-          "falli": 2,
-          "falliArea": 1,
-          "ammonito": false,
+          "falli": 4,
+          "falliArea": 2,
+          "ammonito": true,
           "espulso": false,
           "nome": "Ramon"
         },
@@ -4942,7 +4946,7 @@
         "pali": 0,
         "fuori": 1,
         "rigori": 2,
-        "contese": 14,
+        "contese": 15,
         "vinte": 18,
         "falli": 4,
         "ammonizioni": 0,
@@ -4967,8 +4971,8 @@
         "rigori": 0,
         "contese": 13,
         "vinte": 9,
-        "falli": 8,
-        "ammonizioni": 0,
+        "falli": 9,
+        "ammonizioni": 1,
         "espulsioni": 0,
         "sostituzioni": 0,
         "bonusGuadagnati": 1,
@@ -5893,6 +5897,30 @@
       {
         "msg": "🎙️ Yildiz serve Kolo Muani in Z1.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z1 inferiore: Kolo Muani (TU) contro Ramon (CPU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Kolo Muani gioca 2🧤 e impone il seme guida: Guantone",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Ramon risponde con 6⚽ — FALLO!",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Kolo Muani 2🧤 vs Ramon 6⚽ → vince Kolo Muani (Attaccante col seme guida)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🟨 Fallo di Ramon (4 falli totali, 2 in area)",
+        "classe": "parata"
+      },
+      {
+        "msg": "🟨 AMMONIZIONE per Ramon (3 falli totali)",
+        "classe": "parata"
       }
     ],
     "cambi": [
@@ -5904,6 +5932,6 @@
         "entrante": "Gatti"
       }
     ],
-    "secondiTrascorsi": 452
+    "secondiTrascorsi": 459
   }
 }

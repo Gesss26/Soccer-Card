@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T11:06:51.664Z",
+  "data": "2026-12-27T11:07:02.992Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3859,7 +3859,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369607663,
+    "timestamp": 1798369618991,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3881,16 +3881,16 @@
       }
     },
     "tempo": 2,
-    "mano": 22,
+    "mano": 23,
     "maxMani": 23,
     "punteggio": {
       "tu": 2,
       "cpu": 2
     },
-    "zonaPalla": 2,
+    "zonaPalla": 1,
     "possessore": "tu",
-    "giocatorePalla": "tu_pan_5_sost",
-    "metaContesa": "inf",
+    "giocatorePalla": "tu_9",
+    "metaContesa": "sup",
     "mazzi": {
       "tu": [
         {
@@ -3904,12 +3904,6 @@
           "seme": "bandierina",
           "valore": 3,
           "label": "3"
-        },
-        {
-          "id": "c29",
-          "seme": "guantone",
-          "valore": 11,
-          "label": "J"
         }
       ],
       "cpu": [
@@ -3924,12 +3918,6 @@
           "seme": "palla",
           "valore": 4,
           "label": "4"
-        },
-        {
-          "id": "c8",
-          "seme": "palla",
-          "valore": 6,
-          "label": "6"
         }
       ]
     },
@@ -4210,6 +4198,12 @@
           "seme": "palla",
           "valore": 8,
           "label": "8"
+        },
+        {
+          "id": "c7",
+          "seme": "palla",
+          "valore": 7,
+          "label": "7"
         }
       ],
       "cpu": [
@@ -4488,6 +4482,12 @@
           "seme": "bandierina",
           "valore": 8,
           "label": "8"
+        },
+        {
+          "id": "c8",
+          "seme": "palla",
+          "valore": 6,
+          "label": "6"
         }
       ]
     },
@@ -4503,12 +4503,6 @@
     "mani": {
       "tu": [
         {
-          "id": "c7",
-          "seme": "palla",
-          "valore": 7,
-          "label": "7"
-        },
-        {
           "id": "c47",
           "seme": "bandierina",
           "valore": 6,
@@ -4519,6 +4513,12 @@
           "seme": "palla",
           "valore": 6,
           "label": "6"
+        },
+        {
+          "id": "c29",
+          "seme": "guantone",
+          "valore": 11,
+          "label": "J"
         }
       ],
       "cpu": [
@@ -4662,7 +4662,7 @@
           "zona": 4,
           "ruolo": "ATT",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4762,7 +4762,7 @@
           "zona": 2,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -5131,7 +5131,7 @@
       "cpu": []
     },
     "streak": {
-      "tu": 0,
+      "tu": 1,
       "cpu": 0
     },
     "statistiche": {
@@ -5143,8 +5143,8 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 3,
-        "contese": 22,
-        "vinte": 23,
+        "contese": 23,
+        "vinte": 24,
         "falli": 10,
         "ammonizioni": 1,
         "espulsioni": 0,
@@ -6730,6 +6730,30 @@
       {
         "msg": "🎙️ McKennie serve Nico Gonzalez in Z2.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z2 inferiore: Nico Gonzalez (TU) contro Berisha (CPU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Nico Gonzalez gioca 7⚽ e impone il seme guida: Palla",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Berisha risponde con 6⚽",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Nico Gonzalez 7⚽ vs Berisha 6⚽ → vince Nico Gonzalez (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Nico Gonzalez vince il contrasto in Z2 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Nico Gonzalez serve Woltemade in Z1.",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -6762,6 +6786,6 @@
         "entrante": "Siebert"
       }
     ],
-    "secondiTrascorsi": 700
+    "secondiTrascorsi": 712
   }
 }

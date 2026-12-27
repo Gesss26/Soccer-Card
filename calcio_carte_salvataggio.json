@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T11:01:25.928Z",
+  "data": "2026-12-27T11:01:30.983Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3855,7 +3855,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369281926,
+    "timestamp": 1798369286978,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3877,15 +3877,15 @@
       }
     },
     "tempo": 2,
-    "mano": 1,
+    "mano": 2,
     "maxMani": 23,
     "punteggio": {
       "tu": 0,
       "cpu": 1
     },
-    "zonaPalla": 3,
-    "possessore": "cpu",
-    "giocatorePalla": "cpu_5",
+    "zonaPalla": 2,
+    "possessore": "tu",
+    "giocatorePalla": "tu_7",
     "metaContesa": "sup",
     "mazzi": {
       "tu": [
@@ -5930,6 +5930,14 @@
       {
         "msg": "⏸️ FINE PRIMO TEMPO. Risultato: 0-1",
         "classe": "goal"
+      },
+      {
+        "msg": "🎙️ Calcio d'inizio! TU batte dal centro con McKennie.",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ McKennie serve Conceiçao in Z2.",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -5955,6 +5963,6 @@
         "entrante": "Berisha"
       }
     ],
-    "secondiTrascorsi": 375
+    "secondiTrascorsi": 380
   }
 }

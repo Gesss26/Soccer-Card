@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:25:58.921Z",
+  "data": "2026-12-27T10:26:08.335Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3790,7 +3790,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798367154917,
+    "timestamp": 1798367164333,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3810,7 +3810,7 @@
       }
     },
     "tempo": 2,
-    "mano": 19,
+    "mano": 20,
     "maxMani": 23,
     "punteggio": {
       "tu": 2,
@@ -3869,12 +3869,6 @@
           "seme": "guantone",
           "valore": 9,
           "label": "9"
-        },
-        {
-          "id": "c21",
-          "seme": "coppa",
-          "valore": 6,
-          "label": "6"
         }
       ],
       "cpu": [
@@ -3919,12 +3913,6 @@
           "seme": "palla",
           "valore": 10,
           "label": "10"
-        },
-        {
-          "id": "c0",
-          "seme": "palla",
-          "valore": 14,
-          "label": "A"
         }
       ]
     },
@@ -4169,6 +4157,12 @@
           "seme": "palla",
           "valore": 8,
           "label": "8"
+        },
+        {
+          "id": "c45",
+          "seme": "bandierina",
+          "valore": 8,
+          "label": "8"
         }
       ],
       "cpu": [
@@ -4417,6 +4411,12 @@
           "seme": "bandierina",
           "valore": 5,
           "label": "5"
+        },
+        {
+          "id": "c49",
+          "seme": "bandierina",
+          "valore": 4,
+          "label": "4"
         }
       ]
     },
@@ -4428,17 +4428,10 @@
       "gol-super",
       "passaggio-lungo",
       "contrasto-sicuro",
-      "tiro-fuori-area",
       "tiro-fuori-area"
     ],
     "mani": {
       "tu": [
-        {
-          "id": "c45",
-          "seme": "bandierina",
-          "valore": 8,
-          "label": "8"
-        },
         {
           "id": "c30",
           "seme": "guantone",
@@ -4450,6 +4443,12 @@
           "seme": "palla",
           "valore": 4,
           "label": "4"
+        },
+        {
+          "id": "c21",
+          "seme": "coppa",
+          "valore": 6,
+          "label": "6"
         }
       ],
       "cpu": [
@@ -4460,16 +4459,16 @@
           "label": "2"
         },
         {
-          "id": "c49",
-          "seme": "bandierina",
-          "valore": 4,
-          "label": "4"
-        },
-        {
           "id": "c37",
           "seme": "guantone",
           "valore": 3,
           "label": "3"
+        },
+        {
+          "id": "c0",
+          "seme": "palla",
+          "valore": 14,
+          "label": "A"
         }
       ]
     },
@@ -4621,7 +4620,7 @@
           "zona": 5,
           "ruolo": "ATT",
           "portiere": false,
-          "stamina": 8,
+          "stamina": 7,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4665,7 +4664,7 @@
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 7,
+          "stamina": 6,
           "staminaMax": 10,
           "falli": 2,
           "falliArea": 1,
@@ -5072,12 +5071,13 @@
     "bonus": {
       "tu": [
         "parata-super",
-        "parata-super"
+        "parata-super",
+        "tiro-fuori-area"
       ],
       "cpu": []
     },
     "streak": {
-      "tu": 2,
+      "tu": 0,
       "cpu": 0
     },
     "statistiche": {
@@ -5089,13 +5089,13 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 3,
-        "contese": 24,
-        "vinte": 31,
+        "contese": 25,
+        "vinte": 32,
         "falli": 3,
         "ammonizioni": 0,
         "espulsioni": 0,
         "sostituzioni": 2,
-        "bonusGuadagnati": 6,
+        "bonusGuadagnati": 7,
         "bonusUsati": 3,
         "marcatori": [
           {
@@ -6471,6 +6471,26 @@
       {
         "msg": "🎙️ Conceiçao serve Kolo Muani in Z5.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z5 inferiore: Kolo Muani (TU) contro Comert (CPU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Kolo Muani gioca 8🚩 e impone il seme guida: Bandierina",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Comert risponde con 4🚩",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Kolo Muani 8🚩 vs Comert 4🚩 → vince Kolo Muani (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Kolo Muani vince il contrasto in Z5 e avanza!",
+        "classe": "highlight"
       }
     ],
     "cambi": [
@@ -6510,6 +6530,6 @@
         "entrante": "Casadei"
       }
     ],
-    "secondiTrascorsi": 646
+    "secondiTrascorsi": 655
   }
 }

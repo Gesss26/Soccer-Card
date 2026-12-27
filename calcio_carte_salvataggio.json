@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T09:57:54.950Z",
+  "data": "2026-12-27T09:58:02.273Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3704,7 +3704,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365470946,
+    "timestamp": 1798365478270,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3724,7 +3724,7 @@
       }
     },
     "tempo": 1,
-    "mano": 14,
+    "mano": 15,
     "maxMani": 23,
     "punteggio": {
       "tu": 0,
@@ -3951,12 +3951,6 @@
           "seme": "palla",
           "valore": 3,
           "label": "3"
-        },
-        {
-          "id": "c8",
-          "seme": "palla",
-          "valore": 6,
-          "label": "6"
         }
       ],
       "cpu": [
@@ -4175,12 +4169,6 @@
           "seme": "bandierina",
           "valore": 6,
           "label": "6"
-        },
-        {
-          "id": "c34",
-          "seme": "guantone",
-          "valore": 6,
-          "label": "6"
         }
       ]
     },
@@ -4257,6 +4245,12 @@
           "seme": "bandierina",
           "valore": 7,
           "label": "7"
+        },
+        {
+          "id": "c33",
+          "seme": "guantone",
+          "valore": 7,
+          "label": "7"
         }
       ],
       "cpu": [
@@ -4331,6 +4325,12 @@
           "seme": "guantone",
           "valore": 14,
           "label": "A"
+        },
+        {
+          "id": "c34",
+          "seme": "guantone",
+          "valore": 6,
+          "label": "6"
         }
       ]
     },
@@ -4364,10 +4364,10 @@
           "label": "J"
         },
         {
-          "id": "c33",
-          "seme": "guantone",
-          "valore": 7,
-          "label": "7"
+          "id": "c8",
+          "seme": "palla",
+          "valore": 6,
+          "label": "6"
         }
       ],
       "cpu": [
@@ -4469,7 +4469,7 @@
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4625,7 +4625,7 @@
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 8,
+          "stamina": 7,
           "staminaMax": 10,
           "falli": 1,
           "falliArea": 0,
@@ -4917,7 +4917,7 @@
       "cpu": []
     },
     "streak": {
-      "tu": 1,
+      "tu": 2,
       "cpu": 0
     },
     "statistiche": {
@@ -4930,7 +4930,7 @@
         "fuori": 0,
         "rigori": 1,
         "contese": 6,
-        "vinte": 6,
+        "vinte": 7,
         "falli": 3,
         "ammonizioni": 0,
         "espulsioni": 0,
@@ -4947,7 +4947,7 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 0,
-        "contese": 6,
+        "contese": 7,
         "vinte": 6,
         "falli": 4,
         "ammonizioni": 0,
@@ -5395,9 +5395,29 @@
       {
         "msg": "🧤 PARATA! Il portiere ferma Yildiz.",
         "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Z3 superiore: Da Cunha (CPU) contro Douglas Luiz (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Da Cunha gioca 6🧤 → seme guida: Guantone",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Douglas Luiz risponde con 7🧤",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Da Cunha 6🧤 vs Douglas Luiz 7🧤 → vince Douglas Luiz (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Douglas Luiz vince il contrasto in Z3 e RUBA PALLA!",
+        "classe": "highlight"
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 195
+    "secondiTrascorsi": 202
   }
 }

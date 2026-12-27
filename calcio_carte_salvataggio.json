@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:20:42.567Z",
+  "data": "2026-12-27T10:20:47.103Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3786,7 +3786,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366838563,
+    "timestamp": 1798366843100,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -5785,6 +5785,14 @@
       {
         "msg": "🎙️ Kalulu vince il contrasto in Z5 e RUBA PALLA!",
         "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ SCIVOLATA DI Kalulu AI DANNI DI Vlasic!",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Kalulu serve Lucumì in Z4.",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -5796,6 +5804,6 @@
         "entrante": "Fortini"
       }
     ],
-    "secondiTrascorsi": 330
+    "secondiTrascorsi": 334
   }
 }

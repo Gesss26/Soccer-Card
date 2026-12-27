@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:23:14.432Z",
+  "data": "2026-12-27T10:23:27.572Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3786,7 +3786,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366990427,
+    "timestamp": 1798367003568,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3919,12 +3919,6 @@
           "seme": "palla",
           "valore": 8,
           "label": "8"
-        },
-        {
-          "id": "c32",
-          "seme": "guantone",
-          "valore": 8,
-          "label": "8"
         }
       ],
       "cpu": [
@@ -4023,12 +4017,6 @@
           "seme": "bandierina",
           "valore": 9,
           "label": "9"
-        },
-        {
-          "id": "c49",
-          "seme": "bandierina",
-          "valore": 4,
-          "label": "4"
         }
       ]
     },
@@ -4447,6 +4435,12 @@
           "seme": "bandierina",
           "valore": 3,
           "label": "3"
+        },
+        {
+          "id": "c32",
+          "seme": "guantone",
+          "valore": 8,
+          "label": "8"
         }
       ],
       "cpu": [
@@ -4467,6 +4461,12 @@
           "seme": "coppa",
           "valore": 2,
           "label": "2"
+        },
+        {
+          "id": "c49",
+          "seme": "bandierina",
+          "valore": 4,
+          "label": "4"
         }
       ]
     },
@@ -5041,7 +5041,7 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 3,
-        "contese": 18,
+        "contese": 19,
         "vinte": 25,
         "falli": 3,
         "ammonizioni": 0,
@@ -6111,6 +6111,10 @@
       {
         "msg": "🎙️ Celik serve Douglas Luiz in Z3.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z3 superiore: Douglas Luiz (TU) contro Mandragora (CPU).",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -6129,6 +6133,6 @@
         "entrante": "Gineitis"
       }
     ],
-    "secondiTrascorsi": 481
+    "secondiTrascorsi": 495
   }
 }

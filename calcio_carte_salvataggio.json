@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:19:47.106Z",
+  "data": "2026-12-27T10:19:52.584Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3786,7 +3786,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366783103,
+    "timestamp": 1798366788580,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3812,9 +3812,9 @@
       "tu": 0,
       "cpu": 0
     },
-    "zonaPalla": 3,
+    "zonaPalla": 1,
     "possessore": "tu",
-    "giocatorePalla": "tu_6",
+    "giocatorePalla": "tu_10",
     "metaContesa": "inf",
     "mazzi": {
       "tu": [
@@ -5010,8 +5010,7 @@
     "bonus": {
       "tu": [
         "parata-super",
-        "parata-super",
-        "passaggio-lungo"
+        "parata-super"
       ],
       "cpu": []
     },
@@ -5035,7 +5034,7 @@
         "espulsioni": 0,
         "sostituzioni": 0,
         "bonusGuadagnati": 4,
-        "bonusUsati": 0,
+        "bonusUsati": 1,
         "marcatori": []
       },
       "cpu": {
@@ -5669,6 +5668,10 @@
       {
         "msg": "🟨 Fallo del difensore fuori area — punizione (nessun rigore).",
         "classe": "parata"
+      },
+      {
+        "msg": "🎙️ McKennie serve Kolo Muani in Z1.",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -5680,6 +5683,6 @@
         "entrante": "Fortini"
       }
     ],
-    "secondiTrascorsi": 274
+    "secondiTrascorsi": 280
   }
 }

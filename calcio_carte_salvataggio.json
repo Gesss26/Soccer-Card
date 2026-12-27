@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:02:48.054Z",
+  "data": "2026-12-27T10:02:58.664Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3708,7 +3708,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365764052,
+    "timestamp": 1798365774661,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3734,9 +3734,9 @@
       "tu": 2,
       "cpu": 1
     },
-    "zonaPalla": 4,
-    "possessore": "cpu",
-    "giocatorePalla": "cpu_7",
+    "zonaPalla": 2,
+    "possessore": "tu",
+    "giocatorePalla": "tu_7",
     "metaContesa": "sup",
     "mazzi": {
       "tu": [
@@ -3853,12 +3853,6 @@
           "seme": "coppa",
           "valore": 6,
           "label": "6"
-        },
-        {
-          "id": "c35",
-          "seme": "guantone",
-          "valore": 5,
-          "label": "5"
         }
       ],
       "cpu": [
@@ -3975,12 +3969,6 @@
           "seme": "palla",
           "valore": 14,
           "label": "A"
-        },
-        {
-          "id": "c36",
-          "seme": "guantone",
-          "valore": 4,
-          "label": "4"
         }
       ]
     },
@@ -4159,6 +4147,12 @@
           "seme": "bandierina",
           "valore": 8,
           "label": "8"
+        },
+        {
+          "id": "c44",
+          "seme": "bandierina",
+          "valore": 9,
+          "label": "9"
         }
       ],
       "cpu": [
@@ -4351,12 +4345,6 @@
     "mani": {
       "tu": [
         {
-          "id": "c44",
-          "seme": "bandierina",
-          "valore": 9,
-          "label": "9"
-        },
-        {
           "id": "c24",
           "seme": "coppa",
           "valore": 3,
@@ -4367,6 +4355,12 @@
           "seme": "bandierina",
           "valore": 11,
           "label": "J"
+        },
+        {
+          "id": "c35",
+          "seme": "guantone",
+          "valore": 5,
+          "label": "5"
         }
       ],
       "cpu": [
@@ -4387,6 +4381,12 @@
           "seme": "palla",
           "valore": 3,
           "label": "3"
+        },
+        {
+          "id": "c36",
+          "seme": "guantone",
+          "valore": 4,
+          "label": "4"
         }
       ]
     },
@@ -4942,9 +4942,7 @@
     "invertiCoppie": true,
     "tuECasa": true,
     "bonus": {
-      "tu": [
-        "passaggio-lungo"
-      ],
+      "tu": [],
       "cpu": []
     },
     "streak": {
@@ -4960,14 +4958,14 @@
         "pali": 0,
         "fuori": 1,
         "rigori": 3,
-        "contese": 15,
+        "contese": 16,
         "vinte": 20,
         "falli": 4,
         "ammonizioni": 0,
         "espulsioni": 0,
         "sostituzioni": 1,
         "bonusGuadagnati": 6,
-        "bonusUsati": 4,
+        "bonusUsati": 5,
         "marcatori": [
           {
             "nome": "Kolo Muani",
@@ -6003,6 +6001,22 @@
       {
         "msg": "🎙️ Gatti vince il contrasto in Z4 e RUBA PALLA!",
         "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ SCIVOLATA DI Gatti AI DANNI DI Diao!",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Gatti serve Conceiçao in Z2.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Z2 superiore: Conceiçao (TU) contro Yan Couto (CPU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Conceiçao gioca 9🚩 e impone il seme guida: Bandierina",
+        "classe": "highlight"
       }
     ],
     "cambi": [
@@ -6021,6 +6035,6 @@
         "entrante": "Kaiki"
       }
     ],
-    "secondiTrascorsi": 484
+    "secondiTrascorsi": 495
   }
 }

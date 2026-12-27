@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:22:49.785Z",
+  "data": "2026-12-27T10:23:02.420Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3786,7 +3786,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366965781,
+    "timestamp": 1798366978416,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3806,15 +3806,15 @@
       }
     },
     "tempo": 2,
-    "mano": 7,
+    "mano": 8,
     "maxMani": 23,
     "punteggio": {
       "tu": 1,
       "cpu": 0
     },
-    "zonaPalla": 3,
+    "zonaPalla": 2,
     "possessore": "cpu",
-    "giocatorePalla": "cpu_6",
+    "giocatorePalla": "cpu_8",
     "metaContesa": "inf",
     "mazzi": {
       "tu": [
@@ -3931,12 +3931,6 @@
           "seme": "bandierina",
           "valore": 3,
           "label": "3"
-        },
-        {
-          "id": "c20",
-          "seme": "coppa",
-          "valore": 7,
-          "label": "7"
         }
       ],
       "cpu": [
@@ -4047,12 +4041,6 @@
           "seme": "coppa",
           "valore": 2,
           "label": "2"
-        },
-        {
-          "id": "c16",
-          "seme": "coppa",
-          "valore": 11,
-          "label": "J"
         }
       ]
     },
@@ -4231,6 +4219,12 @@
           "seme": "bandierina",
           "valore": 6,
           "label": "6"
+        },
+        {
+          "id": "c20",
+          "seme": "coppa",
+          "valore": 7,
+          "label": "7"
         }
       ],
       "cpu": [
@@ -4413,6 +4407,12 @@
           "seme": "coppa",
           "valore": 8,
           "label": "8"
+        },
+        {
+          "id": "c16",
+          "seme": "coppa",
+          "valore": 11,
+          "label": "J"
         }
       ]
     },
@@ -4562,7 +4562,7 @@
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 7,
+          "stamina": 6,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4718,7 +4718,7 @@
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 6,
+          "stamina": 5,
           "staminaMax": 10,
           "falli": 1,
           "falliArea": 0,
@@ -5029,8 +5029,8 @@
       "cpu": []
     },
     "streak": {
-      "tu": 2,
-      "cpu": 0
+      "tu": 0,
+      "cpu": 1
     },
     "statistiche": {
       "tu": {
@@ -5064,8 +5064,8 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 0,
-        "contese": 11,
-        "vinte": 5,
+        "contese": 12,
+        "vinte": 6,
         "falli": 7,
         "ammonizioni": 1,
         "espulsioni": 0,
@@ -6059,6 +6059,30 @@
       {
         "msg": "🧤 PARATA! Il portiere ferma Kolo Muani.",
         "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Z3 inferiore: Fitz-Jim (CPU) contro McKennie (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Fitz-Jim gioca J🏆 → seme guida: Coppa",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ McKennie risponde con 7🏆",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Fitz-Jim J🏆 vs McKennie 7🏆 → vince Fitz-Jim (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Fitz-Jim vince il contrasto in Z3 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Fitz-Jim serve Cacciamani in Z2.",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -6077,6 +6101,6 @@
         "entrante": "Gineitis"
       }
     ],
-    "secondiTrascorsi": 457
+    "secondiTrascorsi": 469
   }
 }

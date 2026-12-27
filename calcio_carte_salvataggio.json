@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T11:03:16.786Z",
+  "data": "2026-12-27T11:03:30.101Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3859,7 +3859,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369392783,
+    "timestamp": 1798369406082,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3887,10 +3887,10 @@
       "tu": 1,
       "cpu": 2
     },
-    "zonaPalla": 1,
-    "possessore": "tu",
-    "giocatorePalla": "tu_9",
-    "metaContesa": "sup",
+    "zonaPalla": 3,
+    "possessore": "cpu",
+    "giocatorePalla": "cpu_6",
+    "metaContesa": "inf",
     "mazzi": {
       "tu": [
         {
@@ -4679,7 +4679,7 @@
           "zona": 5,
           "ruolo": "ATT",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4709,7 +4709,7 @@
           "zona": 0,
           "ruolo": "POR",
           "portiere": true,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4718,18 +4718,18 @@
           "nome": "Falcone"
         },
         {
-          "id": "cpu_1",
+          "id": "cpu_pan_1_sost",
           "squadra": "cpu",
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 7,
+          "stamina": 10,
           "staminaMax": 10,
-          "falli": 4,
-          "falliArea": 2,
-          "ammonito": true,
+          "falli": 0,
+          "falliArea": 0,
+          "ammonito": false,
           "espulso": false,
-          "nome": "Gaspar"
+          "nome": "Siebert"
         },
         {
           "id": "cpu_2",
@@ -5015,7 +5015,7 @@
           "falli": 0,
           "ammonito": false,
           "espulso": false,
-          "entrato": false,
+          "entrato": true,
           "sostituito": false,
           "nome": "Siebert"
         },
@@ -5103,6 +5103,21 @@
           "entrato": true,
           "sostituito": true,
           "nome": "Gallo"
+        },
+        {
+          "id": "cpu_1_usc",
+          "squadra": "cpu",
+          "ruolo": "DIF",
+          "portiere": false,
+          "stamina": 6,
+          "staminaMax": 10,
+          "falli": 4,
+          "falliArea": 2,
+          "ammonito": true,
+          "espulso": false,
+          "entrato": true,
+          "sostituito": true,
+          "nome": "Gaspar"
         }
       ]
     },
@@ -5118,20 +5133,20 @@
       "cpu": []
     },
     "streak": {
-      "tu": 1,
+      "tu": 2,
       "cpu": 0
     },
     "statistiche": {
       "tu": {
         "gol": 1,
-        "tiri": 3,
+        "tiri": 4,
         "parate": 2,
         "angoli": 0,
         "pali": 0,
         "fuori": 0,
-        "rigori": 1,
+        "rigori": 2,
         "contese": 15,
-        "vinte": 13,
+        "vinte": 14,
         "falli": 6,
         "ammonizioni": 1,
         "espulsioni": 0,
@@ -5148,7 +5163,7 @@
       "cpu": {
         "gol": 2,
         "tiri": 5,
-        "parate": 2,
+        "parate": 3,
         "angoli": 0,
         "pali": 1,
         "fuori": 0,
@@ -5158,7 +5173,7 @@
         "falli": 6,
         "ammonizioni": 1,
         "espulsioni": 0,
-        "sostituzioni": 1,
+        "sostituzioni": 2,
         "bonusGuadagnati": 3,
         "bonusUsati": 3,
         "marcatori": [
@@ -6201,6 +6216,42 @@
       {
         "msg": "🟨 AMMONIZIONE per Gaspar (3 falli totali)",
         "classe": "parata"
+      },
+      {
+        "msg": "🔄 CAMBIO CPU: Gaspar (st 6) lascia il campo. Entra Siebert.",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Woltemade vince il contrasto in Z1 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "⚽ RIGORE per fallo del difensore in area!",
+        "classe": "goal"
+      },
+      {
+        "msg": "🧤 Falcone si prepara al tiro (stamina 8/10)",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Woltemade va al tiro SU RIGORE!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Portiere tira 2 → settori 2,3,5,6.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Portiere sceglie gruppo 2 → settori 2,3,5,6.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Tiro di Woltemade: 3 + 7 + 4 = 14 → 5 (casella 5).",
+        "classe": ""
+      },
+      {
+        "msg": "🧤 PARATA! Il portiere ferma Woltemade.",
+        "classe": "parata"
       }
     ],
     "cambi": [
@@ -6224,8 +6275,15 @@
         "staminaUscente": 3,
         "cartelliniUscente": "·",
         "entrante": "Berisha"
+      },
+      {
+        "squadra": "cpu",
+        "uscente": "Gaspar",
+        "staminaUscente": 6,
+        "cartelliniUscente": "🟨",
+        "entrante": "Siebert"
       }
     ],
-    "secondiTrascorsi": 485
+    "secondiTrascorsi": 499
   }
 }

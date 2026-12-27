@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:04:36.327Z",
+  "data": "2026-12-27T10:04:49.624Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3712,7 +3712,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365872326,
+    "timestamp": 1798365885620,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3738,10 +3738,10 @@
       "tu": 3,
       "cpu": 1
     },
-    "zonaPalla": 1,
-    "possessore": "tu",
-    "giocatorePalla": "tu_10",
-    "metaContesa": "inf",
+    "zonaPalla": 3,
+    "possessore": "cpu",
+    "giocatorePalla": "cpu_5",
+    "metaContesa": "sup",
     "mazzi": {
       "tu": [
         {
@@ -4557,7 +4557,7 @@
           "zona": 0,
           "ruolo": "POR",
           "portiere": true,
-          "stamina": 7,
+          "stamina": 6,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4972,7 +4972,7 @@
     "statistiche": {
       "tu": {
         "gol": 3,
-        "tiri": 6,
+        "tiri": 7,
         "parate": 1,
         "angoli": 0,
         "pali": 0,
@@ -5004,7 +5004,7 @@
       "cpu": {
         "gol": 1,
         "tiri": 2,
-        "parate": 2,
+        "parate": 3,
         "angoli": 0,
         "pali": 0,
         "fuori": 0,
@@ -6273,6 +6273,30 @@
       {
         "msg": "🎙️ Kolo Muani vince il contrasto in Z1 e avanza!",
         "classe": "highlight"
+      },
+      {
+        "msg": "🧤 Butez si prepara al tiro (stamina 6/10)",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Kolo Muani va al tiro!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Portiere tira 2 → settori 2,3,5,6.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Portiere sceglie gruppo 2 → settori 2,3,5,6.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Tiro di Kolo Muani: dado 5 (casella 5).",
+        "classe": ""
+      },
+      {
+        "msg": "🧤 PARATA! Il portiere ferma Kolo Muani.",
+        "classe": "parata"
       }
     ],
     "cambi": [
@@ -6298,6 +6322,6 @@
         "entrante": "Kempf"
       }
     ],
-    "secondiTrascorsi": 592
+    "secondiTrascorsi": 605
   }
 }

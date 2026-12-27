@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T11:00:14.856Z",
+  "data": "2026-12-27T11:00:25.936Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3855,7 +3855,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369210850,
+    "timestamp": 1798369221930,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -4656,18 +4656,18 @@
           "nome": "Conceiçao"
         },
         {
-          "id": "tu_8",
+          "id": "tu_pan_5_sost",
           "squadra": "tu",
           "zona": 4,
-          "ruolo": "CEN",
+          "ruolo": "ATT",
           "portiere": false,
-          "stamina": 5,
+          "stamina": 10,
           "staminaMax": 10,
-          "falli": 1,
+          "falli": 0,
           "falliArea": 0,
           "ammonito": false,
           "espulso": false,
-          "nome": "Yildiz"
+          "nome": "Nico Gonzalez"
         },
         {
           "id": "tu_9",
@@ -4937,7 +4937,7 @@
           "falli": 0,
           "ammonito": false,
           "espulso": false,
-          "entrato": false,
+          "entrato": true,
           "sostituito": false,
           "nome": "Nico Gonzalez"
         },
@@ -4969,6 +4969,21 @@
           "entrato": true,
           "sostituito": true,
           "nome": "Kalulu"
+        },
+        {
+          "id": "tu_8_usc",
+          "squadra": "tu",
+          "ruolo": "CEN",
+          "portiere": false,
+          "stamina": 5,
+          "staminaMax": 10,
+          "falli": 1,
+          "falliArea": 0,
+          "ammonito": false,
+          "espulso": false,
+          "entrato": true,
+          "sostituito": true,
+          "nome": "Yildiz"
         }
       ],
       "cpu": [
@@ -5103,7 +5118,7 @@
         "falli": 4,
         "ammonizioni": 1,
         "espulsioni": 0,
-        "sostituzioni": 1,
+        "sostituzioni": 2,
         "bonusGuadagnati": 2,
         "bonusUsati": 1,
         "marcatori": []
@@ -5765,8 +5780,15 @@
         "staminaUscente": 4,
         "cartelliniUscente": "🟨",
         "entrante": "Gatti"
+      },
+      {
+        "squadra": "tu",
+        "uscente": "Yildiz",
+        "staminaUscente": 5,
+        "cartelliniUscente": "·",
+        "entrante": "Nico Gonzalez"
       }
     ],
-    "secondiTrascorsi": 303
+    "secondiTrascorsi": 315
   }
 }

@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:00:12.001Z",
+  "data": "2026-12-27T10:00:25.981Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3704,7 +3704,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365607996,
+    "timestamp": 1798365621981,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3724,7 +3724,7 @@
       }
     },
     "tempo": 1,
-    "mano": 23,
+    "mano": 24,
     "maxMani": 23,
     "punteggio": {
       "tu": 1,
@@ -4197,6 +4197,18 @@
           "seme": "palla",
           "valore": 12,
           "label": "Q"
+        },
+        {
+          "id": "c5",
+          "seme": "palla",
+          "valore": 9,
+          "label": "9"
+        },
+        {
+          "id": "c12",
+          "seme": "palla",
+          "valore": 2,
+          "label": "2"
         }
       ],
       "cpu": [
@@ -4319,6 +4331,18 @@
           "seme": "coppa",
           "valore": 8,
           "label": "8"
+        },
+        {
+          "id": "c5",
+          "seme": "palla",
+          "valore": 9,
+          "label": "9"
+        },
+        {
+          "id": "c23",
+          "seme": "coppa",
+          "valore": 4,
+          "label": "4"
         }
       ]
     },
@@ -4332,23 +4356,10 @@
       "tiro-fuori-area",
       "parata-super",
       "passaggio-lungo",
-      "gol-super",
-      "passaggio-lungo"
+      "gol-super"
     ],
     "mani": {
       "tu": [
-        {
-          "id": "c5",
-          "seme": "palla",
-          "valore": 9,
-          "label": "9"
-        },
-        {
-          "id": "c12",
-          "seme": "palla",
-          "valore": 2,
-          "label": "2"
-        },
         {
           "id": "c19",
           "seme": "coppa",
@@ -4370,22 +4381,10 @@
           "label": "3"
         },
         {
-          "id": "c23",
-          "seme": "coppa",
-          "valore": 4,
-          "label": "4"
-        },
-        {
           "id": "c51",
           "seme": "bandierina",
           "valore": 2,
           "label": "2"
-        },
-        {
-          "id": "c5",
-          "seme": "palla",
-          "valore": 9,
-          "label": "9"
         }
       ]
     },
@@ -4439,7 +4438,7 @@
           "zona": 2,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 5,
+          "stamina": 4,
           "staminaMax": 10,
           "falli": 2,
           "falliArea": 0,
@@ -4651,9 +4650,9 @@
           "zona": 4,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 7,
+          "stamina": 5,
           "staminaMax": 10,
-          "falli": 0,
+          "falli": 1,
           "falliArea": 0,
           "ammonito": false,
           "espulso": false,
@@ -4911,11 +4910,13 @@
     "invertiCoppie": false,
     "tuECasa": true,
     "bonus": {
-      "tu": [],
+      "tu": [
+        "passaggio-lungo"
+      ],
       "cpu": []
     },
     "streak": {
-      "tu": 2,
+      "tu": 0,
       "cpu": 0
     },
     "statistiche": {
@@ -4928,12 +4929,12 @@
         "fuori": 1,
         "rigori": 2,
         "contese": 11,
-        "vinte": 13,
+        "vinte": 14,
         "falli": 4,
         "ammonizioni": 0,
         "espulsioni": 0,
         "sostituzioni": 0,
-        "bonusGuadagnati": 3,
+        "bonusGuadagnati": 4,
         "bonusUsati": 2,
         "marcatori": [
           {
@@ -4950,9 +4951,9 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 0,
-        "contese": 10,
+        "contese": 11,
         "vinte": 8,
-        "falli": 6,
+        "falli": 7,
         "ammonizioni": 0,
         "espulsioni": 0,
         "sostituzioni": 0,
@@ -5690,9 +5691,45 @@
       {
         "msg": "🎙️ Perrone serve Diao in Z2.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z2 superiore: Diao (CPU) contro Lucumì (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Diao gioca 9⚽ → seme guida: Palla",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Lucumì risponde con 9⚽",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Diao 9⚽ vs Lucumì 9⚽ → PAREGGIO (Carte di pari valore)",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Diao rigioca 4🏆 — FALLO!",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Lucumì risponde con 2⚽",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Diao 4🏆 vs Lucumì 2⚽ → vince Lucumì (Difensore col seme guida — FALLO ATTACCANTE)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🟨 Fallo di Diao (1 falli totali)",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Lucumì vince il contrasto in Z2 e RUBA PALLA!",
+        "classe": "highlight"
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 332
+    "secondiTrascorsi": 346
   }
 }

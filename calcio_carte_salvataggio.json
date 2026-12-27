@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:19:42.568Z",
+  "data": "2026-12-27T10:19:47.106Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3786,7 +3786,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366778564,
+    "timestamp": 1798366783103,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3806,7 +3806,7 @@
       }
     },
     "tempo": 1,
-    "mano": 17,
+    "mano": 18,
     "maxMani": 23,
     "punteggio": {
       "tu": 0,
@@ -4291,6 +4291,12 @@
           "seme": "coppa",
           "valore": 13,
           "label": "K"
+        },
+        {
+          "id": "c24",
+          "seme": "coppa",
+          "valore": 3,
+          "label": "3"
         }
       ],
       "cpu": [
@@ -4401,6 +4407,12 @@
           "seme": "coppa",
           "valore": 5,
           "label": "5"
+        },
+        {
+          "id": "c2",
+          "seme": "palla",
+          "valore": 12,
+          "label": "Q"
         }
       ]
     },
@@ -4415,8 +4427,7 @@
       "tiro-fuori-area",
       "tiro-fuori-area",
       "parata-super",
-      "gol-super",
-      "passaggio-lungo"
+      "gol-super"
     ],
     "mani": {
       "tu": [
@@ -4431,12 +4442,6 @@
           "seme": "palla",
           "valore": 12,
           "label": "Q"
-        },
-        {
-          "id": "c24",
-          "seme": "coppa",
-          "valore": 3,
-          "label": "3"
         },
         {
           "id": "c5",
@@ -4457,12 +4462,6 @@
           "seme": "palla",
           "valore": 3,
           "label": "3"
-        },
-        {
-          "id": "c2",
-          "seme": "palla",
-          "valore": 12,
-          "label": "Q"
         },
         {
           "id": "c3",
@@ -4564,7 +4563,7 @@
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 7,
+          "stamina": 6,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4720,9 +4719,9 @@
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 7,
+          "stamina": 5,
           "staminaMax": 10,
-          "falli": 0,
+          "falli": 1,
           "falliArea": 0,
           "ammonito": false,
           "espulso": false,
@@ -5011,12 +5010,13 @@
     "bonus": {
       "tu": [
         "parata-super",
-        "parata-super"
+        "parata-super",
+        "passaggio-lungo"
       ],
       "cpu": []
     },
     "streak": {
-      "tu": 2,
+      "tu": 0,
       "cpu": 0
     },
     "statistiche": {
@@ -5029,12 +5029,12 @@
         "fuori": 0,
         "rigori": 2,
         "contese": 11,
-        "vinte": 14,
+        "vinte": 15,
         "falli": 2,
         "ammonizioni": 0,
         "espulsioni": 0,
         "sostituzioni": 0,
-        "bonusGuadagnati": 3,
+        "bonusGuadagnati": 4,
         "bonusUsati": 0,
         "marcatori": []
       },
@@ -5048,7 +5048,7 @@
         "rigori": 0,
         "contese": 7,
         "vinte": 3,
-        "falli": 4,
+        "falli": 5,
         "ammonizioni": 1,
         "espulsioni": 0,
         "sostituzioni": 1,
@@ -5645,6 +5645,30 @@
       {
         "msg": "🎙️ Z3 inferiore: McKennie (TU) contro Fitz-Jim (CPU).",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ McKennie gioca 3🏆 e impone il seme guida: Coppa",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Fitz-Jim risponde con Q⚽ — FALLO!",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ McKennie 3🏆 vs Fitz-Jim Q⚽ → vince McKennie (Attaccante col seme guida)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🟨 Fallo di Fitz-Jim (1 falli totali)",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ McKennie vince il contrasto in Z3 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🟨 Fallo del difensore fuori area — punizione (nessun rigore).",
+        "classe": "parata"
       }
     ],
     "cambi": [
@@ -5656,6 +5680,6 @@
         "entrante": "Fortini"
       }
     ],
-    "secondiTrascorsi": 270
+    "secondiTrascorsi": 274
   }
 }

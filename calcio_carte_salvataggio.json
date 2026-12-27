@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:26:27.566Z",
+  "data": "2026-12-27T10:26:42.564Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3790,7 +3790,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798367183562,
+    "timestamp": 1798367198560,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3810,15 +3810,15 @@
       }
     },
     "tempo": 2,
-    "mano": 20,
+    "mano": 21,
     "maxMani": 23,
     "punteggio": {
       "tu": 2,
       "cpu": 0
     },
-    "zonaPalla": 3,
+    "zonaPalla": 2,
     "possessore": "cpu",
-    "giocatorePalla": "cpu_6",
+    "giocatorePalla": "cpu_8",
     "metaContesa": "inf",
     "mazzi": {
       "tu": [
@@ -3857,12 +3857,6 @@
           "seme": "palla",
           "valore": 2,
           "label": "2"
-        },
-        {
-          "id": "c23",
-          "seme": "coppa",
-          "valore": 4,
-          "label": "4"
         }
       ],
       "cpu": [
@@ -3895,12 +3889,6 @@
           "seme": "bandierina",
           "valore": 6,
           "label": "6"
-        },
-        {
-          "id": "c33",
-          "seme": "guantone",
-          "valore": 7,
-          "label": "7"
         }
       ]
     },
@@ -4151,6 +4139,12 @@
           "seme": "bandierina",
           "valore": 8,
           "label": "8"
+        },
+        {
+          "id": "c10",
+          "seme": "palla",
+          "valore": 4,
+          "label": "4"
         }
       ],
       "cpu": [
@@ -4411,6 +4405,12 @@
           "seme": "palla",
           "valore": 14,
           "label": "A"
+        },
+        {
+          "id": "c4",
+          "seme": "palla",
+          "valore": 10,
+          "label": "10"
         }
       ]
     },
@@ -4433,12 +4433,6 @@
           "label": "10"
         },
         {
-          "id": "c10",
-          "seme": "palla",
-          "valore": 4,
-          "label": "4"
-        },
-        {
           "id": "c21",
           "seme": "coppa",
           "valore": 6,
@@ -4449,6 +4443,12 @@
           "seme": "guantone",
           "valore": 9,
           "label": "9"
+        },
+        {
+          "id": "c23",
+          "seme": "coppa",
+          "valore": 4,
+          "label": "4"
         }
       ],
       "cpu": [
@@ -4465,10 +4465,10 @@
           "label": "3"
         },
         {
-          "id": "c4",
-          "seme": "palla",
-          "valore": 10,
-          "label": "10"
+          "id": "c33",
+          "seme": "guantone",
+          "valore": 7,
+          "label": "7"
         }
       ]
     },
@@ -4564,7 +4564,7 @@
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4720,7 +4720,7 @@
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 5,
+          "stamina": 4,
           "staminaMax": 10,
           "falli": 1,
           "falliArea": 0,
@@ -5078,7 +5078,7 @@
     },
     "streak": {
       "tu": 0,
-      "cpu": 0
+      "cpu": 1
     },
     "statistiche": {
       "tu": {
@@ -5116,8 +5116,8 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 0,
-        "contese": 17,
-        "vinte": 9,
+        "contese": 18,
+        "vinte": 10,
         "falli": 10,
         "ammonizioni": 2,
         "espulsioni": 0,
@@ -6527,6 +6527,30 @@
       {
         "msg": "🎙️ Fitz-Jim gioca A⚽ → seme guida: Palla",
         "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Koopmeiners risponde con 4⚽",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Fitz-Jim A⚽ vs Koopmeiners 4⚽ → vince Fitz-Jim (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Fitz-Jim vince il contrasto in Z3 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Fitz-Jim serve Cacciamani in Z2.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Z2 inferiore: Cacciamani (CPU) contro Celik (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Cacciamani gioca 10⚽ → seme guida: Palla",
+        "classe": "highlight"
       }
     ],
     "cambi": [
@@ -6566,6 +6590,6 @@
         "entrante": "Casadei"
       }
     ],
-    "secondiTrascorsi": 675
+    "secondiTrascorsi": 690
   }
 }

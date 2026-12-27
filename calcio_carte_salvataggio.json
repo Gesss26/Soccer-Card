@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:01:22.784Z",
+  "data": "2026-12-27T10:01:28.665Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3704,7 +3704,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365678769,
+    "timestamp": 1798365684664,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3873,12 +3873,6 @@
           "seme": "bandierina",
           "valore": 9,
           "label": "9"
-        },
-        {
-          "id": "c16",
-          "seme": "coppa",
-          "valore": 11,
-          "label": "J"
         }
       ],
       "cpu": [
@@ -4019,12 +4013,6 @@
           "seme": "palla",
           "valore": 13,
           "label": "K"
-        },
-        {
-          "id": "c12",
-          "seme": "palla",
-          "valore": 2,
-          "label": "2"
         }
       ]
     },
@@ -4365,6 +4353,12 @@
           "seme": "guantone",
           "valore": 4,
           "label": "4"
+        },
+        {
+          "id": "c16",
+          "seme": "coppa",
+          "valore": 11,
+          "label": "J"
         }
       ],
       "cpu": [
@@ -4385,6 +4379,12 @@
           "seme": "bandierina",
           "valore": 4,
           "label": "4"
+        },
+        {
+          "id": "c12",
+          "seme": "palla",
+          "valore": 2,
+          "label": "2"
         }
       ]
     },
@@ -4926,7 +4926,7 @@
         "pali": 0,
         "fuori": 1,
         "rigori": 2,
-        "contese": 12,
+        "contese": 13,
         "vinte": 16,
         "falli": 4,
         "ammonizioni": 0,
@@ -5821,9 +5821,13 @@
       {
         "msg": "🎙️ Lucumì serve Douglas Luiz in Z3.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z3 superiore: Douglas Luiz (TU) contro Da Cunha (CPU).",
+        "classe": ""
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 399
+    "secondiTrascorsi": 405
   }
 }

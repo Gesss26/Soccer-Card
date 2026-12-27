@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T09:56:18.275Z",
+  "data": "2026-12-27T09:56:32.607Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3704,7 +3704,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365374273,
+    "timestamp": 1798365388603,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3724,16 +3724,16 @@
       }
     },
     "tempo": 1,
-    "mano": 8,
+    "mano": 9,
     "maxMani": 23,
     "punteggio": {
       "tu": 0,
       "cpu": 1
     },
-    "zonaPalla": 3,
+    "zonaPalla": 2,
     "possessore": "cpu",
-    "giocatorePalla": "cpu_6",
-    "metaContesa": "inf",
+    "giocatorePalla": "cpu_7",
+    "metaContesa": "sup",
     "mazzi": {
       "tu": [
         {
@@ -3993,12 +3993,6 @@
           "seme": "coppa",
           "valore": 4,
           "label": "4"
-        },
-        {
-          "id": "c30",
-          "seme": "guantone",
-          "valore": 10,
-          "label": "10"
         }
       ],
       "cpu": [
@@ -4259,12 +4253,6 @@
           "seme": "palla",
           "valore": 4,
           "label": "4"
-        },
-        {
-          "id": "c2",
-          "seme": "palla",
-          "valore": 12,
-          "label": "Q"
         }
       ]
     },
@@ -4299,6 +4287,12 @@
           "seme": "coppa",
           "valore": 10,
           "label": "10"
+        },
+        {
+          "id": "c25",
+          "seme": "coppa",
+          "valore": 2,
+          "label": "2"
         }
       ],
       "cpu": [
@@ -4331,6 +4325,12 @@
           "seme": "bandierina",
           "valore": 12,
           "label": "Q"
+        },
+        {
+          "id": "c2",
+          "seme": "palla",
+          "valore": 12,
+          "label": "Q"
         }
       ]
     },
@@ -4359,16 +4359,16 @@
           "label": "4"
         },
         {
-          "id": "c25",
-          "seme": "coppa",
-          "valore": 2,
-          "label": "2"
-        },
-        {
           "id": "c31",
           "seme": "guantone",
           "valore": 9,
           "label": "9"
+        },
+        {
+          "id": "c30",
+          "seme": "guantone",
+          "valore": 10,
+          "label": "10"
         }
       ],
       "cpu": [
@@ -4484,9 +4484,9 @@
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 7,
           "staminaMax": 10,
-          "falli": 0,
+          "falli": 1,
           "falliArea": 0,
           "ammonito": false,
           "espulso": false,
@@ -4640,7 +4640,7 @@
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4918,8 +4918,8 @@
       "cpu": []
     },
     "streak": {
-      "tu": 2,
-      "cpu": 0
+      "tu": 0,
+      "cpu": 1
     },
     "statistiche": {
       "tu": {
@@ -4932,7 +4932,7 @@
         "rigori": 1,
         "contese": 3,
         "vinte": 2,
-        "falli": 1,
+        "falli": 2,
         "ammonizioni": 0,
         "espulsioni": 0,
         "sostituzioni": 0,
@@ -4948,8 +4948,8 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 0,
-        "contese": 3,
-        "vinte": 4,
+        "contese": 4,
+        "vinte": 5,
         "falli": 1,
         "ammonizioni": 0,
         "espulsioni": 0,
@@ -5176,9 +5176,41 @@
       {
         "msg": "🧤 PARATA! Il portiere ferma Kolo Muani.",
         "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Z3 inferiore: Perrone (CPU) contro McKennie (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Perrone gioca Q⚽ → seme guida: Palla",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ McKennie risponde con 2🏆 — FALLO!",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Perrone Q⚽ vs McKennie 2🏆 → vince Perrone (Attaccante col seme guida)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🟨 Fallo di McKennie (1 falli totali)",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Perrone vince il contrasto in Z3 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🟨 Fallo del difensore fuori area — punizione (nessun rigore).",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Perrone serve Diao in Z2.",
+        "classe": ""
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 98
+    "secondiTrascorsi": 112
   }
 }

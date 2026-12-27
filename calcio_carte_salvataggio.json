@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T11:00:48.391Z",
+  "data": "2026-12-27T11:00:55.931Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3855,7 +3855,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369244389,
+    "timestamp": 1798369251927,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3877,15 +3877,15 @@
       }
     },
     "tempo": 1,
-    "mano": 21,
+    "mano": 22,
     "maxMani": 23,
     "punteggio": {
       "tu": 0,
       "cpu": 1
     },
-    "zonaPalla": 4,
-    "possessore": "cpu",
-    "giocatorePalla": "cpu_4",
+    "zonaPalla": 5,
+    "possessore": "tu",
+    "giocatorePalla": "tu_10",
     "metaContesa": "inf",
     "mazzi": {
       "tu": [
@@ -4056,12 +4056,6 @@
           "seme": "coppa",
           "valore": 5,
           "label": "5"
-        },
-        {
-          "id": "c1",
-          "seme": "palla",
-          "valore": 13,
-          "label": "K"
         }
       ],
       "cpu": [
@@ -4232,12 +4226,6 @@
           "seme": "palla",
           "valore": 14,
           "label": "A"
-        },
-        {
-          "id": "c23",
-          "seme": "coppa",
-          "valore": 4,
-          "label": "4"
         }
       ]
     },
@@ -4362,6 +4350,12 @@
           "seme": "palla",
           "valore": 10,
           "label": "10"
+        },
+        {
+          "id": "c44",
+          "seme": "bandierina",
+          "valore": 9,
+          "label": "9"
         }
       ],
       "cpu": [
@@ -4484,6 +4478,12 @@
           "seme": "palla",
           "valore": 12,
           "label": "Q"
+        },
+        {
+          "id": "c49",
+          "seme": "bandierina",
+          "valore": 4,
+          "label": "4"
         }
       ]
     },
@@ -4502,12 +4502,6 @@
     "mani": {
       "tu": [
         {
-          "id": "c44",
-          "seme": "bandierina",
-          "valore": 9,
-          "label": "9"
-        },
-        {
           "id": "c5",
           "seme": "palla",
           "valore": 9,
@@ -4518,6 +4512,12 @@
           "seme": "coppa",
           "valore": 11,
           "label": "J"
+        },
+        {
+          "id": "c1",
+          "seme": "palla",
+          "valore": 13,
+          "label": "K"
         }
       ],
       "cpu": [
@@ -4528,16 +4528,16 @@
           "label": "2"
         },
         {
-          "id": "c49",
-          "seme": "bandierina",
-          "valore": 4,
-          "label": "4"
-        },
-        {
           "id": "c50",
           "seme": "bandierina",
           "valore": 3,
           "label": "3"
+        },
+        {
+          "id": "c23",
+          "seme": "coppa",
+          "valore": 4,
+          "label": "4"
         }
       ]
     },
@@ -4661,7 +4661,7 @@
           "zona": 4,
           "ruolo": "ATT",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4761,7 +4761,7 @@
           "zona": 2,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 4,
+          "stamina": 3,
           "staminaMax": 10,
           "falli": 2,
           "falliArea": 0,
@@ -5101,8 +5101,8 @@
       ]
     },
     "streak": {
-      "tu": 0,
-      "cpu": 1
+      "tu": 1,
+      "cpu": 0
     },
     "statistiche": {
       "tu": {
@@ -5114,7 +5114,7 @@
         "fuori": 0,
         "rigori": 0,
         "contese": 10,
-        "vinte": 9,
+        "vinte": 10,
         "falli": 4,
         "ammonizioni": 1,
         "espulsioni": 0,
@@ -5131,7 +5131,7 @@
         "pali": 1,
         "fuori": 0,
         "rigori": 2,
-        "contese": 10,
+        "contese": 11,
         "vinte": 11,
         "falli": 3,
         "ammonizioni": 0,
@@ -5819,6 +5819,26 @@
       {
         "msg": "🎙️ Gaspar serve Gallo in Z4.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z4 inferiore: Gallo (CPU) contro Nico Gonzalez (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Gallo gioca 4🚩 → seme guida: Bandierina",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Nico Gonzalez risponde con 9🚩",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Gallo 4🚩 vs Nico Gonzalez 9🚩 → vince Nico Gonzalez (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Nico Gonzalez vince il contrasto in Z4 e RUBA PALLA!",
+        "classe": "highlight"
       }
     ],
     "cambi": [
@@ -5837,6 +5857,6 @@
         "entrante": "Nico Gonzalez"
       }
     ],
-    "secondiTrascorsi": 337
+    "secondiTrascorsi": 345
   }
 }

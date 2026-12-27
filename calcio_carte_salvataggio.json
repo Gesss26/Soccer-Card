@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:55:40.941Z",
+  "data": "2026-12-27T10:55:49.180Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3855,7 +3855,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798368936934,
+    "timestamp": 1798368945179,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -5099,7 +5099,7 @@
         "tiri": 1,
         "parate": 0,
         "angoli": 0,
-        "pali": 0,
+        "pali": 1,
         "fuori": 0,
         "rigori": 0,
         "contese": 2,
@@ -5177,9 +5177,17 @@
       {
         "msg": "🎙️ Portiere sceglie gruppo 3 → settori 4,5,7,8.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Tiro di Geubbels: 3 + 4 + 8 = 15 → 6 (casella 6).",
+        "classe": ""
+      },
+      {
+        "msg": "🥅 PALO! Che sfortuna per Geubbels.",
+        "classe": "highlight"
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 30
+    "secondiTrascorsi": 38
   }
 }

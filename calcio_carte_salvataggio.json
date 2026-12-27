@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:03:58.677Z",
+  "data": "2026-12-27T10:04:06.785Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3712,7 +3712,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365834670,
+    "timestamp": 1798365842778,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3738,10 +3738,10 @@
       "tu": 3,
       "cpu": 1
     },
-    "zonaPalla": 5,
-    "possessore": "cpu",
-    "giocatorePalla": "cpu_10",
-    "metaContesa": "inf",
+    "zonaPalla": 3,
+    "possessore": "tu",
+    "giocatorePalla": "tu_5",
+    "metaContesa": "sup",
     "mazzi": {
       "tu": [
         {
@@ -4972,7 +4972,7 @@
       "tu": {
         "gol": 3,
         "tiri": 6,
-        "parate": 0,
+        "parate": 1,
         "angoli": 0,
         "pali": 0,
         "fuori": 1,
@@ -6196,6 +6196,14 @@
       {
         "msg": "🎙️ Portiere sceglie gruppo 4 → settori 5,6,8,9.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Tiro di Baturina: dado 5 (casella 5).",
+        "classe": ""
+      },
+      {
+        "msg": "🧤 PARATA! Il portiere ferma Baturina.",
+        "classe": "parata"
       }
     ],
     "cambi": [
@@ -6221,6 +6229,6 @@
         "entrante": "Kempf"
       }
     ],
-    "secondiTrascorsi": 555
+    "secondiTrascorsi": 563
   }
 }

@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:17:42.571Z",
+  "data": "2026-12-27T10:17:50.408Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3782,7 +3782,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366658568,
+    "timestamp": 1798366666404,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3802,7 +3802,7 @@
       }
     },
     "tempo": 1,
-    "mano": 10,
+    "mano": 11,
     "maxMani": 23,
     "punteggio": {
       "tu": 0,
@@ -4041,12 +4041,6 @@
           "seme": "guantone",
           "valore": 4,
           "label": "4"
-        },
-        {
-          "id": "c41",
-          "seme": "bandierina",
-          "valore": 12,
-          "label": "Q"
         }
       ],
       "cpu": [
@@ -4277,12 +4271,6 @@
           "seme": "palla",
           "valore": 8,
           "label": "8"
-        },
-        {
-          "id": "c38",
-          "seme": "guantone",
-          "valore": 2,
-          "label": "2"
         }
       ]
     },
@@ -4347,6 +4335,12 @@
           "seme": "palla",
           "valore": 14,
           "label": "A"
+        },
+        {
+          "id": "c7",
+          "seme": "palla",
+          "valore": 7,
+          "label": "7"
         }
       ],
       "cpu": [
@@ -4409,6 +4403,12 @@
           "seme": "palla",
           "valore": 9,
           "label": "9"
+        },
+        {
+          "id": "c12",
+          "seme": "palla",
+          "valore": 2,
+          "label": "2"
         }
       ]
     },
@@ -4430,12 +4430,6 @@
     "mani": {
       "tu": [
         {
-          "id": "c7",
-          "seme": "palla",
-          "valore": 7,
-          "label": "7"
-        },
-        {
           "id": "c48",
           "seme": "bandierina",
           "valore": 5,
@@ -4446,6 +4440,12 @@
           "seme": "coppa",
           "valore": 2,
           "label": "2"
+        },
+        {
+          "id": "c41",
+          "seme": "bandierina",
+          "valore": 12,
+          "label": "Q"
         }
       ],
       "cpu": [
@@ -4456,16 +4456,16 @@
           "label": "3"
         },
         {
-          "id": "c12",
-          "seme": "palla",
-          "valore": 2,
-          "label": "2"
-        },
-        {
           "id": "c22",
           "seme": "coppa",
           "valore": 5,
           "label": "5"
+        },
+        {
+          "id": "c38",
+          "seme": "guantone",
+          "valore": 2,
+          "label": "2"
         }
       ]
     },
@@ -4603,7 +4603,7 @@
           "zona": 5,
           "ruolo": "ATT",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4647,7 +4647,7 @@
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 8,
+          "stamina": 7,
           "staminaMax": 10,
           "falli": 2,
           "falliArea": 1,
@@ -4998,7 +4998,7 @@
       "cpu": []
     },
     "streak": {
-      "tu": 0,
+      "tu": 1,
       "cpu": 0
     },
     "statistiche": {
@@ -5010,8 +5010,8 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 1,
-        "contese": 6,
-        "vinte": 8,
+        "contese": 7,
+        "vinte": 9,
         "falli": 1,
         "ammonizioni": 0,
         "espulsioni": 0,
@@ -5359,9 +5359,29 @@
       {
         "msg": "🎙️ Yildiz serve Woltemade in Z1.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z1 superiore: Woltemade (TU) contro Coco (CPU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Woltemade gioca 7⚽ e impone il seme guida: Palla",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Coco risponde con 2⚽",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Woltemade 7⚽ vs Coco 2⚽ → vince Woltemade (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Woltemade vince il contrasto in Z1 e avanza!",
+        "classe": "highlight"
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 150
+    "secondiTrascorsi": 157
   }
 }

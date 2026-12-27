@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T11:00:35.745Z",
+  "data": "2026-12-27T11:00:42.941Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3855,7 +3855,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369231744,
+    "timestamp": 1798369238937,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3877,7 +3877,7 @@
       }
     },
     "tempo": 1,
-    "mano": 20,
+    "mano": 21,
     "maxMani": 23,
     "punteggio": {
       "tu": 0,
@@ -4062,12 +4062,6 @@
           "seme": "palla",
           "valore": 13,
           "label": "K"
-        },
-        {
-          "id": "c16",
-          "seme": "coppa",
-          "valore": 11,
-          "label": "J"
         }
       ],
       "cpu": [
@@ -4244,12 +4238,6 @@
           "seme": "coppa",
           "valore": 4,
           "label": "4"
-        },
-        {
-          "id": "c2",
-          "seme": "palla",
-          "valore": 12,
-          "label": "Q"
         }
       ]
     },
@@ -4368,6 +4356,12 @@
           "seme": "palla",
           "valore": 12,
           "label": "Q"
+        },
+        {
+          "id": "c4",
+          "seme": "palla",
+          "valore": 10,
+          "label": "10"
         }
       ],
       "cpu": [
@@ -4484,6 +4478,12 @@
           "seme": "palla",
           "valore": 3,
           "label": "3"
+        },
+        {
+          "id": "c2",
+          "seme": "palla",
+          "valore": 12,
+          "label": "Q"
         }
       ]
     },
@@ -4514,10 +4514,10 @@
           "label": "9"
         },
         {
-          "id": "c4",
-          "seme": "palla",
-          "valore": 10,
-          "label": "10"
+          "id": "c16",
+          "seme": "coppa",
+          "valore": 11,
+          "label": "J"
         }
       ],
       "cpu": [
@@ -4675,7 +4675,7 @@
           "zona": 5,
           "ruolo": "ATT",
           "portiere": false,
-          "stamina": 8,
+          "stamina": 7,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4719,7 +4719,7 @@
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 8,
+          "stamina": 7,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -5101,8 +5101,8 @@
       ]
     },
     "streak": {
-      "tu": 1,
-      "cpu": 0
+      "tu": 0,
+      "cpu": 1
     },
     "statistiche": {
       "tu": {
@@ -5113,7 +5113,7 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 0,
-        "contese": 9,
+        "contese": 10,
         "vinte": 9,
         "falli": 4,
         "ammonizioni": 1,
@@ -5132,7 +5132,7 @@
         "fuori": 0,
         "rigori": 2,
         "contese": 10,
-        "vinte": 10,
+        "vinte": 11,
         "falli": 3,
         "ammonizioni": 0,
         "espulsioni": 0,
@@ -5791,6 +5791,26 @@
       {
         "msg": "🎙️ Conceiçao serve Woltemade in Z5.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z5 superiore: Woltemade (TU) contro Gaspar (CPU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Woltemade gioca 10⚽ e impone il seme guida: Palla",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Gaspar risponde con Q⚽",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Woltemade 10⚽ vs Gaspar Q⚽ → vince Gaspar (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Gaspar vince il contrasto in Z5 e RUBA PALLA!",
+        "classe": "highlight"
       }
     ],
     "cambi": [
@@ -5809,6 +5829,6 @@
         "entrante": "Nico Gonzalez"
       }
     ],
-    "secondiTrascorsi": 324
+    "secondiTrascorsi": 332
   }
 }

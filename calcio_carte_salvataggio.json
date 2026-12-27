@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T11:02:43.309Z",
+  "data": "2026-12-27T11:02:55.940Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3855,7 +3855,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369359299,
+    "timestamp": 1798369371935,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -4014,12 +4014,6 @@
           "seme": "guantone",
           "valore": 7,
           "label": "7"
-        },
-        {
-          "id": "c11",
-          "seme": "palla",
-          "valore": 3,
-          "label": "3"
         }
       ],
       "cpu": [
@@ -4148,12 +4142,6 @@
           "seme": "guantone",
           "valore": 10,
           "label": "10"
-        },
-        {
-          "id": "c18",
-          "seme": "coppa",
-          "valore": 9,
-          "label": "9"
         }
       ]
     },
@@ -4320,6 +4308,18 @@
           "seme": "guantone",
           "valore": 4,
           "label": "4"
+        },
+        {
+          "id": "c18",
+          "seme": "coppa",
+          "valore": 9,
+          "label": "9"
+        },
+        {
+          "id": "c21",
+          "seme": "coppa",
+          "valore": 6,
+          "label": "6"
         }
       ],
       "cpu": [
@@ -4484,6 +4484,18 @@
           "seme": "guantone",
           "valore": 7,
           "label": "7"
+        },
+        {
+          "id": "c18",
+          "seme": "coppa",
+          "valore": 9,
+          "label": "9"
+        },
+        {
+          "id": "c21",
+          "seme": "coppa",
+          "valore": 6,
+          "label": "6"
         }
       ]
     },
@@ -4508,16 +4520,10 @@
           "label": "9"
         },
         {
-          "id": "c21",
-          "seme": "coppa",
-          "valore": 6,
-          "label": "6"
-        },
-        {
-          "id": "c18",
-          "seme": "coppa",
-          "valore": 9,
-          "label": "9"
+          "id": "c11",
+          "seme": "palla",
+          "valore": 3,
+          "label": "3"
         }
       ],
       "cpu": [
@@ -4532,12 +4538,6 @@
           "seme": "bandierina",
           "valore": 3,
           "label": "3"
-        },
-        {
-          "id": "c21",
-          "seme": "coppa",
-          "valore": 6,
-          "label": "6"
         }
       ]
     },
@@ -5126,7 +5126,7 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 1,
-        "contese": 13,
+        "contese": 14,
         "vinte": 12,
         "falli": 6,
         "ammonizioni": 1,
@@ -6117,6 +6117,34 @@
       {
         "msg": "🎙️ McKennie serve Conceiçao in Z2.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z2 superiore: Conceiçao (TU) contro D. Veiga (CPU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Conceiçao gioca 9🏆 e impone il seme guida: Coppa",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ D. Veiga risponde con 9🏆",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Conceiçao 9🏆 vs D. Veiga 9🏆 → PAREGGIO (Carte di pari valore)",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Conceiçao gioca 6🏆",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ D. Veiga risponde con 6🏆",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Conceiçao 6🏆 vs D. Veiga 6🏆 → PAREGGIO (Entrambi col seme — pari valore)",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -6142,6 +6170,6 @@
         "entrante": "Berisha"
       }
     ],
-    "secondiTrascorsi": 452
+    "secondiTrascorsi": 465
   }
 }

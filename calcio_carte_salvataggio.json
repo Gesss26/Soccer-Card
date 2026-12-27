@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:03:43.664Z",
+  "data": "2026-12-27T10:03:51.316Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3712,7 +3712,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365819660,
+    "timestamp": 1798365827314,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -4133,6 +4133,12 @@
           "seme": "bandierina",
           "valore": 2,
           "label": "2"
+        },
+        {
+          "id": "c24",
+          "seme": "coppa",
+          "valore": 3,
+          "label": "3"
         }
       ],
       "cpu": [
@@ -4349,12 +4355,6 @@
     "mani": {
       "tu": [
         {
-          "id": "c24",
-          "seme": "coppa",
-          "valore": 3,
-          "label": "3"
-        },
-        {
           "id": "c35",
           "seme": "guantone",
           "valore": 5,
@@ -4430,10 +4430,10 @@
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
-          "falli": 0,
-          "falliArea": 0,
+          "falli": 2,
+          "falliArea": 1,
           "ammonito": false,
           "espulso": false,
           "nome": "Bremer"
@@ -4979,7 +4979,7 @@
         "rigori": 4,
         "contese": 17,
         "vinte": 22,
-        "falli": 4,
+        "falli": 5,
         "ammonizioni": 0,
         "espulsioni": 0,
         "sostituzioni": 1,
@@ -6164,6 +6164,18 @@
       {
         "msg": "🎙️ Baturina gioca A🚩 → seme guida: Bandierina",
         "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Bremer risponde con 3🏆 — FALLO!",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Baturina A🚩 vs Bremer 3🏆 → vince Baturina (Attaccante col seme guida)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🟨 Fallo di Bremer (2 falli totali, 1 in area)",
+        "classe": "parata"
       }
     ],
     "cambi": [
@@ -6189,6 +6201,6 @@
         "entrante": "Kempf"
       }
     ],
-    "secondiTrascorsi": 540
+    "secondiTrascorsi": 547
   }
 }

@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:55:25.927Z",
+  "data": "2026-12-27T10:55:33.915Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3855,7 +3855,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798368921926,
+    "timestamp": 1798368929912,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3877,7 +3877,7 @@
       }
     },
     "tempo": 1,
-    "mano": 3,
+    "mano": 4,
     "maxMani": 23,
     "punteggio": {
       "tu": 0,
@@ -4464,6 +4464,12 @@
           "seme": "bandierina",
           "valore": 2,
           "label": "2"
+        },
+        {
+          "id": "c34",
+          "seme": "guantone",
+          "valore": 6,
+          "label": "6"
         }
       ],
       "cpu": [
@@ -4511,12 +4517,6 @@
           "seme": "coppa",
           "valore": 10,
           "label": "10"
-        },
-        {
-          "id": "c34",
-          "seme": "guantone",
-          "valore": 6,
-          "label": "6"
         },
         {
           "id": "c42",
@@ -4568,7 +4568,7 @@
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4836,7 +4836,7 @@
           "zona": 5,
           "ruolo": "ATT",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -5073,7 +5073,7 @@
     },
     "streak": {
       "tu": 0,
-      "cpu": 1
+      "cpu": 2
     },
     "statistiche": {
       "tu": {
@@ -5103,7 +5103,7 @@
         "fuori": 0,
         "rigori": 0,
         "contese": 2,
-        "vinte": 1,
+        "vinte": 2,
         "falli": 0,
         "ammonizioni": 0,
         "espulsioni": 0,
@@ -5153,9 +5153,21 @@
       {
         "msg": "🎙️ Geubbels gioca 9🧤 → seme guida: Guantone",
         "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Kalulu risponde con 6🧤",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Geubbels 9🧤 vs Kalulu 6🧤 → vince Geubbels (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Geubbels vince il contrasto in Z1 e avanza!",
+        "classe": "highlight"
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 15
+    "secondiTrascorsi": 22
   }
 }

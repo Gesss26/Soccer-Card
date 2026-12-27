@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:25:07.770Z",
+  "data": "2026-12-27T10:25:13.209Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3786,7 +3786,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798367103756,
+    "timestamp": 1798367109208,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3812,9 +3812,9 @@
       "tu": 2,
       "cpu": 0
     },
-    "zonaPalla": 2,
-    "possessore": "tu",
-    "giocatorePalla": "tu_pan_2_sost",
+    "zonaPalla": 1,
+    "possessore": "cpu",
+    "giocatorePalla": "cpu_9",
     "metaContesa": "sup",
     "mazzi": {
       "tu": [
@@ -6337,6 +6337,14 @@
       {
         "msg": "🎙️ Gineitis vince il contrasto in Z2 e RUBA PALLA!",
         "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ SCIVOLATA DI Gineitis AI DANNI DI Cambiaso!",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Gineitis serve Vlasic in Z1.",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -6369,6 +6377,6 @@
         "entrante": "Cambiaso"
       }
     ],
-    "secondiTrascorsi": 595
+    "secondiTrascorsi": 600
   }
 }

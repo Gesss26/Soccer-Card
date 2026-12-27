@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:06:49.396Z",
+  "data": "2026-12-27T10:06:58.667Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3712,7 +3712,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366005394,
+    "timestamp": 1798366014664,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3732,7 +3732,7 @@
       }
     },
     "tempo": 2,
-    "mano": 23,
+    "mano": 24,
     "maxMani": 23,
     "punteggio": {
       "tu": 3,
@@ -3773,12 +3773,6 @@
           "seme": "palla",
           "valore": 4,
           "label": "4"
-        },
-        {
-          "id": "c13",
-          "seme": "coppa",
-          "valore": 14,
-          "label": "A"
         }
       ],
       "cpu": [
@@ -3811,12 +3805,6 @@
           "seme": "palla",
           "valore": 8,
           "label": "8"
-        },
-        {
-          "id": "c43",
-          "seme": "bandierina",
-          "valore": 10,
-          "label": "10"
         }
       ]
     },
@@ -4079,6 +4067,12 @@
           "seme": "palla",
           "valore": 5,
           "label": "5"
+        },
+        {
+          "id": "c13",
+          "seme": "coppa",
+          "valore": 14,
+          "label": "A"
         }
       ],
       "cpu": [
@@ -4339,6 +4333,12 @@
           "seme": "palla",
           "valore": 10,
           "label": "10"
+        },
+        {
+          "id": "c25",
+          "seme": "coppa",
+          "valore": 2,
+          "label": "2"
         }
       ]
     },
@@ -4384,10 +4384,10 @@
           "label": "5"
         },
         {
-          "id": "c25",
-          "seme": "coppa",
-          "valore": 2,
-          "label": "2"
+          "id": "c43",
+          "seme": "bandierina",
+          "valore": 10,
+          "label": "10"
         }
       ]
     },
@@ -4497,7 +4497,7 @@
           "zona": 4,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 7,
+          "stamina": 6,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4597,7 +4597,7 @@
           "zona": 2,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 6,
+          "stamina": 5,
           "staminaMax": 10,
           "falli": 1,
           "falliArea": 0,
@@ -4973,15 +4973,13 @@
     "invertiCoppie": true,
     "tuECasa": true,
     "bonus": {
-      "tu": [
-        "tiro-fuori-area"
-      ],
+      "tu": [],
       "cpu": [
         "tiro-fuori-area"
       ]
     },
     "streak": {
-      "tu": 0,
+      "tu": 1,
       "cpu": 0
     },
     "statistiche": {
@@ -4993,14 +4991,14 @@
         "pali": 0,
         "fuori": 1,
         "rigori": 4,
-        "contese": 23,
-        "vinte": 29,
+        "contese": 24,
+        "vinte": 30,
         "falli": 6,
         "ammonizioni": 0,
         "espulsioni": 0,
         "sostituzioni": 1,
         "bonusGuadagnati": 8,
-        "bonusUsati": 6,
+        "bonusUsati": 7,
         "marcatori": [
           {
             "nome": "Kolo Muani",
@@ -6564,6 +6562,26 @@
       {
         "msg": "🎙️ McKennie serve Conceiçao in Z2.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z2 superiore: Conceiçao (TU) contro Yan Couto (CPU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Conceiçao gioca A🏆 e impone il seme guida: Coppa",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Yan Couto risponde con 2🏆",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Conceiçao A🏆 vs Yan Couto 2🏆 → vince Conceiçao (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Conceiçao vince il contrasto in Z2 e avanza!",
+        "classe": "highlight"
       }
     ],
     "cambi": [
@@ -6596,6 +6614,6 @@
         "entrante": "Milla"
       }
     ],
-    "secondiTrascorsi": 725
+    "secondiTrascorsi": 735
   }
 }

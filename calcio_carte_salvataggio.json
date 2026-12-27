@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:17:13.388Z",
+  "data": "2026-12-27T10:17:23.314Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3782,7 +3782,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366629383,
+    "timestamp": 1798366639314,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3802,7 +3802,7 @@
       }
     },
     "tempo": 1,
-    "mano": 8,
+    "mano": 9,
     "maxMani": 23,
     "punteggio": {
       "tu": 0,
@@ -4053,12 +4053,6 @@
           "seme": "palla",
           "valore": 14,
           "label": "A"
-        },
-        {
-          "id": "c25",
-          "seme": "coppa",
-          "valore": 2,
-          "label": "2"
         }
       ],
       "cpu": [
@@ -4301,12 +4295,6 @@
           "seme": "palla",
           "valore": 9,
           "label": "9"
-        },
-        {
-          "id": "c22",
-          "seme": "coppa",
-          "valore": 5,
-          "label": "5"
         }
       ]
     },
@@ -4359,6 +4347,12 @@
           "seme": "coppa",
           "valore": 11,
           "label": "J"
+        },
+        {
+          "id": "c8",
+          "seme": "palla",
+          "valore": 6,
+          "label": "6"
         }
       ],
       "cpu": [
@@ -4409,6 +4403,12 @@
           "seme": "guantone",
           "valore": 14,
           "label": "A"
+        },
+        {
+          "id": "c9",
+          "seme": "palla",
+          "valore": 5,
+          "label": "5"
         }
       ]
     },
@@ -4443,10 +4443,10 @@
           "label": "5"
         },
         {
-          "id": "c8",
-          "seme": "palla",
-          "valore": 6,
-          "label": "6"
+          "id": "c25",
+          "seme": "coppa",
+          "valore": 2,
+          "label": "2"
         }
       ],
       "cpu": [
@@ -4463,8 +4463,8 @@
           "label": "2"
         },
         {
-          "id": "c9",
-          "seme": "palla",
+          "id": "c22",
+          "seme": "coppa",
           "valore": 5,
           "label": "5"
         }
@@ -4548,7 +4548,7 @@
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 8,
+          "stamina": 7,
           "staminaMax": 10,
           "falli": 1,
           "falliArea": 0,
@@ -4704,7 +4704,7 @@
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4998,7 +4998,7 @@
       "cpu": []
     },
     "streak": {
-      "tu": 1,
+      "tu": 2,
       "cpu": 0
     },
     "statistiche": {
@@ -5011,7 +5011,7 @@
         "fuori": 0,
         "rigori": 1,
         "contese": 5,
-        "vinte": 6,
+        "vinte": 7,
         "falli": 1,
         "ammonizioni": 0,
         "espulsioni": 0,
@@ -5028,7 +5028,7 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 0,
-        "contese": 2,
+        "contese": 3,
         "vinte": 1,
         "falli": 3,
         "ammonizioni": 0,
@@ -5307,9 +5307,29 @@
       {
         "msg": "🧤 PARATA! Il portiere ferma Woltemade.",
         "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Z3 superiore: Mandragora (CPU) contro Douglas Luiz (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Mandragora gioca 5⚽ → seme guida: Palla",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Douglas Luiz risponde con 6⚽",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Mandragora 5⚽ vs Douglas Luiz 6⚽ → vince Douglas Luiz (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Douglas Luiz vince il contrasto in Z3 e RUBA PALLA!",
+        "classe": "highlight"
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 120
+    "secondiTrascorsi": 130
   }
 }

@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:26:12.568Z",
+  "data": "2026-12-27T10:26:27.566Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3790,7 +3790,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798367168564,
+    "timestamp": 1798367183562,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3816,9 +3816,9 @@
       "tu": 2,
       "cpu": 0
     },
-    "zonaPalla": 5,
-    "possessore": "tu",
-    "giocatorePalla": "tu_10",
+    "zonaPalla": 3,
+    "possessore": "cpu",
+    "giocatorePalla": "cpu_6",
     "metaContesa": "inf",
     "mazzi": {
       "tu": [
@@ -3863,12 +3863,6 @@
           "seme": "coppa",
           "valore": 4,
           "label": "4"
-        },
-        {
-          "id": "c31",
-          "seme": "guantone",
-          "valore": 9,
-          "label": "9"
         }
       ],
       "cpu": [
@@ -3907,12 +3901,6 @@
           "seme": "guantone",
           "valore": 7,
           "label": "7"
-        },
-        {
-          "id": "c4",
-          "seme": "palla",
-          "valore": 10,
-          "label": "10"
         }
       ]
     },
@@ -4417,6 +4405,12 @@
           "seme": "bandierina",
           "valore": 4,
           "label": "4"
+        },
+        {
+          "id": "c0",
+          "seme": "palla",
+          "valore": 14,
+          "label": "A"
         }
       ]
     },
@@ -4449,6 +4443,12 @@
           "seme": "coppa",
           "valore": 6,
           "label": "6"
+        },
+        {
+          "id": "c31",
+          "seme": "guantone",
+          "valore": 9,
+          "label": "9"
         }
       ],
       "cpu": [
@@ -4465,10 +4465,10 @@
           "label": "3"
         },
         {
-          "id": "c0",
+          "id": "c4",
           "seme": "palla",
-          "valore": 14,
-          "label": "A"
+          "valore": 10,
+          "label": "10"
         }
       ]
     },
@@ -5111,12 +5111,12 @@
       "cpu": {
         "gol": 0,
         "tiri": 1,
-        "parate": 5,
+        "parate": 6,
         "angoli": 0,
         "pali": 0,
         "fuori": 0,
         "rigori": 0,
-        "contese": 16,
+        "contese": 17,
         "vinte": 9,
         "falli": 10,
         "ammonizioni": 2,
@@ -6499,6 +6499,34 @@
       {
         "msg": "🎙️ Kolo Muani va al tiro!",
         "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Miri al gruppo 4 → settori 5,6,8,9.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Portiere tira 3 → settori 4,5,7,8.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Portiere sceglie gruppo 3 → settori 4,5,7,8.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Tiro di Kolo Muani: dado 5 (casella 5).",
+        "classe": ""
+      },
+      {
+        "msg": "🧤 PARATA! Il portiere ferma Kolo Muani.",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Z3 inferiore: Fitz-Jim (CPU) contro Koopmeiners (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Fitz-Jim gioca A⚽ → seme guida: Palla",
+        "classe": "highlight"
       }
     ],
     "cambi": [
@@ -6538,6 +6566,6 @@
         "entrante": "Casadei"
       }
     ],
-    "secondiTrascorsi": 660
+    "secondiTrascorsi": 675
   }
 }

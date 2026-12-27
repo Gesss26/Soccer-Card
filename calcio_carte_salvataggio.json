@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T09:59:54.674Z",
+  "data": "2026-12-27T10:00:05.298Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3704,7 +3704,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365590663,
+    "timestamp": 1798365601296,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3727,7 +3727,7 @@
     "mano": 22,
     "maxMani": 23,
     "punteggio": {
-      "tu": 0,
+      "tu": 1,
       "cpu": 1
     },
     "zonaPalla": 5,
@@ -4920,7 +4920,7 @@
     },
     "statistiche": {
       "tu": {
-        "gol": 0,
+        "gol": 1,
         "tiri": 4,
         "parate": 0,
         "angoli": 0,
@@ -4935,7 +4935,12 @@
         "sostituzioni": 0,
         "bonusGuadagnati": 3,
         "bonusUsati": 2,
-        "marcatori": []
+        "marcatori": [
+          {
+            "nome": "Kolo Muani",
+            "minuto": 42
+          }
+        ]
       },
       "cpu": {
         "gol": 1,
@@ -5653,9 +5658,25 @@
       {
         "msg": "🎙️ Kolo Muani va al tiro!",
         "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Portiere tira 1 → settori 1,2,4,5.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Portiere sceglie gruppo 1 → settori 1,2,4,5.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Tiro di Kolo Muani: dado 8 (casella 8).",
+        "classe": ""
+      },
+      {
+        "msg": "⚽ GOOOAL! Kolo Muani batte il portiere!",
+        "classe": "goal"
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 315
+    "secondiTrascorsi": 325
   }
 }

@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:02:34.076Z",
+  "data": "2026-12-27T10:02:43.667Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3708,7 +3708,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365750073,
+    "timestamp": 1798365759663,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3728,16 +3728,16 @@
       }
     },
     "tempo": 2,
-    "mano": 7,
+    "mano": 8,
     "maxMani": 23,
     "punteggio": {
       "tu": 2,
       "cpu": 1
     },
-    "zonaPalla": 1,
-    "possessore": "tu",
-    "giocatorePalla": "tu_10",
-    "metaContesa": "inf",
+    "zonaPalla": 4,
+    "possessore": "cpu",
+    "giocatorePalla": "cpu_7",
+    "metaContesa": "sup",
     "mazzi": {
       "tu": [
         {
@@ -3859,12 +3859,6 @@
           "seme": "guantone",
           "valore": 5,
           "label": "5"
-        },
-        {
-          "id": "c42",
-          "seme": "bandierina",
-          "valore": 11,
-          "label": "J"
         }
       ],
       "cpu": [
@@ -3987,12 +3981,6 @@
           "seme": "guantone",
           "valore": 4,
           "label": "4"
-        },
-        {
-          "id": "c11",
-          "seme": "palla",
-          "valore": 3,
-          "label": "3"
         }
       ]
     },
@@ -4335,6 +4323,12 @@
           "seme": "palla",
           "valore": 6,
           "label": "6"
+        },
+        {
+          "id": "c49",
+          "seme": "bandierina",
+          "valore": 4,
+          "label": "4"
         }
       ]
     },
@@ -4368,6 +4362,12 @@
           "seme": "coppa",
           "valore": 3,
           "label": "3"
+        },
+        {
+          "id": "c42",
+          "seme": "bandierina",
+          "valore": 11,
+          "label": "J"
         }
       ],
       "cpu": [
@@ -4378,16 +4378,16 @@
           "label": "2"
         },
         {
-          "id": "c49",
-          "seme": "bandierina",
-          "valore": 4,
-          "label": "4"
-        },
-        {
           "id": "c12",
           "seme": "palla",
           "valore": 2,
           "label": "2"
+        },
+        {
+          "id": "c11",
+          "seme": "palla",
+          "valore": 3,
+          "label": "3"
         }
       ]
     },
@@ -4986,7 +4986,7 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 0,
-        "contese": 13,
+        "contese": 14,
         "vinte": 9,
         "falli": 9,
         "ammonizioni": 1,
@@ -5966,6 +5966,30 @@
       {
         "msg": "⚽ GOOOAL! Kolo Muani batte il portiere!",
         "classe": "goal"
+      },
+      {
+        "msg": "⚽ GOAL di Kolo Muani al 57'!",
+        "classe": "goal"
+      },
+      {
+        "msg": "🎙️ Kolo Muani esulta! TU 2-1 CPU.",
+        "classe": "goal"
+      },
+      {
+        "msg": "🎙️ Calcio d'inizio! CPU batte dal centro con Perrone.",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Perrone serve Diao in Z4.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Z4 superiore: Diao (CPU) contro Gatti (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Diao gioca 4🚩 → seme guida: Bandierina",
+        "classe": "highlight"
       }
     ],
     "cambi": [
@@ -5984,6 +6008,6 @@
         "entrante": "Kaiki"
       }
     ],
-    "secondiTrascorsi": 470
+    "secondiTrascorsi": 480
   }
 }

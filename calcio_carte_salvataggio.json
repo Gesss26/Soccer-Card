@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:24:27.567Z",
+  "data": "2026-12-27T10:24:33.691Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3786,7 +3786,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798367063561,
+    "timestamp": 1798367069689,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3806,16 +3806,16 @@
       }
     },
     "tempo": 2,
-    "mano": 12,
+    "mano": 13,
     "maxMani": 23,
     "punteggio": {
       "tu": 2,
       "cpu": 0
     },
-    "zonaPalla": 5,
-    "possessore": "tu",
-    "giocatorePalla": "tu_10",
-    "metaContesa": "inf",
+    "zonaPalla": 2,
+    "possessore": "cpu",
+    "giocatorePalla": "cpu_pan_3_sost",
+    "metaContesa": "sup",
     "mazzi": {
       "tu": [
         {
@@ -6257,6 +6257,14 @@
       {
         "msg": "🎙️ Kolo Muani esulta! TU 2-0 CPU.",
         "classe": "goal"
+      },
+      {
+        "msg": "🎙️ Calcio d'inizio! CPU batte dal centro con Fitz-Jim.",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Fitz-Jim serve Gineitis in Z2.",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -6289,6 +6297,6 @@
         "entrante": "Cambiaso"
       }
     ],
-    "secondiTrascorsi": 555
+    "secondiTrascorsi": 561
   }
 }

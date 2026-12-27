@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T11:02:25.943Z",
+  "data": "2026-12-27T11:02:36.601Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3855,7 +3855,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369341932,
+    "timestamp": 1798369352599,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3881,7 +3881,7 @@
     "maxMani": 23,
     "punteggio": {
       "tu": 1,
-      "cpu": 1
+      "cpu": 2
     },
     "zonaPalla": 5,
     "possessore": "cpu",
@@ -5142,7 +5142,7 @@
         ]
       },
       "cpu": {
-        "gol": 1,
+        "gol": 2,
         "tiri": 5,
         "parate": 2,
         "angoli": 0,
@@ -5161,6 +5161,10 @@
           {
             "nome": "Geubbels",
             "minuto": 34
+          },
+          {
+            "nome": "Monteiro",
+            "minuto": 55
           }
         ]
       }
@@ -6085,6 +6089,18 @@
       {
         "msg": "🎙️ Monteiro va al tiro!",
         "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Portiere sceglie gruppo 3 → settori 4,5,7,8.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Tiro di Monteiro: 2 + 3 + 6 = 11 → 2 (casella 2).",
+        "classe": ""
+      },
+      {
+        "msg": "⚽ GOOOAL! Monteiro batte il portiere!",
+        "classe": "goal"
       }
     ],
     "cambi": [
@@ -6110,6 +6126,6 @@
         "entrante": "Berisha"
       }
     ],
-    "secondiTrascorsi": 435
+    "secondiTrascorsi": 445
   }
 }

@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T09:58:09.665Z",
+  "data": "2026-12-27T09:58:24.662Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3704,7 +3704,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365485660,
+    "timestamp": 1798365500659,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3724,15 +3724,15 @@
       }
     },
     "tempo": 1,
-    "mano": 15,
+    "mano": 16,
     "maxMani": 23,
     "punteggio": {
       "tu": 0,
       "cpu": 1
     },
-    "zonaPalla": 4,
+    "zonaPalla": 5,
     "possessore": "tu",
-    "giocatorePalla": "tu_7",
+    "giocatorePalla": "tu_9",
     "metaContesa": "sup",
     "mazzi": {
       "tu": [
@@ -3939,12 +3939,6 @@
           "seme": "palla",
           "valore": 9,
           "label": "9"
-        },
-        {
-          "id": "c28",
-          "seme": "guantone",
-          "valore": 12,
-          "label": "Q"
         }
       ],
       "cpu": [
@@ -4151,12 +4145,6 @@
           "seme": "guantone",
           "valore": 3,
           "label": "3"
-        },
-        {
-          "id": "c44",
-          "seme": "bandierina",
-          "valore": 9,
-          "label": "9"
         }
       ]
     },
@@ -4239,6 +4227,18 @@
           "seme": "guantone",
           "valore": 7,
           "label": "7"
+        },
+        {
+          "id": "c3",
+          "seme": "palla",
+          "valore": 11,
+          "label": "J"
+        },
+        {
+          "id": "c8",
+          "seme": "palla",
+          "valore": 6,
+          "label": "6"
         }
       ],
       "cpu": [
@@ -4319,6 +4319,12 @@
           "seme": "guantone",
           "valore": 6,
           "label": "6"
+        },
+        {
+          "id": "c10",
+          "seme": "palla",
+          "valore": 4,
+          "label": "4"
         }
       ]
     },
@@ -4334,8 +4340,7 @@
       "passaggio-lungo",
       "gol-super",
       "passaggio-lungo",
-      "contrasto-sicuro",
-      "passaggio-lungo"
+      "contrasto-sicuro"
     ],
     "mani": {
       "tu": [
@@ -4346,31 +4351,19 @@
           "label": "4"
         },
         {
-          "id": "c3",
-          "seme": "palla",
-          "valore": 11,
-          "label": "J"
-        },
-        {
-          "id": "c8",
-          "seme": "palla",
-          "valore": 6,
-          "label": "6"
-        },
-        {
           "id": "c11",
           "seme": "palla",
           "valore": 3,
           "label": "3"
+        },
+        {
+          "id": "c28",
+          "seme": "guantone",
+          "valore": 12,
+          "label": "Q"
         }
       ],
       "cpu": [
-        {
-          "id": "c10",
-          "seme": "palla",
-          "valore": 4,
-          "label": "4"
-        },
         {
           "id": "c22",
           "seme": "coppa",
@@ -4388,6 +4381,12 @@
           "seme": "bandierina",
           "valore": 6,
           "label": "6"
+        },
+        {
+          "id": "c44",
+          "seme": "bandierina",
+          "valore": 9,
+          "label": "9"
         }
       ]
     },
@@ -4497,7 +4496,7 @@
           "zona": 4,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 8,
+          "stamina": 7,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4597,7 +4596,7 @@
           "zona": 2,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 8,
+          "stamina": 7,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4913,11 +4912,13 @@
     "invertiCoppie": false,
     "tuECasa": true,
     "bonus": {
-      "tu": [],
+      "tu": [
+        "passaggio-lungo"
+      ],
       "cpu": []
     },
     "streak": {
-      "tu": 2,
+      "tu": 0,
       "cpu": 0
     },
     "statistiche": {
@@ -4929,13 +4930,13 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 1,
-        "contese": 7,
-        "vinte": 7,
+        "contese": 8,
+        "vinte": 8,
         "falli": 3,
         "ammonizioni": 0,
         "espulsioni": 0,
         "sostituzioni": 0,
-        "bonusGuadagnati": 1,
+        "bonusGuadagnati": 2,
         "bonusUsati": 1,
         "marcatori": []
       },
@@ -5427,9 +5428,37 @@
       {
         "msg": "🎙️ Z4 superiore: Conceiçao (TU) contro Yan Couto (CPU).",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Conceiçao gioca J⚽ e impone il seme guida: Palla",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Yan Couto risponde con 4⚽",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Conceiçao J⚽ vs Yan Couto 4⚽ → vince Conceiçao (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Conceiçao vince il contrasto in Z4 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Conceiçao serve Woltemade in Z5.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Z5 superiore: Woltemade (TU) contro Chalobah (CPU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Woltemade gioca 6⚽ e impone il seme guida: Palla",
+        "classe": "highlight"
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 210
+    "secondiTrascorsi": 225
   }
 }

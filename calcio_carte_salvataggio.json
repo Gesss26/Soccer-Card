@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T11:06:40.935Z",
+  "data": "2026-12-27T11:06:51.664Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3859,7 +3859,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369596933,
+    "timestamp": 1798369607663,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3881,15 +3881,15 @@
       }
     },
     "tempo": 2,
-    "mano": 21,
+    "mano": 22,
     "maxMani": 23,
     "punteggio": {
       "tu": 2,
       "cpu": 2
     },
-    "zonaPalla": 3,
+    "zonaPalla": 2,
     "possessore": "tu",
-    "giocatorePalla": "tu_6",
+    "giocatorePalla": "tu_pan_5_sost",
     "metaContesa": "inf",
     "mazzi": {
       "tu": [
@@ -4204,6 +4204,12 @@
           "seme": "palla",
           "valore": 11,
           "label": "J"
+        },
+        {
+          "id": "c6",
+          "seme": "palla",
+          "valore": 8,
+          "label": "8"
         }
       ],
       "cpu": [
@@ -4476,6 +4482,12 @@
           "seme": "palla",
           "valore": 2,
           "label": "2"
+        },
+        {
+          "id": "c45",
+          "seme": "bandierina",
+          "valore": 8,
+          "label": "8"
         }
       ]
     },
@@ -4486,17 +4498,10 @@
       "tiro-fuori-area",
       "contrasto-sicuro",
       "tiro-fuori-area",
-      "gol-super",
-      "contrasto-sicuro"
+      "gol-super"
     ],
     "mani": {
       "tu": [
-        {
-          "id": "c6",
-          "seme": "palla",
-          "valore": 8,
-          "label": "8"
-        },
         {
           "id": "c7",
           "seme": "palla",
@@ -4522,12 +4527,6 @@
           "seme": "guantone",
           "valore": 2,
           "label": "2"
-        },
-        {
-          "id": "c45",
-          "seme": "bandierina",
-          "valore": 8,
-          "label": "8"
         },
         {
           "id": "c25",
@@ -4635,7 +4634,7 @@
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 7,
+          "stamina": 6,
           "staminaMax": 10,
           "falli": 2,
           "falliArea": 0,
@@ -4791,9 +4790,9 @@
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 7,
           "staminaMax": 10,
-          "falli": 0,
+          "falli": 1,
           "falliArea": 0,
           "ammonito": false,
           "espulso": false,
@@ -5126,12 +5125,13 @@
     "tuECasa": true,
     "bonus": {
       "tu": [
-        "parata-super"
+        "parata-super",
+        "contrasto-sicuro"
       ],
       "cpu": []
     },
     "streak": {
-      "tu": 2,
+      "tu": 0,
       "cpu": 0
     },
     "statistiche": {
@@ -5144,12 +5144,12 @@
         "fuori": 0,
         "rigori": 3,
         "contese": 22,
-        "vinte": 22,
+        "vinte": 23,
         "falli": 10,
         "ammonizioni": 1,
         "espulsioni": 0,
         "sostituzioni": 2,
-        "bonusGuadagnati": 4,
+        "bonusGuadagnati": 5,
         "bonusUsati": 3,
         "marcatori": [
           {
@@ -5172,7 +5172,7 @@
         "rigori": 2,
         "contese": 21,
         "vinte": 20,
-        "falli": 8,
+        "falli": 9,
         "ammonizioni": 1,
         "espulsioni": 0,
         "sostituzioni": 2,
@@ -6702,6 +6702,34 @@
       {
         "msg": "🎙️ Z3 inferiore: McKennie (TU) contro Ngom (CPU).",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ McKennie gioca 8⚽ e impone il seme guida: Palla",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Ngom risponde con 8🚩 — FALLO!",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ McKennie 8⚽ vs Ngom 8🚩 → vince McKennie (Attaccante col seme guida)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🟨 Fallo di Ngom (1 falli totali)",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ McKennie vince il contrasto in Z3 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🟨 Fallo del difensore fuori area — punizione (nessun rigore).",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ McKennie serve Nico Gonzalez in Z2.",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -6734,6 +6762,6 @@
         "entrante": "Siebert"
       }
     ],
-    "secondiTrascorsi": 690
+    "secondiTrascorsi": 700
   }
 }

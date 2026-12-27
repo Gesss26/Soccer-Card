@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:58:58.816Z",
+  "data": "2026-12-27T10:59:06.029Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3855,7 +3855,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369134813,
+    "timestamp": 1798369142028,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3877,7 +3877,7 @@
       }
     },
     "tempo": 1,
-    "mano": 15,
+    "mano": 16,
     "maxMani": 23,
     "punteggio": {
       "tu": 0,
@@ -4092,12 +4092,6 @@
           "seme": "guantone",
           "valore": 5,
           "label": "5"
-        },
-        {
-          "id": "c2",
-          "seme": "palla",
-          "valore": 12,
-          "label": "Q"
         }
       ],
       "cpu": [
@@ -4304,12 +4298,6 @@
           "seme": "guantone",
           "valore": 14,
           "label": "A"
-        },
-        {
-          "id": "c1",
-          "seme": "palla",
-          "valore": 13,
-          "label": "K"
         }
       ]
     },
@@ -4398,6 +4386,12 @@
           "seme": "coppa",
           "valore": 7,
           "label": "7"
+        },
+        {
+          "id": "c31",
+          "seme": "guantone",
+          "valore": 9,
+          "label": "9"
         }
       ],
       "cpu": [
@@ -4484,6 +4478,12 @@
           "seme": "bandierina",
           "valore": 6,
           "label": "6"
+        },
+        {
+          "id": "c37",
+          "seme": "guantone",
+          "valore": 3,
+          "label": "3"
         }
       ]
     },
@@ -4498,8 +4498,7 @@
       "contrasto-sicuro",
       "parata-super",
       "gol-super",
-      "gol-super",
-      "passaggio-lungo"
+      "gol-super"
     ],
     "mani": {
       "tu": [
@@ -4516,10 +4515,10 @@
           "label": "9"
         },
         {
-          "id": "c31",
-          "seme": "guantone",
-          "valore": 9,
-          "label": "9"
+          "id": "c2",
+          "seme": "palla",
+          "valore": 12,
+          "label": "Q"
         }
       ],
       "cpu": [
@@ -4536,10 +4535,10 @@
           "label": "2"
         },
         {
-          "id": "c37",
-          "seme": "guantone",
-          "valore": 3,
-          "label": "3"
+          "id": "c1",
+          "seme": "palla",
+          "valore": 13,
+          "label": "K"
         }
       ]
     },
@@ -4691,7 +4690,7 @@
           "zona": 5,
           "ruolo": "ATT",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4735,7 +4734,7 @@
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -5065,13 +5064,15 @@
     "invertiCoppie": false,
     "tuECasa": true,
     "bonus": {
-      "tu": [],
+      "tu": [
+        "passaggio-lungo"
+      ],
       "cpu": [
         "parata-super"
       ]
     },
     "streak": {
-      "tu": 2,
+      "tu": 0,
       "cpu": 0
     },
     "statistiche": {
@@ -5083,13 +5084,13 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 0,
-        "contese": 7,
-        "vinte": 7,
+        "contese": 8,
+        "vinte": 8,
         "falli": 3,
         "ammonizioni": 0,
         "espulsioni": 0,
         "sostituzioni": 0,
-        "bonusGuadagnati": 1,
+        "bonusGuadagnati": 2,
         "bonusUsati": 1,
         "marcatori": []
       },
@@ -5576,9 +5577,29 @@
       {
         "msg": "🎙️ Yildiz serve Kolo Muani in Z5.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z5 inferiore: Kolo Muani (TU) contro Tiago Gabriel (CPU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Kolo Muani gioca 9🧤 e impone il seme guida: Guantone",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Tiago Gabriel risponde con 3🧤",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Kolo Muani 9🧤 vs Tiago Gabriel 3🧤 → vince Kolo Muani (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Kolo Muani vince il contrasto in Z5 e avanza!",
+        "classe": "highlight"
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 227
+    "secondiTrascorsi": 235
   }
 }

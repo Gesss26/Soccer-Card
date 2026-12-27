@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:21:47.161Z",
+  "data": "2026-12-27T10:21:58.839Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3786,7 +3786,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366903158,
+    "timestamp": 1798366914837,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3806,16 +3806,16 @@
       }
     },
     "tempo": 2,
-    "mano": 4,
+    "mano": 5,
     "maxMani": 23,
     "punteggio": {
       "tu": 1,
       "cpu": 0
     },
-    "zonaPalla": 2,
+    "zonaPalla": 3,
     "possessore": "tu",
-    "giocatorePalla": "tu_3",
-    "metaContesa": "sup",
+    "giocatorePalla": "tu_6",
+    "metaContesa": "inf",
     "mazzi": {
       "tu": [
         {
@@ -3955,12 +3955,6 @@
           "seme": "bandierina",
           "valore": 7,
           "label": "7"
-        },
-        {
-          "id": "c47",
-          "seme": "bandierina",
-          "valore": 6,
-          "label": "6"
         }
       ],
       "cpu": [
@@ -4095,12 +4089,6 @@
           "seme": "bandierina",
           "valore": 8,
           "label": "8"
-        },
-        {
-          "id": "c8",
-          "seme": "palla",
-          "valore": 6,
-          "label": "6"
         }
       ]
     },
@@ -4255,6 +4243,12 @@
           "seme": "guantone",
           "valore": 12,
           "label": "Q"
+        },
+        {
+          "id": "c40",
+          "seme": "bandierina",
+          "valore": 13,
+          "label": "K"
         }
       ],
       "cpu": [
@@ -4413,6 +4407,12 @@
           "seme": "guantone",
           "valore": 11,
           "label": "J"
+        },
+        {
+          "id": "c46",
+          "seme": "bandierina",
+          "valore": 7,
+          "label": "7"
         }
       ]
     },
@@ -4431,12 +4431,6 @@
     "mani": {
       "tu": [
         {
-          "id": "c40",
-          "seme": "bandierina",
-          "valore": 13,
-          "label": "K"
-        },
-        {
           "id": "c43",
           "seme": "bandierina",
           "valore": 10,
@@ -4447,6 +4441,12 @@
           "seme": "guantone",
           "valore": 14,
           "label": "A"
+        },
+        {
+          "id": "c47",
+          "seme": "bandierina",
+          "valore": 6,
+          "label": "6"
         }
       ],
       "cpu": [
@@ -4463,10 +4463,10 @@
           "label": "2"
         },
         {
-          "id": "c46",
-          "seme": "bandierina",
-          "valore": 7,
-          "label": "7"
+          "id": "c8",
+          "seme": "palla",
+          "valore": 6,
+          "label": "6"
         }
       ]
     },
@@ -4520,7 +4520,7 @@
           "zona": 2,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 5,
+          "stamina": 4,
           "staminaMax": 10,
           "falli": 2,
           "falliArea": 0,
@@ -4732,7 +4732,7 @@
           "zona": 4,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -5030,7 +5030,7 @@
       "cpu": []
     },
     "streak": {
-      "tu": 1,
+      "tu": 2,
       "cpu": 0
     },
     "statistiche": {
@@ -5042,8 +5042,8 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 2,
-        "contese": 14,
-        "vinte": 20,
+        "contese": 15,
+        "vinte": 21,
         "falli": 3,
         "ammonizioni": 0,
         "espulsioni": 0,
@@ -5940,6 +5940,30 @@
       {
         "msg": "🎙️ Bremer serve Lucumì in Z2.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z2 superiore: Lucumì (TU) contro Gineitis (CPU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Lucumì gioca K🚩 e impone il seme guida: Bandierina",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Gineitis risponde con 7🚩",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Lucumì K🚩 vs Gineitis 7🚩 → vince Lucumì (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Lucumì vince il contrasto in Z2 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Lucumì serve McKennie in Z3.",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -5958,6 +5982,6 @@
         "entrante": "Gineitis"
       }
     ],
-    "secondiTrascorsi": 394
+    "secondiTrascorsi": 406
   }
 }

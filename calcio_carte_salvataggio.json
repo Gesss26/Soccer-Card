@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T11:02:17.221Z",
+  "data": "2026-12-27T11:02:25.943Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3855,7 +3855,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369333214,
+    "timestamp": 1798369341932,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3877,7 +3877,7 @@
       }
     },
     "tempo": 2,
-    "mano": 5,
+    "mano": 6,
     "maxMani": 23,
     "punteggio": {
       "tu": 1,
@@ -4020,12 +4020,6 @@
           "seme": "palla",
           "valore": 3,
           "label": "3"
-        },
-        {
-          "id": "c36",
-          "seme": "guantone",
-          "valore": 4,
-          "label": "4"
         }
       ],
       "cpu": [
@@ -4160,12 +4154,6 @@
           "seme": "coppa",
           "valore": 9,
           "label": "9"
-        },
-        {
-          "id": "c21",
-          "seme": "coppa",
-          "valore": 6,
-          "label": "6"
         }
       ]
     },
@@ -4326,6 +4314,12 @@
           "seme": "coppa",
           "valore": 5,
           "label": "5"
+        },
+        {
+          "id": "c36",
+          "seme": "guantone",
+          "valore": 4,
+          "label": "4"
         }
       ],
       "cpu": [
@@ -4484,6 +4478,12 @@
           "seme": "bandierina",
           "valore": 12,
           "label": "Q"
+        },
+        {
+          "id": "c33",
+          "seme": "guantone",
+          "valore": 7,
+          "label": "7"
         }
       ]
     },
@@ -4534,10 +4534,10 @@
           "label": "3"
         },
         {
-          "id": "c33",
-          "seme": "guantone",
-          "valore": 7,
-          "label": "7"
+          "id": "c21",
+          "seme": "coppa",
+          "valore": 6,
+          "label": "6"
         }
       ]
     },
@@ -4549,7 +4549,7 @@
           "zona": 0,
           "ruolo": "POR",
           "portiere": true,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4577,7 +4577,7 @@
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4845,7 +4845,7 @@
           "zona": 5,
           "ruolo": "ATT",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -5115,7 +5115,7 @@
     },
     "streak": {
       "tu": 0,
-      "cpu": 1
+      "cpu": 2
     },
     "statistiche": {
       "tu": {
@@ -5143,14 +5143,14 @@
       },
       "cpu": {
         "gol": 1,
-        "tiri": 4,
+        "tiri": 5,
         "parate": 2,
         "angoli": 0,
         "pali": 1,
         "fuori": 0,
         "rigori": 2,
-        "contese": 13,
-        "vinte": 14,
+        "contese": 14,
+        "vinte": 15,
         "falli": 4,
         "ammonizioni": 0,
         "espulsioni": 0,
@@ -6057,6 +6057,34 @@
       {
         "msg": "🎙️ Coulibaly serve Monteiro in Z5.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z5 inferiore: Monteiro (CPU) contro Bremer (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Monteiro gioca 7🧤 → seme guida: Guantone",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Bremer risponde con 4🧤",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Monteiro 7🧤 vs Bremer 4🧤 → vince Monteiro (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Monteiro vince il contrasto in Z5 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🧤 Vicario si prepara al tiro (stamina 8/10)",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Monteiro va al tiro!",
+        "classe": "highlight"
       }
     ],
     "cambi": [
@@ -6082,6 +6110,6 @@
         "entrante": "Berisha"
       }
     ],
-    "secondiTrascorsi": 426
+    "secondiTrascorsi": 435
   }
 }

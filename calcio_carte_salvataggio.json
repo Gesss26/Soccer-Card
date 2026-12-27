@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T11:00:25.936Z",
+  "data": "2026-12-27T11:00:35.745Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3855,7 +3855,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369221930,
+    "timestamp": 1798369231744,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3877,15 +3877,15 @@
       }
     },
     "tempo": 1,
-    "mano": 19,
+    "mano": 20,
     "maxMani": 23,
     "punteggio": {
       "tu": 0,
       "cpu": 1
     },
-    "zonaPalla": 4,
+    "zonaPalla": 5,
     "possessore": "tu",
-    "giocatorePalla": "tu_7",
+    "giocatorePalla": "tu_9",
     "metaContesa": "sup",
     "mazzi": {
       "tu": [
@@ -4362,6 +4362,12 @@
           "seme": "bandierina",
           "valore": 8,
           "label": "8"
+        },
+        {
+          "id": "c2",
+          "seme": "palla",
+          "valore": 12,
+          "label": "Q"
         }
       ],
       "cpu": [
@@ -4472,6 +4478,12 @@
           "seme": "guantone",
           "valore": 11,
           "label": "J"
+        },
+        {
+          "id": "c11",
+          "seme": "palla",
+          "valore": 3,
+          "label": "3"
         }
       ]
     },
@@ -4502,12 +4514,6 @@
           "label": "9"
         },
         {
-          "id": "c2",
-          "seme": "palla",
-          "valore": 12,
-          "label": "Q"
-        },
-        {
           "id": "c4",
           "seme": "palla",
           "valore": 10,
@@ -4515,12 +4521,6 @@
         }
       ],
       "cpu": [
-        {
-          "id": "c11",
-          "seme": "palla",
-          "valore": 3,
-          "label": "3"
-        },
         {
           "id": "c51",
           "seme": "bandierina",
@@ -4647,7 +4647,7 @@
           "zona": 4,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4747,7 +4747,7 @@
           "zona": 2,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -5101,7 +5101,7 @@
       ]
     },
     "streak": {
-      "tu": 0,
+      "tu": 1,
       "cpu": 0
     },
     "statistiche": {
@@ -5114,7 +5114,7 @@
         "fuori": 0,
         "rigori": 0,
         "contese": 9,
-        "vinte": 8,
+        "vinte": 9,
         "falli": 4,
         "ammonizioni": 1,
         "espulsioni": 0,
@@ -5771,6 +5771,26 @@
       {
         "msg": "🎙️ Z4 superiore: Conceiçao (TU) contro D. Veiga (CPU).",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Conceiçao gioca Q⚽ e impone il seme guida: Palla",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ D. Veiga risponde con 3⚽",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Conceiçao Q⚽ vs D. Veiga 3⚽ → vince Conceiçao (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Conceiçao vince il contrasto in Z4 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Conceiçao serve Woltemade in Z5.",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -5789,6 +5809,6 @@
         "entrante": "Nico Gonzalez"
       }
     ],
-    "secondiTrascorsi": 315
+    "secondiTrascorsi": 324
   }
 }

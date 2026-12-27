@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:22:21.747Z",
+  "data": "2026-12-27T10:22:28.621Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3786,7 +3786,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366937742,
+    "timestamp": 1798366944611,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3937,12 +3937,6 @@
           "seme": "coppa",
           "valore": 7,
           "label": "7"
-        },
-        {
-          "id": "c18",
-          "seme": "coppa",
-          "valore": 9,
-          "label": "9"
         }
       ],
       "cpu": [
@@ -4059,12 +4053,6 @@
           "seme": "coppa",
           "valore": 11,
           "label": "J"
-        },
-        {
-          "id": "c19",
-          "seme": "coppa",
-          "valore": 8,
-          "label": "8"
         }
       ]
     },
@@ -4237,6 +4225,12 @@
           "seme": "bandierina",
           "valore": 7,
           "label": "7"
+        },
+        {
+          "id": "c47",
+          "seme": "bandierina",
+          "valore": 6,
+          "label": "6"
         }
       ],
       "cpu": [
@@ -4413,6 +4407,12 @@
           "seme": "bandierina",
           "valore": 2,
           "label": "2"
+        },
+        {
+          "id": "c19",
+          "seme": "coppa",
+          "valore": 8,
+          "label": "8"
         }
       ]
     },
@@ -4437,16 +4437,16 @@
           "label": "A"
         },
         {
-          "id": "c47",
-          "seme": "bandierina",
-          "valore": 6,
-          "label": "6"
-        },
-        {
           "id": "c4",
           "seme": "palla",
           "valore": 10,
           "label": "10"
+        },
+        {
+          "id": "c18",
+          "seme": "coppa",
+          "valore": 9,
+          "label": "9"
         }
       ],
       "cpu": [
@@ -4662,10 +4662,10 @@
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
-          "falli": 0,
-          "falliArea": 0,
+          "falli": 2,
+          "falliArea": 1,
           "ammonito": false,
           "espulso": false,
           "nome": "Comert"
@@ -5042,7 +5042,7 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 2,
-        "contese": 17,
+        "contese": 18,
         "vinte": 23,
         "falli": 3,
         "ammonizioni": 0,
@@ -5067,7 +5067,7 @@
         "rigori": 0,
         "contese": 11,
         "vinte": 5,
-        "falli": 6,
+        "falli": 7,
         "ammonizioni": 1,
         "espulsioni": 0,
         "sostituzioni": 2,
@@ -6012,6 +6012,26 @@
       {
         "msg": "🎙️ Conceiçao serve Kolo Muani in Z5.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z5 inferiore: Kolo Muani (TU) contro Comert (CPU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Kolo Muani gioca 6🚩 e impone il seme guida: Bandierina",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Comert risponde con 8🏆 — FALLO!",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Kolo Muani 6🚩 vs Comert 8🏆 → vince Kolo Muani (Attaccante col seme guida)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🟨 Fallo di Comert (2 falli totali, 1 in area)",
+        "classe": "parata"
       }
     ],
     "cambi": [
@@ -6030,6 +6050,6 @@
         "entrante": "Gineitis"
       }
     ],
-    "secondiTrascorsi": 429
+    "secondiTrascorsi": 436
   }
 }

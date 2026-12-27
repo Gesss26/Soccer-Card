@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T09:57:09.674Z",
+  "data": "2026-12-27T09:57:20.336Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3704,7 +3704,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365425668,
+    "timestamp": 1798365436333,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3724,16 +3724,16 @@
       }
     },
     "tempo": 1,
-    "mano": 11,
+    "mano": 12,
     "maxMani": 23,
     "punteggio": {
       "tu": 0,
       "cpu": 1
     },
-    "zonaPalla": 2,
+    "zonaPalla": 3,
     "possessore": "tu",
-    "giocatorePalla": "tu_4",
-    "metaContesa": "inf",
+    "giocatorePalla": "tu_5",
+    "metaContesa": "sup",
     "mazzi": {
       "tu": [
         {
@@ -4263,6 +4263,12 @@
           "seme": "guantone",
           "valore": 9,
           "label": "9"
+        },
+        {
+          "id": "c40",
+          "seme": "bandierina",
+          "valore": 13,
+          "label": "K"
         }
       ],
       "cpu": [
@@ -4319,6 +4325,12 @@
           "seme": "guantone",
           "valore": 8,
           "label": "8"
+        },
+        {
+          "id": "c18",
+          "seme": "coppa",
+          "valore": 9,
+          "label": "9"
         }
       ]
     },
@@ -4347,12 +4359,6 @@
           "label": "4"
         },
         {
-          "id": "c40",
-          "seme": "bandierina",
-          "valore": 13,
-          "label": "K"
-        },
-        {
           "id": "c3",
           "seme": "palla",
           "valore": 11,
@@ -4377,12 +4383,6 @@
           "seme": "coppa",
           "valore": 5,
           "label": "5"
-        },
-        {
-          "id": "c18",
-          "seme": "coppa",
-          "valore": 9,
-          "label": "9"
         },
         {
           "id": "c24",
@@ -4456,7 +4456,7 @@
           "zona": 2,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4668,9 +4668,9 @@
           "zona": 4,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 8,
           "staminaMax": 10,
-          "falli": 0,
+          "falli": 1,
           "falliArea": 0,
           "ammonito": false,
           "espulso": false,
@@ -4918,7 +4918,7 @@
       "cpu": []
     },
     "streak": {
-      "tu": 1,
+      "tu": 2,
       "cpu": 0
     },
     "statistiche": {
@@ -4931,7 +4931,7 @@
         "fuori": 0,
         "rigori": 1,
         "contese": 4,
-        "vinte": 3,
+        "vinte": 4,
         "falli": 3,
         "ammonizioni": 0,
         "espulsioni": 0,
@@ -4950,7 +4950,7 @@
         "rigori": 0,
         "contese": 6,
         "vinte": 6,
-        "falli": 1,
+        "falli": 2,
         "ammonizioni": 0,
         "espulsioni": 0,
         "sostituzioni": 0,
@@ -5284,9 +5284,37 @@
       {
         "msg": "🎙️ Z2 inferiore: Celik (TU) contro Nico Paz (CPU).",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Celik gioca K🚩 e impone il seme guida: Bandierina",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Nico Paz risponde con 9🏆 — FALLO!",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Celik K🚩 vs Nico Paz 9🏆 → vince Celik (Attaccante col seme guida)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🟨 Fallo di Nico Paz (1 falli totali)",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Celik vince il contrasto in Z2 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🟨 Fallo del difensore fuori area — punizione (nessun rigore).",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Celik serve Douglas Luiz in Z3.",
+        "classe": ""
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 150
+    "secondiTrascorsi": 160
   }
 }

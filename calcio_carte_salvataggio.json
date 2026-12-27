@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:56:41.715Z",
+  "data": "2026-12-27T10:56:49.456Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3855,7 +3855,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798368997713,
+    "timestamp": 1798369005455,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3877,7 +3877,7 @@
       }
     },
     "tempo": 1,
-    "mano": 6,
+    "mano": 7,
     "maxMani": 23,
     "punteggio": {
       "tu": 0,
@@ -4146,12 +4146,6 @@
           "seme": "guantone",
           "valore": 10,
           "label": "10"
-        },
-        {
-          "id": "c0",
-          "seme": "palla",
-          "valore": 14,
-          "label": "A"
         }
       ],
       "cpu": [
@@ -4412,12 +4406,6 @@
           "seme": "bandierina",
           "valore": 2,
           "label": "2"
-        },
-        {
-          "id": "c9",
-          "seme": "palla",
-          "valore": 5,
-          "label": "5"
         }
       ]
     },
@@ -4452,6 +4440,12 @@
           "seme": "bandierina",
           "valore": 11,
           "label": "J"
+        },
+        {
+          "id": "c0",
+          "seme": "palla",
+          "valore": 14,
+          "label": "A"
         }
       ],
       "cpu": [
@@ -4484,6 +4478,12 @@
           "seme": "palla",
           "valore": 7,
           "label": "7"
+        },
+        {
+          "id": "c9",
+          "seme": "palla",
+          "valore": 5,
+          "label": "5"
         }
       ]
     },
@@ -4500,7 +4500,6 @@
       "gol-super",
       "gol-super",
       "passaggio-lungo",
-      "parata-super",
       "parata-super"
     ],
     "mani": {
@@ -4679,7 +4678,7 @@
           "zona": 5,
           "ruolo": "ATT",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4723,7 +4722,7 @@
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -5067,13 +5066,15 @@
     "invertiCoppie": false,
     "tuECasa": true,
     "bonus": {
-      "tu": [],
+      "tu": [
+        "parata-super"
+      ],
       "cpu": [
         "passaggio-lungo"
       ]
     },
     "streak": {
-      "tu": 2,
+      "tu": 0,
       "cpu": 0
     },
     "statistiche": {
@@ -5085,13 +5086,13 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 0,
-        "contese": 2,
-        "vinte": 2,
+        "contese": 3,
+        "vinte": 3,
         "falli": 1,
         "ammonizioni": 0,
         "espulsioni": 0,
         "sostituzioni": 0,
-        "bonusGuadagnati": 0,
+        "bonusGuadagnati": 1,
         "bonusUsati": 0,
         "marcatori": []
       },
@@ -5290,9 +5291,29 @@
       {
         "msg": "🎙️ Yildiz serve Woltemade in Z5.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z5 superiore: Woltemade (TU) contro Gaspar (CPU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Woltemade gioca A⚽ e impone il seme guida: Palla",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Gaspar risponde con 5⚽",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Woltemade A⚽ vs Gaspar 5⚽ → vince Woltemade (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Woltemade vince il contrasto in Z5 e avanza!",
+        "classe": "highlight"
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 90
+    "secondiTrascorsi": 98
   }
 }

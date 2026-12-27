@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:17:57.565Z",
+  "data": "2026-12-27T10:18:06.108Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3782,7 +3782,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366673560,
+    "timestamp": 1798366682105,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3808,10 +3808,10 @@
       "tu": 0,
       "cpu": 0
     },
-    "zonaPalla": 1,
-    "possessore": "tu",
-    "giocatorePalla": "tu_9",
-    "metaContesa": "sup",
+    "zonaPalla": 3,
+    "possessore": "cpu",
+    "giocatorePalla": "cpu_6",
+    "metaContesa": "inf",
     "mazzi": {
       "tu": [
         {
@@ -5023,7 +5023,7 @@
       "cpu": {
         "gol": 0,
         "tiri": 0,
-        "parate": 2,
+        "parate": 3,
         "angoli": 0,
         "pali": 0,
         "fuori": 0,
@@ -5399,9 +5399,17 @@
       {
         "msg": "🎙️ Portiere sceglie gruppo 2 → settori 2,3,5,6.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Tiro di Woltemade: dado 5 (casella 5).",
+        "classe": ""
+      },
+      {
+        "msg": "🧤 PARATA! Il portiere ferma Woltemade.",
+        "classe": "parata"
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 165
+    "secondiTrascorsi": 173
   }
 }

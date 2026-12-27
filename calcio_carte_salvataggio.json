@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:03:51.316Z",
+  "data": "2026-12-27T10:03:58.677Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3712,7 +3712,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365827314,
+    "timestamp": 1798365834670,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -4402,7 +4402,7 @@
           "zona": 0,
           "ruolo": "POR",
           "portiere": true,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4430,7 +4430,7 @@
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 8,
+          "stamina": 7,
           "staminaMax": 10,
           "falli": 2,
           "falliArea": 1,
@@ -4698,7 +4698,7 @@
           "zona": 5,
           "ruolo": "ATT",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4966,7 +4966,7 @@
     },
     "streak": {
       "tu": 0,
-      "cpu": 1
+      "cpu": 2
     },
     "statistiche": {
       "tu": {
@@ -5002,14 +5002,14 @@
       },
       "cpu": {
         "gol": 1,
-        "tiri": 1,
+        "tiri": 2,
         "parate": 2,
         "angoli": 0,
         "pali": 0,
         "fuori": 0,
-        "rigori": 0,
+        "rigori": 1,
         "contese": 16,
-        "vinte": 10,
+        "vinte": 11,
         "falli": 10,
         "ammonizioni": 2,
         "espulsioni": 0,
@@ -6176,6 +6176,26 @@
       {
         "msg": "🟨 Fallo di Bremer (2 falli totali, 1 in area)",
         "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Baturina vince il contrasto in Z5 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "⚽ RIGORE per fallo del difensore in area!",
+        "classe": "goal"
+      },
+      {
+        "msg": "🧤 Vicario si prepara al tiro (stamina 9/10)",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Baturina va al tiro SU RIGORE!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Portiere sceglie gruppo 4 → settori 5,6,8,9.",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -6201,6 +6221,6 @@
         "entrante": "Kempf"
       }
     ],
-    "secondiTrascorsi": 547
+    "secondiTrascorsi": 555
   }
 }

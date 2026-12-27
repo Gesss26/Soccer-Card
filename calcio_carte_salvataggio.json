@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T11:06:28.858Z",
+  "data": "2026-12-27T11:06:40.935Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3859,7 +3859,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369584856,
+    "timestamp": 1798369596933,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3881,15 +3881,15 @@
       }
     },
     "tempo": 2,
-    "mano": 20,
+    "mano": 21,
     "maxMani": 23,
     "punteggio": {
       "tu": 2,
       "cpu": 2
     },
-    "zonaPalla": 4,
+    "zonaPalla": 3,
     "possessore": "tu",
-    "giocatorePalla": "tu_4",
+    "giocatorePalla": "tu_6",
     "metaContesa": "inf",
     "mazzi": {
       "tu": [
@@ -3910,24 +3910,6 @@
           "seme": "guantone",
           "valore": 11,
           "label": "J"
-        },
-        {
-          "id": "c8",
-          "seme": "palla",
-          "valore": 6,
-          "label": "6"
-        },
-        {
-          "id": "c47",
-          "seme": "bandierina",
-          "valore": 6,
-          "label": "6"
-        },
-        {
-          "id": "c7",
-          "seme": "palla",
-          "valore": 7,
-          "label": "7"
         }
       ],
       "cpu": [
@@ -3948,24 +3930,6 @@
           "seme": "palla",
           "valore": 6,
           "label": "6"
-        },
-        {
-          "id": "c20",
-          "seme": "coppa",
-          "valore": 7,
-          "label": "7"
-        },
-        {
-          "id": "c25",
-          "seme": "coppa",
-          "valore": 2,
-          "label": "2"
-        },
-        {
-          "id": "c45",
-          "seme": "bandierina",
-          "valore": 8,
-          "label": "8"
         }
       ]
     },
@@ -4234,6 +4198,12 @@
           "seme": "guantone",
           "valore": 12,
           "label": "Q"
+        },
+        {
+          "id": "c3",
+          "seme": "palla",
+          "valore": 11,
+          "label": "J"
         }
       ],
       "cpu": [
@@ -4500,6 +4470,12 @@
           "seme": "guantone",
           "valore": 5,
           "label": "5"
+        },
+        {
+          "id": "c12",
+          "seme": "palla",
+          "valore": 2,
+          "label": "2"
         }
       ]
     },
@@ -4522,10 +4498,22 @@
           "label": "8"
         },
         {
-          "id": "c3",
+          "id": "c7",
           "seme": "palla",
-          "valore": 11,
-          "label": "J"
+          "valore": 7,
+          "label": "7"
+        },
+        {
+          "id": "c47",
+          "seme": "bandierina",
+          "valore": 6,
+          "label": "6"
+        },
+        {
+          "id": "c8",
+          "seme": "palla",
+          "valore": 6,
+          "label": "6"
         }
       ],
       "cpu": [
@@ -4536,10 +4524,22 @@
           "label": "2"
         },
         {
-          "id": "c12",
-          "seme": "palla",
+          "id": "c45",
+          "seme": "bandierina",
+          "valore": 8,
+          "label": "8"
+        },
+        {
+          "id": "c25",
+          "seme": "coppa",
           "valore": 2,
           "label": "2"
+        },
+        {
+          "id": "c20",
+          "seme": "coppa",
+          "valore": 7,
+          "label": "7"
         }
       ]
     },
@@ -4607,7 +4607,7 @@
           "zona": 2,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 7,
+          "stamina": 6,
           "staminaMax": 10,
           "falli": 1,
           "falliArea": 0,
@@ -4819,7 +4819,7 @@
           "zona": 4,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 8,
+          "stamina": 7,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -5131,7 +5131,7 @@
       "cpu": []
     },
     "streak": {
-      "tu": 1,
+      "tu": 2,
       "cpu": 0
     },
     "statistiche": {
@@ -5143,8 +5143,8 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 3,
-        "contese": 20,
-        "vinte": 21,
+        "contese": 22,
+        "vinte": 22,
         "falli": 10,
         "ammonizioni": 1,
         "espulsioni": 0,
@@ -6674,6 +6674,34 @@
       {
         "msg": "🎙️ Gatti serve Celik in Z4.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z4 inferiore: Celik (TU) contro Pierotti (CPU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Celik gioca J⚽ e impone il seme guida: Palla",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Pierotti risponde con 2⚽",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Celik J⚽ vs Pierotti 2⚽ → vince Celik (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Celik vince il contrasto in Z4 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Celik serve McKennie in Z3.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Z3 inferiore: McKennie (TU) contro Ngom (CPU).",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -6706,6 +6734,6 @@
         "entrante": "Siebert"
       }
     ],
-    "secondiTrascorsi": 677
+    "secondiTrascorsi": 690
   }
 }

@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T09:56:32.607Z",
+  "data": "2026-12-27T09:56:39.666Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3704,7 +3704,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365388603,
+    "timestamp": 1798365395661,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3987,12 +3987,6 @@
           "seme": "bandierina",
           "valore": 13,
           "label": "K"
-        },
-        {
-          "id": "c23",
-          "seme": "coppa",
-          "valore": 4,
-          "label": "4"
         }
       ],
       "cpu": [
@@ -4247,12 +4241,6 @@
           "seme": "coppa",
           "valore": 5,
           "label": "5"
-        },
-        {
-          "id": "c10",
-          "seme": "palla",
-          "valore": 4,
-          "label": "4"
         }
       ]
     },
@@ -4331,6 +4319,12 @@
           "seme": "palla",
           "valore": 12,
           "label": "Q"
+        },
+        {
+          "id": "c3",
+          "seme": "palla",
+          "valore": 11,
+          "label": "J"
         }
       ]
     },
@@ -4369,6 +4363,12 @@
           "seme": "guantone",
           "valore": 10,
           "label": "10"
+        },
+        {
+          "id": "c23",
+          "seme": "coppa",
+          "valore": 4,
+          "label": "4"
         }
       ],
       "cpu": [
@@ -4385,10 +4385,10 @@
           "label": "10"
         },
         {
-          "id": "c3",
+          "id": "c10",
           "seme": "palla",
-          "valore": 11,
-          "label": "J"
+          "valore": 4,
+          "label": "4"
         }
       ]
     },
@@ -4948,7 +4948,7 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 0,
-        "contese": 4,
+        "contese": 5,
         "vinte": 5,
         "falli": 1,
         "ammonizioni": 0,
@@ -5208,9 +5208,17 @@
       {
         "msg": "🎙️ Perrone serve Diao in Z2.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z2 superiore: Diao (CPU) contro Lucumì (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Diao gioca J⚽ → seme guida: Palla",
+        "classe": "highlight"
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 112
+    "secondiTrascorsi": 120
   }
 }

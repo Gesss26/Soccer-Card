@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:17:28.770Z",
+  "data": "2026-12-27T10:17:42.571Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3782,7 +3782,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366644766,
+    "timestamp": 1798366658568,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3802,16 +3802,16 @@
       }
     },
     "tempo": 1,
-    "mano": 9,
+    "mano": 10,
     "maxMani": 23,
     "punteggio": {
       "tu": 0,
       "cpu": 0
     },
-    "zonaPalla": 2,
+    "zonaPalla": 1,
     "possessore": "tu",
-    "giocatorePalla": "tu_8",
-    "metaContesa": "inf",
+    "giocatorePalla": "tu_9",
+    "metaContesa": "sup",
     "mazzi": {
       "tu": [
         {
@@ -4047,12 +4047,6 @@
           "seme": "bandierina",
           "valore": 12,
           "label": "Q"
-        },
-        {
-          "id": "c0",
-          "seme": "palla",
-          "valore": 14,
-          "label": "A"
         }
       ],
       "cpu": [
@@ -4289,12 +4283,6 @@
           "seme": "guantone",
           "valore": 2,
           "label": "2"
-        },
-        {
-          "id": "c5",
-          "seme": "palla",
-          "valore": 9,
-          "label": "9"
         }
       ]
     },
@@ -4353,6 +4341,12 @@
           "seme": "palla",
           "valore": 6,
           "label": "6"
+        },
+        {
+          "id": "c0",
+          "seme": "palla",
+          "valore": 14,
+          "label": "A"
         }
       ],
       "cpu": [
@@ -4409,6 +4403,12 @@
           "seme": "palla",
           "valore": 5,
           "label": "5"
+        },
+        {
+          "id": "c5",
+          "seme": "palla",
+          "valore": 9,
+          "label": "9"
         }
       ]
     },
@@ -4425,8 +4425,7 @@
       "parata-super",
       "gol-super",
       "passaggio-lungo",
-      "parata-super",
-      "contrasto-sicuro"
+      "parata-super"
     ],
     "mani": {
       "tu": [
@@ -4590,7 +4589,7 @@
           "zona": 4,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4690,7 +4689,7 @@
           "zona": 2,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4993,12 +4992,13 @@
     "tuECasa": false,
     "bonus": {
       "tu": [
-        "parata-super"
+        "parata-super",
+        "contrasto-sicuro"
       ],
       "cpu": []
     },
     "streak": {
-      "tu": 2,
+      "tu": 0,
       "cpu": 0
     },
     "statistiche": {
@@ -5010,13 +5010,13 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 1,
-        "contese": 5,
-        "vinte": 7,
+        "contese": 6,
+        "vinte": 8,
         "falli": 1,
         "ammonizioni": 0,
         "espulsioni": 0,
         "sostituzioni": 0,
-        "bonusGuadagnati": 1,
+        "bonusGuadagnati": 2,
         "bonusUsati": 0,
         "marcatori": []
       },
@@ -5335,9 +5335,33 @@
       {
         "msg": "🎙️ Douglas Luiz serve Yildiz in Z2.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z2 inferiore: Yildiz (TU) contro Belghali (CPU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Yildiz gioca A⚽ e impone il seme guida: Palla",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Belghali risponde con 9⚽",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Yildiz A⚽ vs Belghali 9⚽ → vince Yildiz (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Yildiz vince il contrasto in Z2 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Yildiz serve Woltemade in Z1.",
+        "classe": ""
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 136
+    "secondiTrascorsi": 150
   }
 }

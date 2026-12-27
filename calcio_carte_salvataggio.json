@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:16:12.561Z",
+  "data": "2026-12-27T10:16:16.870Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3782,7 +3782,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366568557,
+    "timestamp": 1798366572868,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3802,7 +3802,7 @@
       }
     },
     "tempo": 1,
-    "mano": 5,
+    "mano": 6,
     "maxMani": 23,
     "punteggio": {
       "tu": 0,
@@ -4383,6 +4383,12 @@
           "seme": "coppa",
           "valore": 14,
           "label": "A"
+        },
+        {
+          "id": "c22",
+          "seme": "coppa",
+          "valore": 5,
+          "label": "5"
         }
       ],
       "cpu": [
@@ -4437,12 +4443,6 @@
     ],
     "mani": {
       "tu": [
-        {
-          "id": "c22",
-          "seme": "coppa",
-          "valore": 5,
-          "label": "5"
-        },
         {
           "id": "c33",
           "seme": "guantone",
@@ -4521,7 +4521,7 @@
           "zona": 2,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4733,9 +4733,9 @@
           "zona": 4,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 8,
           "staminaMax": 10,
-          "falli": 0,
+          "falli": 1,
           "falliArea": 0,
           "ammonito": false,
           "espulso": false,
@@ -4997,8 +4997,8 @@
       "cpu": []
     },
     "streak": {
-      "tu": 0,
-      "cpu": 1
+      "tu": 1,
+      "cpu": 0
     },
     "statistiche": {
       "tu": {
@@ -5010,7 +5010,7 @@
         "fuori": 0,
         "rigori": 0,
         "contese": 2,
-        "vinte": 2,
+        "vinte": 3,
         "falli": 1,
         "ammonizioni": 0,
         "espulsioni": 0,
@@ -5029,7 +5029,7 @@
         "rigori": 0,
         "contese": 2,
         "vinte": 1,
-        "falli": 0,
+        "falli": 1,
         "ammonizioni": 0,
         "espulsioni": 0,
         "sostituzioni": 0,
@@ -5170,9 +5170,25 @@
       {
         "msg": "🎙️ Braganca rigioca 4⚽ — FALLO!",
         "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Lucumì risponde con 5🏆",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Braganca 4⚽ vs Lucumì 5🏆 → vince Lucumì (Difensore col seme guida — FALLO ATTACCANTE)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🟨 Fallo di Braganca (1 falli totali)",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Lucumì vince il contrasto in Z4 e RUBA PALLA!",
+        "classe": "highlight"
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 60
+    "secondiTrascorsi": 64
   }
 }

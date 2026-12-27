@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:16:03.102Z",
+  "data": "2026-12-27T10:16:12.561Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3782,7 +3782,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366559098,
+    "timestamp": 1798366568557,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -4083,12 +4083,6 @@
           "seme": "guantone",
           "valore": 5,
           "label": "5"
-        },
-        {
-          "id": "c13",
-          "seme": "coppa",
-          "valore": 14,
-          "label": "A"
         }
       ],
       "cpu": [
@@ -4361,12 +4355,6 @@
           "seme": "guantone",
           "valore": 5,
           "label": "5"
-        },
-        {
-          "id": "c13",
-          "seme": "coppa",
-          "valore": 14,
-          "label": "A"
         }
       ]
     },
@@ -4389,6 +4377,12 @@
           "seme": "palla",
           "valore": 5,
           "label": "5"
+        },
+        {
+          "id": "c13",
+          "seme": "coppa",
+          "valore": 14,
+          "label": "A"
         }
       ],
       "cpu": [
@@ -4409,6 +4403,18 @@
           "seme": "bandierina",
           "valore": 11,
           "label": "J"
+        },
+        {
+          "id": "c13",
+          "seme": "coppa",
+          "valore": 14,
+          "label": "A"
+        },
+        {
+          "id": "c10",
+          "seme": "palla",
+          "valore": 4,
+          "label": "4"
         }
       ]
     },
@@ -4456,12 +4462,6 @@
           "seme": "bandierina",
           "valore": 3,
           "label": "3"
-        },
-        {
-          "id": "c10",
-          "seme": "palla",
-          "valore": 4,
-          "label": "4"
         },
         {
           "id": "c12",
@@ -5027,7 +5027,7 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 0,
-        "contese": 1,
+        "contese": 2,
         "vinte": 1,
         "falli": 0,
         "ammonizioni": 0,
@@ -5150,9 +5150,29 @@
       {
         "msg": "🎙️ Mandragora serve Braganca in Z4.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z4 superiore: Braganca (CPU) contro Lucumì (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Braganca gioca A🏆 → seme guida: Coppa",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Lucumì risponde con A🏆",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Braganca A🏆 vs Lucumì A🏆 → PAREGGIO (Carte di pari valore)",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Braganca rigioca 4⚽ — FALLO!",
+        "classe": "parata"
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 50
+    "secondiTrascorsi": 60
   }
 }

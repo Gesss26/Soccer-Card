@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T11:04:43.555Z",
+  "data": "2026-12-27T11:04:50.761Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3859,7 +3859,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369479554,
+    "timestamp": 1798369486759,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3881,7 +3881,7 @@
       }
     },
     "tempo": 2,
-    "mano": 13,
+    "mano": 14,
     "maxMani": 23,
     "punteggio": {
       "tu": 2,
@@ -3964,12 +3964,6 @@
           "seme": "guantone",
           "valore": 14,
           "label": "A"
-        },
-        {
-          "id": "c39",
-          "seme": "bandierina",
-          "valore": 14,
-          "label": "A"
         }
       ],
       "cpu": [
@@ -4044,12 +4038,6 @@
           "seme": "guantone",
           "valore": 6,
           "label": "6"
-        },
-        {
-          "id": "c46",
-          "seme": "bandierina",
-          "valore": 7,
-          "label": "7"
         }
       ]
     },
@@ -4270,6 +4258,12 @@
           "seme": "coppa",
           "valore": 2,
           "label": "2"
+        },
+        {
+          "id": "c24",
+          "seme": "coppa",
+          "valore": 3,
+          "label": "3"
         }
       ],
       "cpu": [
@@ -4488,6 +4482,12 @@
           "seme": "coppa",
           "valore": 13,
           "label": "K"
+        },
+        {
+          "id": "c19",
+          "seme": "coppa",
+          "valore": 8,
+          "label": "8"
         }
       ]
     },
@@ -4511,16 +4511,16 @@
           "label": "K"
         },
         {
-          "id": "c24",
-          "seme": "coppa",
-          "valore": 3,
-          "label": "3"
-        },
-        {
           "id": "c28",
           "seme": "guantone",
           "valore": 12,
           "label": "Q"
+        },
+        {
+          "id": "c39",
+          "seme": "bandierina",
+          "valore": 14,
+          "label": "A"
         }
       ],
       "cpu": [
@@ -4537,10 +4537,10 @@
           "label": "5"
         },
         {
-          "id": "c19",
-          "seme": "coppa",
-          "valore": 8,
-          "label": "8"
+          "id": "c46",
+          "seme": "bandierina",
+          "valore": 7,
+          "label": "7"
         }
       ]
     },
@@ -4566,7 +4566,7 @@
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4834,7 +4834,7 @@
           "zona": 5,
           "ruolo": "ATT",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -5131,7 +5131,7 @@
     },
     "streak": {
       "tu": 0,
-      "cpu": 1
+      "cpu": 2
     },
     "statistiche": {
       "tu": {
@@ -5169,8 +5169,8 @@
         "pali": 1,
         "fuori": 0,
         "rigori": 2,
-        "contese": 17,
-        "vinte": 17,
+        "contese": 18,
+        "vinte": 18,
         "falli": 8,
         "ammonizioni": 1,
         "espulsioni": 0,
@@ -6429,6 +6429,26 @@
       {
         "msg": "🎙️ Coulibaly serve Geubbels in Z5.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z5 superiore: Geubbels (CPU) contro Gatti (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Geubbels gioca 8🏆 → seme guida: Coppa",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Gatti risponde con 3🏆",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Geubbels 8🏆 vs Gatti 3🏆 → vince Geubbels (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Geubbels vince il contrasto in Z5 e avanza!",
+        "classe": "highlight"
       }
     ],
     "cambi": [
@@ -6461,6 +6481,6 @@
         "entrante": "Siebert"
       }
     ],
-    "secondiTrascorsi": 572
+    "secondiTrascorsi": 579
   }
 }

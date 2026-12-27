@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T11:05:47.317Z",
+  "data": "2026-12-27T11:05:59.145Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3859,7 +3859,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369543314,
+    "timestamp": 1798369555142,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3881,16 +3881,16 @@
       }
     },
     "tempo": 2,
-    "mano": 17,
+    "mano": 18,
     "maxMani": 23,
     "punteggio": {
       "tu": 2,
       "cpu": 2
     },
-    "zonaPalla": 3,
+    "zonaPalla": 4,
     "possessore": "cpu",
-    "giocatorePalla": "cpu_5",
-    "metaContesa": "sup",
+    "giocatorePalla": "cpu_8",
+    "metaContesa": "inf",
     "mazzi": {
       "tu": [
         {
@@ -3940,12 +3940,6 @@
           "seme": "palla",
           "valore": 2,
           "label": "2"
-        },
-        {
-          "id": "c3",
-          "seme": "palla",
-          "valore": 11,
-          "label": "J"
         }
       ],
       "cpu": [
@@ -3996,12 +3990,6 @@
           "seme": "coppa",
           "valore": 10,
           "label": "10"
-        },
-        {
-          "id": "c48",
-          "seme": "bandierina",
-          "valore": 5,
-          "label": "5"
         }
       ]
     },
@@ -4246,6 +4234,12 @@
           "seme": "guantone",
           "valore": 14,
           "label": "A"
+        },
+        {
+          "id": "c37",
+          "seme": "guantone",
+          "valore": 3,
+          "label": "3"
         }
       ],
       "cpu": [
@@ -4488,6 +4482,12 @@
           "seme": "guantone",
           "valore": 6,
           "label": "6"
+        },
+        {
+          "id": "c22",
+          "seme": "coppa",
+          "valore": 5,
+          "label": "5"
         }
       ]
     },
@@ -4516,19 +4516,13 @@
           "label": "8"
         },
         {
-          "id": "c37",
-          "seme": "guantone",
-          "valore": 3,
-          "label": "3"
+          "id": "c3",
+          "seme": "palla",
+          "valore": 11,
+          "label": "J"
         }
       ],
       "cpu": [
-        {
-          "id": "c22",
-          "seme": "coppa",
-          "valore": 5,
-          "label": "5"
-        },
         {
           "id": "c38",
           "seme": "guantone",
@@ -4540,6 +4534,12 @@
           "seme": "palla",
           "valore": 2,
           "label": "2"
+        },
+        {
+          "id": "c48",
+          "seme": "bandierina",
+          "valore": 5,
+          "label": "5"
         }
       ]
     },
@@ -4621,9 +4621,9 @@
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 7,
           "staminaMax": 10,
-          "falli": 0,
+          "falli": 1,
           "falliArea": 0,
           "ammonito": false,
           "espulso": false,
@@ -4777,7 +4777,7 @@
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 1,
           "falliArea": 0,
@@ -5132,7 +5132,7 @@
     },
     "streak": {
       "tu": 0,
-      "cpu": 0
+      "cpu": 1
     },
     "statistiche": {
       "tu": {
@@ -5145,7 +5145,7 @@
         "rigori": 3,
         "contese": 20,
         "vinte": 20,
-        "falli": 7,
+        "falli": 8,
         "ammonizioni": 1,
         "espulsioni": 0,
         "sostituzioni": 2,
@@ -5170,8 +5170,8 @@
         "pali": 1,
         "fuori": 0,
         "rigori": 2,
-        "contese": 18,
-        "vinte": 18,
+        "contese": 19,
+        "vinte": 19,
         "falli": 8,
         "ammonizioni": 1,
         "espulsioni": 0,
@@ -6562,6 +6562,38 @@
       {
         "msg": "🧤 PARATA! Il portiere ferma Woltemade.",
         "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Z3 superiore: Ilic (CPU) contro Douglas Luiz (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Ilic gioca 5🏆 → seme guida: Coppa",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Douglas Luiz risponde con 3🧤 — FALLO!",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Ilic 5🏆 vs Douglas Luiz 3🧤 → vince Ilic (Attaccante col seme guida)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🟨 Fallo di Douglas Luiz (1 falli totali)",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Ilic vince il contrasto in Z3 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🟨 Fallo del difensore fuori area — punizione (nessun rigore).",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Ilic serve Pierotti in Z4.",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -6594,6 +6626,6 @@
         "entrante": "Siebert"
       }
     ],
-    "secondiTrascorsi": 636
+    "secondiTrascorsi": 648
   }
 }

@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T11:05:34.024Z",
+  "data": "2026-12-27T11:05:47.317Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3859,7 +3859,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369530021,
+    "timestamp": 1798369543314,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3887,9 +3887,9 @@
       "tu": 2,
       "cpu": 2
     },
-    "zonaPalla": 1,
-    "possessore": "tu",
-    "giocatorePalla": "tu_9",
+    "zonaPalla": 3,
+    "possessore": "cpu",
+    "giocatorePalla": "cpu_5",
     "metaContesa": "sup",
     "mazzi": {
       "tu": [
@@ -4707,7 +4707,7 @@
           "zona": 0,
           "ruolo": "POR",
           "portiere": true,
-          "stamina": 7,
+          "stamina": 6,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -5137,7 +5137,7 @@
     "statistiche": {
       "tu": {
         "gol": 2,
-        "tiri": 5,
+        "tiri": 6,
         "parate": 3,
         "angoli": 0,
         "pali": 0,
@@ -5165,7 +5165,7 @@
       "cpu": {
         "gol": 2,
         "tiri": 6,
-        "parate": 3,
+        "parate": 4,
         "angoli": 0,
         "pali": 1,
         "fuori": 0,
@@ -6538,6 +6538,30 @@
       {
         "msg": "🎙️ Woltemade vince il contrasto in Z1 e avanza!",
         "classe": "highlight"
+      },
+      {
+        "msg": "🧤 Falcone si prepara al tiro (stamina 6/10)",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Woltemade va al tiro!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Portiere tira 1 → settori 1,2,4,5.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Portiere sceglie gruppo 1 → settori 1,2,4,5.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Tiro di Woltemade: Q(12) + 8 + 3 = 23 → 5 (casella 5).",
+        "classe": ""
+      },
+      {
+        "msg": "🧤 PARATA! Il portiere ferma Woltemade.",
+        "classe": "parata"
       }
     ],
     "cambi": [
@@ -6570,6 +6594,6 @@
         "entrante": "Siebert"
       }
     ],
-    "secondiTrascorsi": 623
+    "secondiTrascorsi": 636
   }
 }

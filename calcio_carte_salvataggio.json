@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:16:16.870Z",
+  "data": "2026-12-27T10:16:22.337Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3782,7 +3782,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366572868,
+    "timestamp": 1798366578334,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3808,10 +3808,10 @@
       "tu": 0,
       "cpu": 0
     },
-    "zonaPalla": 4,
-    "possessore": "cpu",
-    "giocatorePalla": "cpu_7",
-    "metaContesa": "sup",
+    "zonaPalla": 3,
+    "possessore": "tu",
+    "giocatorePalla": "tu_6",
+    "metaContesa": "inf",
     "mazzi": {
       "tu": [
         {
@@ -5186,9 +5186,17 @@
       {
         "msg": "🎙️ Lucumì vince il contrasto in Z4 e RUBA PALLA!",
         "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ SCIVOLATA DI Lucumì AI DANNI DI Braganca!",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Lucumì serve McKennie in Z3.",
+        "classe": ""
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 64
+    "secondiTrascorsi": 69
   }
 }

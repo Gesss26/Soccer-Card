@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:02:23.601Z",
+  "data": "2026-12-27T10:02:28.669Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3708,7 +3708,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365739597,
+    "timestamp": 1798365744665,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -4539,7 +4539,7 @@
           "zona": 5,
           "ruolo": "ATT",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4555,7 +4555,7 @@
           "zona": 0,
           "ruolo": "POR",
           "portiere": true,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4578,18 +4578,18 @@
           "nome": "Chalobah"
         },
         {
-          "id": "cpu_2",
+          "id": "cpu_pan_1_sost",
           "squadra": "cpu",
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 10,
           "staminaMax": 10,
-          "falli": 4,
-          "falliArea": 2,
-          "ammonito": true,
+          "falli": 0,
+          "falliArea": 0,
+          "ammonito": false,
           "espulso": false,
-          "nome": "Ramon"
+          "nome": "Kaiki"
         },
         {
           "id": "cpu_3",
@@ -4846,7 +4846,7 @@
           "falli": 0,
           "ammonito": false,
           "espulso": false,
-          "entrato": false,
+          "entrato": true,
           "sostituito": false,
           "nome": "Kaiki"
         },
@@ -4919,6 +4919,21 @@
           "entrato": false,
           "sostituito": false,
           "nome": "Caqueret"
+        },
+        {
+          "id": "cpu_2_usc",
+          "squadra": "cpu",
+          "ruolo": "DIF",
+          "portiere": false,
+          "stamina": 8,
+          "staminaMax": 10,
+          "falli": 4,
+          "falliArea": 2,
+          "ammonito": true,
+          "espulso": false,
+          "entrato": true,
+          "sostituito": true,
+          "nome": "Ramon"
         }
       ]
     },
@@ -4928,32 +4943,30 @@
     "invertiCoppie": true,
     "tuECasa": true,
     "bonus": {
-      "tu": [
-        "gol-super"
-      ],
+      "tu": [],
       "cpu": []
     },
     "streak": {
-      "tu": 1,
+      "tu": 2,
       "cpu": 0
     },
     "statistiche": {
       "tu": {
         "gol": 1,
-        "tiri": 4,
+        "tiri": 5,
         "parate": 0,
         "angoli": 0,
         "pali": 0,
         "fuori": 1,
-        "rigori": 2,
+        "rigori": 3,
         "contese": 15,
-        "vinte": 18,
+        "vinte": 19,
         "falli": 4,
         "ammonizioni": 0,
         "espulsioni": 0,
         "sostituzioni": 1,
         "bonusGuadagnati": 5,
-        "bonusUsati": 3,
+        "bonusUsati": 4,
         "marcatori": [
           {
             "nome": "Kolo Muani",
@@ -4974,7 +4987,7 @@
         "falli": 9,
         "ammonizioni": 1,
         "espulsioni": 0,
-        "sostituzioni": 0,
+        "sostituzioni": 1,
         "bonusGuadagnati": 1,
         "bonusUsati": 0,
         "marcatori": [
@@ -5921,6 +5934,30 @@
       {
         "msg": "🟨 AMMONIZIONE per Ramon (3 falli totali)",
         "classe": "parata"
+      },
+      {
+        "msg": "🔄 CAMBIO CPU: Ramon (st 8) lascia il campo. Entra Kaiki.",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Kolo Muani vince il contrasto in Z1 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "⚽ RIGORE per fallo del difensore in area!",
+        "classe": "goal"
+      },
+      {
+        "msg": "🧤 Butez si prepara al tiro (stamina 8/10)",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Kolo Muani va al tiro SU RIGORE!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Tiro di Kolo Muani: dado 1 (casella 1).",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -5930,8 +5967,15 @@
         "staminaUscente": 5,
         "cartelliniUscente": "·",
         "entrante": "Gatti"
+      },
+      {
+        "squadra": "cpu",
+        "uscente": "Ramon",
+        "staminaUscente": 8,
+        "cartelliniUscente": "🟨",
+        "entrante": "Kaiki"
       }
     ],
-    "secondiTrascorsi": 459
+    "secondiTrascorsi": 465
   }
 }

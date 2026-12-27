@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:03:32.018Z",
+  "data": "2026-12-27T10:03:43.664Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3712,7 +3712,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365808016,
+    "timestamp": 1798365819660,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3732,16 +3732,16 @@
       }
     },
     "tempo": 2,
-    "mano": 11,
+    "mano": 12,
     "maxMani": 23,
     "punteggio": {
       "tu": 3,
       "cpu": 1
     },
-    "zonaPalla": 4,
+    "zonaPalla": 5,
     "possessore": "cpu",
-    "giocatorePalla": "cpu_7",
-    "metaContesa": "sup",
+    "giocatorePalla": "cpu_10",
+    "metaContesa": "inf",
     "mazzi": {
       "tu": [
         {
@@ -3839,18 +3839,6 @@
           "seme": "palla",
           "valore": 7,
           "label": "7"
-        },
-        {
-          "id": "c1",
-          "seme": "palla",
-          "valore": 13,
-          "label": "K"
-        },
-        {
-          "id": "c51",
-          "seme": "bandierina",
-          "valore": 2,
-          "label": "2"
         }
       ],
       "cpu": [
@@ -3949,18 +3937,6 @@
           "seme": "bandierina",
           "valore": 8,
           "label": "8"
-        },
-        {
-          "id": "c39",
-          "seme": "bandierina",
-          "valore": 14,
-          "label": "A"
-        },
-        {
-          "id": "c46",
-          "seme": "bandierina",
-          "valore": 7,
-          "label": "7"
         }
       ]
     },
@@ -4151,6 +4127,12 @@
           "seme": "bandierina",
           "valore": 11,
           "label": "J"
+        },
+        {
+          "id": "c51",
+          "seme": "bandierina",
+          "valore": 2,
+          "label": "2"
         }
       ],
       "cpu": [
@@ -4339,6 +4321,18 @@
           "seme": "palla",
           "valore": 14,
           "label": "A"
+        },
+        {
+          "id": "c46",
+          "seme": "bandierina",
+          "valore": 7,
+          "label": "7"
+        },
+        {
+          "id": "c39",
+          "seme": "bandierina",
+          "valore": 14,
+          "label": "A"
         }
       ]
     },
@@ -4371,6 +4365,12 @@
           "seme": "coppa",
           "valore": 6,
           "label": "6"
+        },
+        {
+          "id": "c1",
+          "seme": "palla",
+          "valore": 13,
+          "label": "K"
         }
       ],
       "cpu": [
@@ -4444,7 +4444,7 @@
           "zona": 2,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4656,7 +4656,7 @@
           "zona": 4,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 5,
+          "stamina": 4,
           "staminaMax": 10,
           "falli": 1,
           "falliArea": 0,
@@ -4965,8 +4965,8 @@
       "cpu": []
     },
     "streak": {
-      "tu": 2,
-      "cpu": 0
+      "tu": 0,
+      "cpu": 1
     },
     "statistiche": {
       "tu": {
@@ -5008,8 +5008,8 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 0,
-        "contese": 14,
-        "vinte": 9,
+        "contese": 16,
+        "vinte": 10,
         "falli": 10,
         "ammonizioni": 2,
         "espulsioni": 0,
@@ -6132,6 +6132,38 @@
       {
         "msg": "🎙️ Perrone serve Diao in Z4.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z4 superiore: Diao (CPU) contro Gatti (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Diao gioca 7🚩 → seme guida: Bandierina",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Gatti risponde con 2🚩",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Diao 7🚩 vs Gatti 2🚩 → vince Diao (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Diao vince il contrasto in Z4 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Diao serve Baturina in Z5.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Z5 inferiore: Baturina (CPU) contro Bremer (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Baturina gioca A🚩 → seme guida: Bandierina",
+        "classe": "highlight"
       }
     ],
     "cambi": [
@@ -6157,6 +6189,6 @@
         "entrante": "Kempf"
       }
     ],
-    "secondiTrascorsi": 528
+    "secondiTrascorsi": 540
   }
 }

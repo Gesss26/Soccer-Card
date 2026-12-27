@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:01:43.665Z",
+  "data": "2026-12-27T10:02:04.778Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3704,7 +3704,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365699660,
+    "timestamp": 1798365720775,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3724,16 +3724,16 @@
       }
     },
     "tempo": 2,
-    "mano": 5,
+    "mano": 6,
     "maxMani": 23,
     "punteggio": {
       "tu": 1,
       "cpu": 1
     },
-    "zonaPalla": 3,
+    "zonaPalla": 2,
     "possessore": "tu",
-    "giocatorePalla": "tu_5",
-    "metaContesa": "sup",
+    "giocatorePalla": "tu_8",
+    "metaContesa": "inf",
     "mazzi": {
       "tu": [
         {
@@ -4167,6 +4167,12 @@
           "seme": "guantone",
           "valore": 8,
           "label": "8"
+        },
+        {
+          "id": "c16",
+          "seme": "coppa",
+          "valore": 11,
+          "label": "J"
         }
       ],
       "cpu": [
@@ -4319,6 +4325,12 @@
           "seme": "guantone",
           "valore": 5,
           "label": "5"
+        },
+        {
+          "id": "c24",
+          "seme": "coppa",
+          "valore": 3,
+          "label": "3"
         }
       ]
     },
@@ -4331,8 +4343,7 @@
       "tiro-fuori-area",
       "tiro-fuori-area",
       "parata-super",
-      "passaggio-lungo",
-      "gol-super"
+      "passaggio-lungo"
     ],
     "mani": {
       "tu": [
@@ -4353,21 +4364,9 @@
           "seme": "guantone",
           "valore": 4,
           "label": "4"
-        },
-        {
-          "id": "c16",
-          "seme": "coppa",
-          "valore": 11,
-          "label": "J"
         }
       ],
       "cpu": [
-        {
-          "id": "c24",
-          "seme": "coppa",
-          "valore": 3,
-          "label": "3"
-        },
         {
           "id": "c51",
           "seme": "bandierina",
@@ -4466,7 +4465,7 @@
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4622,7 +4621,7 @@
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 1,
           "falliArea": 0,
@@ -4925,11 +4924,13 @@
     "invertiCoppie": true,
     "tuECasa": true,
     "bonus": {
-      "tu": [],
+      "tu": [
+        "gol-super"
+      ],
       "cpu": []
     },
     "streak": {
-      "tu": 2,
+      "tu": 0,
       "cpu": 0
     },
     "statistiche": {
@@ -4942,12 +4943,12 @@
         "fuori": 1,
         "rigori": 2,
         "contese": 13,
-        "vinte": 16,
+        "vinte": 17,
         "falli": 4,
         "ammonizioni": 0,
         "espulsioni": 0,
         "sostituzioni": 1,
-        "bonusGuadagnati": 4,
+        "bonusGuadagnati": 5,
         "bonusUsati": 3,
         "marcatori": [
           {
@@ -5840,6 +5841,26 @@
       {
         "msg": "🎙️ Z3 superiore: Douglas Luiz (TU) contro Da Cunha (CPU).",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Douglas Luiz gioca J🏆 e impone il seme guida: Coppa",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Da Cunha risponde con 3🏆",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Douglas Luiz J🏆 vs Da Cunha 3🏆 → vince Douglas Luiz (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Douglas Luiz vince il contrasto in Z3 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Douglas Luiz serve Yildiz in Z2.",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -5851,6 +5872,6 @@
         "entrante": "Gatti"
       }
     ],
-    "secondiTrascorsi": 420
+    "secondiTrascorsi": 441
   }
 }

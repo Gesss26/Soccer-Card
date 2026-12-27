@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:05:44.494Z",
+  "data": "2026-12-27T10:05:58.658Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3712,7 +3712,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365940491,
+    "timestamp": 1798365954657,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3738,10 +3738,10 @@
       "tu": 3,
       "cpu": 1
     },
-    "zonaPalla": 1,
-    "possessore": "tu",
-    "giocatorePalla": "tu_9",
-    "metaContesa": "sup",
+    "zonaPalla": 3,
+    "possessore": "cpu",
+    "giocatorePalla": "cpu_6",
+    "metaContesa": "inf",
     "mazzi": {
       "tu": [
         {
@@ -3789,12 +3789,6 @@
         {
           "id": "c48",
           "seme": "bandierina",
-          "valore": 5,
-          "label": "5"
-        },
-        {
-          "id": "c9",
-          "seme": "palla",
           "valore": 5,
           "label": "5"
         }
@@ -3847,12 +3841,6 @@
           "seme": "bandierina",
           "valore": 5,
           "label": "5"
-        },
-        {
-          "id": "c4",
-          "seme": "palla",
-          "valore": 10,
-          "label": "10"
         }
       ]
     },
@@ -4339,6 +4327,12 @@
           "seme": "bandierina",
           "valore": 3,
           "label": "3"
+        },
+        {
+          "id": "c15",
+          "seme": "coppa",
+          "valore": 12,
+          "label": "Q"
         }
       ]
     },
@@ -4369,6 +4363,12 @@
           "seme": "guantone",
           "valore": 6,
           "label": "6"
+        },
+        {
+          "id": "c9",
+          "seme": "palla",
+          "valore": 5,
+          "label": "5"
         }
       ],
       "cpu": [
@@ -4379,14 +4379,14 @@
           "label": "2"
         },
         {
-          "id": "c15",
-          "seme": "coppa",
-          "valore": 12,
-          "label": "Q"
-        },
-        {
           "id": "c17",
           "seme": "coppa",
+          "valore": 10,
+          "label": "10"
+        },
+        {
+          "id": "c4",
+          "seme": "palla",
           "valore": 10,
           "label": "10"
         }
@@ -4556,7 +4556,7 @@
           "zona": 0,
           "ruolo": "POR",
           "portiere": true,
-          "stamina": 5,
+          "stamina": 4,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4972,7 +4972,7 @@
     "statistiche": {
       "tu": {
         "gol": 3,
-        "tiri": 8,
+        "tiri": 9,
         "parate": 1,
         "angoli": 1,
         "pali": 0,
@@ -5004,12 +5004,12 @@
       "cpu": {
         "gol": 1,
         "tiri": 2,
-        "parate": 3,
+        "parate": 4,
         "angoli": 0,
         "pali": 0,
         "fuori": 0,
         "rigori": 1,
-        "contese": 17,
+        "contese": 18,
         "vinte": 11,
         "falli": 10,
         "ammonizioni": 2,
@@ -6413,6 +6413,38 @@
       {
         "msg": "🎙️ Woltemade vince il contrasto in Z1 e avanza!",
         "classe": "highlight"
+      },
+      {
+        "msg": "🧤 Butez si prepara al tiro (stamina 4/10)",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Woltemade va al tiro!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Portiere tira 3 → settori 4,5,7,8.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Portiere sceglie gruppo 3 → settori 4,5,7,8.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Tiro di Woltemade: dado 7 (casella 7).",
+        "classe": ""
+      },
+      {
+        "msg": "🧤 PARATA! Il portiere ferma Woltemade.",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Z3 inferiore: Perrone (CPU) contro McKennie (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Perrone gioca Q🏆 → seme guida: Coppa",
+        "classe": "highlight"
       }
     ],
     "cambi": [
@@ -6438,6 +6470,6 @@
         "entrante": "Kempf"
       }
     ],
-    "secondiTrascorsi": 660
+    "secondiTrascorsi": 675
   }
 }

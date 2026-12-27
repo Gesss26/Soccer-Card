@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:02:43.667Z",
+  "data": "2026-12-27T10:02:48.054Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3708,7 +3708,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365759663,
+    "timestamp": 1798365764052,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3728,7 +3728,7 @@
       }
     },
     "tempo": 2,
-    "mano": 8,
+    "mano": 9,
     "maxMani": 23,
     "punteggio": {
       "tu": 2,
@@ -4153,6 +4153,12 @@
           "seme": "guantone",
           "valore": 2,
           "label": "2"
+        },
+        {
+          "id": "c45",
+          "seme": "bandierina",
+          "valore": 8,
+          "label": "8"
         }
       ],
       "cpu": [
@@ -4340,17 +4346,10 @@
       "parata-super",
       "tiro-fuori-area",
       "tiro-fuori-area",
-      "parata-super",
-      "passaggio-lungo"
+      "parata-super"
     ],
     "mani": {
       "tu": [
-        {
-          "id": "c45",
-          "seme": "bandierina",
-          "valore": 8,
-          "label": "8"
-        },
         {
           "id": "c44",
           "seme": "bandierina",
@@ -4441,7 +4440,7 @@
           "zona": 2,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4653,7 +4652,7 @@
           "zona": 4,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 6,
+          "stamina": 5,
           "staminaMax": 10,
           "falli": 1,
           "falliArea": 0,
@@ -4943,11 +4942,13 @@
     "invertiCoppie": true,
     "tuECasa": true,
     "bonus": {
-      "tu": [],
+      "tu": [
+        "passaggio-lungo"
+      ],
       "cpu": []
     },
     "streak": {
-      "tu": 2,
+      "tu": 0,
       "cpu": 0
     },
     "statistiche": {
@@ -4960,12 +4961,12 @@
         "fuori": 1,
         "rigori": 3,
         "contese": 15,
-        "vinte": 19,
+        "vinte": 20,
         "falli": 4,
         "ammonizioni": 0,
         "espulsioni": 0,
         "sostituzioni": 1,
-        "bonusGuadagnati": 5,
+        "bonusGuadagnati": 6,
         "bonusUsati": 4,
         "marcatori": [
           {
@@ -5990,6 +5991,18 @@
       {
         "msg": "🎙️ Diao gioca 4🚩 → seme guida: Bandierina",
         "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Gatti risponde con 8🚩",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Diao 4🚩 vs Gatti 8🚩 → vince Gatti (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Gatti vince il contrasto in Z4 e RUBA PALLA!",
+        "classe": "highlight"
       }
     ],
     "cambi": [
@@ -6008,6 +6021,6 @@
         "entrante": "Kaiki"
       }
     ],
-    "secondiTrascorsi": 480
+    "secondiTrascorsi": 484
   }
 }

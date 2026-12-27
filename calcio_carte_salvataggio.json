@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:55:49.180Z",
+  "data": "2026-12-27T10:55:59.573Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3855,7 +3855,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798368945179,
+    "timestamp": 1798368955571,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -4164,12 +4164,6 @@
           "seme": "guantone",
           "valore": 2,
           "label": "2"
-        },
-        {
-          "id": "c32",
-          "seme": "guantone",
-          "valore": 8,
-          "label": "8"
         }
       ],
       "cpu": [
@@ -4448,12 +4442,6 @@
           "seme": "bandierina",
           "valore": 10,
           "label": "10"
-        },
-        {
-          "id": "c7",
-          "seme": "palla",
-          "valore": 7,
-          "label": "7"
         }
       ]
     },
@@ -4470,6 +4458,12 @@
           "seme": "guantone",
           "valore": 6,
           "label": "6"
+        },
+        {
+          "id": "c32",
+          "seme": "guantone",
+          "valore": 8,
+          "label": "8"
         }
       ],
       "cpu": [
@@ -4484,6 +4478,12 @@
           "seme": "guantone",
           "valore": 9,
           "label": "9"
+        },
+        {
+          "id": "c6",
+          "seme": "palla",
+          "valore": 8,
+          "label": "8"
         }
       ]
     },
@@ -4501,8 +4501,7 @@
       "gol-super",
       "passaggio-lungo",
       "parata-super",
-      "parata-super",
-      "passaggio-lungo"
+      "parata-super"
     ],
     "mani": {
       "tu": [
@@ -4539,10 +4538,10 @@
           "label": "4"
         },
         {
-          "id": "c6",
+          "id": "c7",
           "seme": "palla",
-          "valore": 8,
-          "label": "8"
+          "valore": 7,
+          "label": "7"
         }
       ]
     },
@@ -4568,10 +4567,10 @@
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 7,
           "staminaMax": 10,
-          "falli": 0,
-          "falliArea": 0,
+          "falli": 2,
+          "falliArea": 1,
           "ammonito": false,
           "espulso": false,
           "nome": "Kalulu"
@@ -4836,7 +4835,7 @@
           "zona": 5,
           "ruolo": "ATT",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -5069,11 +5068,13 @@
     "tuECasa": true,
     "bonus": {
       "tu": [],
-      "cpu": []
+      "cpu": [
+        "passaggio-lungo"
+      ]
     },
     "streak": {
       "tu": 0,
-      "cpu": 2
+      "cpu": 0
     },
     "statistiche": {
       "tu": {
@@ -5086,7 +5087,7 @@
         "rigori": 0,
         "contese": 0,
         "vinte": 0,
-        "falli": 0,
+        "falli": 1,
         "ammonizioni": 0,
         "espulsioni": 0,
         "sostituzioni": 0,
@@ -5102,13 +5103,13 @@
         "pali": 1,
         "fuori": 0,
         "rigori": 0,
-        "contese": 2,
+        "contese": 3,
         "vinte": 2,
         "falli": 0,
         "ammonizioni": 0,
         "espulsioni": 0,
         "sostituzioni": 0,
-        "bonusGuadagnati": 0,
+        "bonusGuadagnati": 1,
         "bonusUsati": 0,
         "marcatori": []
       }
@@ -5185,9 +5186,29 @@
       {
         "msg": "🥅 PALO! Che sfortuna per Geubbels.",
         "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Z1 superiore: Geubbels (CPU) contro Kalulu (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Geubbels gioca 8⚽ → seme guida: Palla",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Kalulu risponde con 8🧤 — FALLO!",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Geubbels 8⚽ vs Kalulu 8🧤 → vince Geubbels (Attaccante col seme guida)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🟨 Fallo di Kalulu (2 falli totali, 1 in area)",
+        "classe": "parata"
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 38
+    "secondiTrascorsi": 48
   }
 }

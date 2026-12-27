@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T11:01:00.436Z",
+  "data": "2026-12-27T11:01:13.388Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3855,7 +3855,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369256432,
+    "timestamp": 1798369269383,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3877,16 +3877,16 @@
       }
     },
     "tempo": 1,
-    "mano": 22,
+    "mano": 23,
     "maxMani": 23,
     "punteggio": {
       "tu": 0,
       "cpu": 1
     },
-    "zonaPalla": 5,
-    "possessore": "tu",
-    "giocatorePalla": "tu_10",
-    "metaContesa": "inf",
+    "zonaPalla": 4,
+    "possessore": "cpu",
+    "giocatorePalla": "cpu_3",
+    "metaContesa": "sup",
     "mazzi": {
       "tu": [
         {
@@ -4050,12 +4050,6 @@
           "seme": "palla",
           "valore": 4,
           "label": "4"
-        },
-        {
-          "id": "c22",
-          "seme": "coppa",
-          "valore": 5,
-          "label": "5"
         }
       ],
       "cpu": [
@@ -4220,12 +4214,6 @@
           "seme": "bandierina",
           "valore": 9,
           "label": "9"
-        },
-        {
-          "id": "c0",
-          "seme": "palla",
-          "valore": 14,
-          "label": "A"
         }
       ]
     },
@@ -4356,6 +4344,12 @@
           "seme": "bandierina",
           "valore": 9,
           "label": "9"
+        },
+        {
+          "id": "c1",
+          "seme": "palla",
+          "valore": 13,
+          "label": "K"
         }
       ],
       "cpu": [
@@ -4484,6 +4478,12 @@
           "seme": "bandierina",
           "valore": 4,
           "label": "4"
+        },
+        {
+          "id": "c0",
+          "seme": "palla",
+          "valore": 14,
+          "label": "A"
         }
       ]
     },
@@ -4514,10 +4514,10 @@
           "label": "J"
         },
         {
-          "id": "c1",
-          "seme": "palla",
-          "valore": 13,
-          "label": "K"
+          "id": "c22",
+          "seme": "coppa",
+          "valore": 5,
+          "label": "5"
         }
       ],
       "cpu": [
@@ -4689,7 +4689,7 @@
           "zona": 5,
           "ruolo": "ATT",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4733,7 +4733,7 @@
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4756,18 +4756,18 @@
           "nome": "D. Veiga"
         },
         {
-          "id": "cpu_4",
+          "id": "cpu_pan_3_sost",
           "squadra": "cpu",
           "zona": 2,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 3,
+          "stamina": 10,
           "staminaMax": 10,
-          "falli": 2,
+          "falli": 0,
           "falliArea": 0,
           "ammonito": false,
           "espulso": false,
-          "nome": "Gallo"
+          "nome": "Berisha"
         },
         {
           "id": "cpu_5",
@@ -5039,7 +5039,7 @@
           "falli": 0,
           "ammonito": false,
           "espulso": false,
-          "entrato": false,
+          "entrato": true,
           "sostituito": false,
           "nome": "Berisha"
         },
@@ -5084,6 +5084,21 @@
           "entrato": false,
           "sostituito": false,
           "nome": "Stulic"
+        },
+        {
+          "id": "cpu_4_usc",
+          "squadra": "cpu",
+          "ruolo": "CEN",
+          "portiere": false,
+          "stamina": 3,
+          "staminaMax": 10,
+          "falli": 2,
+          "falliArea": 0,
+          "ammonito": false,
+          "espulso": false,
+          "entrato": true,
+          "sostituito": true,
+          "nome": "Gallo"
         }
       ]
     },
@@ -5101,8 +5116,8 @@
       ]
     },
     "streak": {
-      "tu": 1,
-      "cpu": 0
+      "tu": 0,
+      "cpu": 1
     },
     "statistiche": {
       "tu": {
@@ -5113,7 +5128,7 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 0,
-        "contese": 10,
+        "contese": 11,
         "vinte": 10,
         "falli": 4,
         "ammonizioni": 1,
@@ -5132,11 +5147,11 @@
         "fuori": 0,
         "rigori": 2,
         "contese": 11,
-        "vinte": 11,
+        "vinte": 12,
         "falli": 3,
         "ammonizioni": 0,
         "espulsioni": 0,
-        "sostituzioni": 0,
+        "sostituzioni": 1,
         "bonusGuadagnati": 3,
         "bonusUsati": 2,
         "marcatori": [
@@ -5847,6 +5862,38 @@
       {
         "msg": "🎙️ Nico Gonzalez serve Kolo Muani in Z5.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z5 inferiore: Kolo Muani (TU) contro Tiago Gabriel (CPU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Kolo Muani gioca K⚽ e impone il seme guida: Palla",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Tiago Gabriel risponde con A⚽",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Kolo Muani K⚽ vs Tiago Gabriel A⚽ → vince Tiago Gabriel (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🔄 CAMBIO CPU: Gallo (st 3) lascia il campo. Entra Berisha.",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Tiago Gabriel vince il contrasto in Z5 e RUBA PALLA!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ SCIVOLATA DI Tiago Gabriel AI DANNI DI Kolo Muani!",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Tiago Gabriel serve D. Veiga in Z4.",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -5863,8 +5910,15 @@
         "staminaUscente": 5,
         "cartelliniUscente": "·",
         "entrante": "Nico Gonzalez"
+      },
+      {
+        "squadra": "cpu",
+        "uscente": "Gallo",
+        "staminaUscente": 3,
+        "cartelliniUscente": "·",
+        "entrante": "Berisha"
       }
     ],
-    "secondiTrascorsi": 349
+    "secondiTrascorsi": 362
   }
 }

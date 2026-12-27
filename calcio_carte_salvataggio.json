@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T11:03:10.931Z",
+  "data": "2026-12-27T11:03:16.786Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -929,6 +929,10 @@
             "squalificato": false
           },
           "Ngom": {
+            "gialli": 1,
+            "squalificato": false
+          },
+          "Gaspar": {
             "gialli": 1,
             "squalificato": false
           }
@@ -3855,7 +3859,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369386927,
+    "timestamp": 1798369392783,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -4290,6 +4294,12 @@
           "seme": "palla",
           "valore": 9,
           "label": "9"
+        },
+        {
+          "id": "c14",
+          "seme": "coppa",
+          "valore": 13,
+          "label": "K"
         }
       ],
       "cpu": [
@@ -4472,6 +4482,12 @@
           "seme": "bandierina",
           "valore": 3,
           "label": "3"
+        },
+        {
+          "id": "c3",
+          "seme": "palla",
+          "valore": 11,
+          "label": "J"
         }
       ]
     },
@@ -4502,12 +4518,6 @@
           "label": "7"
         },
         {
-          "id": "c14",
-          "seme": "coppa",
-          "valore": 13,
-          "label": "K"
-        },
-        {
           "id": "c49",
           "seme": "bandierina",
           "valore": 4,
@@ -4526,12 +4536,6 @@
           "seme": "guantone",
           "valore": 10,
           "label": "10"
-        },
-        {
-          "id": "c3",
-          "seme": "palla",
-          "valore": 11,
-          "label": "J"
         },
         {
           "id": "c5",
@@ -4719,11 +4723,11 @@
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 8,
+          "stamina": 7,
           "staminaMax": 10,
-          "falli": 2,
-          "falliArea": 1,
-          "ammonito": false,
+          "falli": 4,
+          "falliArea": 2,
+          "ammonito": true,
           "espulso": false,
           "nome": "Gaspar"
         },
@@ -5151,8 +5155,8 @@
         "rigori": 2,
         "contese": 14,
         "vinte": 15,
-        "falli": 5,
-        "ammonizioni": 0,
+        "falli": 6,
+        "ammonizioni": 1,
         "espulsioni": 0,
         "sostituzioni": 1,
         "bonusGuadagnati": 3,
@@ -6177,6 +6181,26 @@
       {
         "msg": "🎙️ Z1 superiore: Woltemade (TU) contro Gaspar (CPU).",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Woltemade gioca K🏆 e impone il seme guida: Coppa",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Gaspar risponde con J⚽ — FALLO!",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Woltemade K🏆 vs Gaspar J⚽ → vince Woltemade (Attaccante col seme guida)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🟨 Fallo di Gaspar (4 falli totali, 2 in area)",
+        "classe": "parata"
+      },
+      {
+        "msg": "🟨 AMMONIZIONE per Gaspar (3 falli totali)",
+        "classe": "parata"
       }
     ],
     "cambi": [
@@ -6202,6 +6226,6 @@
         "entrante": "Berisha"
       }
     ],
-    "secondiTrascorsi": 480
+    "secondiTrascorsi": 485
   }
 }

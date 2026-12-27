@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:23:48.781Z",
+  "data": "2026-12-27T10:24:04.846Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3786,7 +3786,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798367024778,
+    "timestamp": 1798367040844,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3806,16 +3806,16 @@
       }
     },
     "tempo": 2,
-    "mano": 10,
+    "mano": 11,
     "maxMani": 23,
     "punteggio": {
       "tu": 1,
       "cpu": 0
     },
-    "zonaPalla": 4,
+    "zonaPalla": 5,
     "possessore": "tu",
-    "giocatorePalla": "tu_7",
-    "metaContesa": "sup",
+    "giocatorePalla": "tu_10",
+    "metaContesa": "inf",
     "mazzi": {
       "tu": [
         {
@@ -3913,12 +3913,6 @@
           "seme": "coppa",
           "valore": 10,
           "label": "10"
-        },
-        {
-          "id": "c6",
-          "seme": "palla",
-          "valore": 8,
-          "label": "8"
         }
       ],
       "cpu": [
@@ -4011,12 +4005,6 @@
           "seme": "guantone",
           "valore": 3,
           "label": "3"
-        },
-        {
-          "id": "c44",
-          "seme": "bandierina",
-          "valore": 9,
-          "label": "9"
         }
       ]
     },
@@ -4213,6 +4201,12 @@
           "seme": "guantone",
           "valore": 14,
           "label": "A"
+        },
+        {
+          "id": "c32",
+          "seme": "guantone",
+          "valore": 8,
+          "label": "8"
         }
       ],
       "cpu": [
@@ -4413,6 +4407,12 @@
           "seme": "guantone",
           "valore": 6,
           "label": "6"
+        },
+        {
+          "id": "c44",
+          "seme": "bandierina",
+          "valore": 9,
+          "label": "9"
         }
       ]
     },
@@ -4425,8 +4425,7 @@
       "passaggio-lungo",
       "contrasto-sicuro",
       "tiro-fuori-area",
-      "tiro-fuori-area",
-      "parata-super"
+      "tiro-fuori-area"
     ],
     "mani": {
       "tu": [
@@ -4443,8 +4442,8 @@
           "label": "3"
         },
         {
-          "id": "c32",
-          "seme": "guantone",
+          "id": "c6",
+          "seme": "palla",
           "valore": 8,
           "label": "8"
         }
@@ -4576,7 +4575,7 @@
           "zona": 4,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4676,9 +4675,9 @@
           "zona": 2,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 8,
+          "stamina": 6,
           "staminaMax": 10,
-          "falli": 1,
+          "falli": 2,
           "falliArea": 0,
           "ammonito": false,
           "espulso": false,
@@ -5054,12 +5053,13 @@
     "bonus": {
       "tu": [
         "parata-super",
+        "parata-super",
         "parata-super"
       ],
       "cpu": []
     },
     "streak": {
-      "tu": 2,
+      "tu": 0,
       "cpu": 0
     },
     "statistiche": {
@@ -5071,13 +5071,13 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 3,
-        "contese": 19,
-        "vinte": 26,
+        "contese": 20,
+        "vinte": 27,
         "falli": 3,
         "ammonizioni": 0,
         "espulsioni": 0,
         "sostituzioni": 2,
-        "bonusGuadagnati": 5,
+        "bonusGuadagnati": 6,
         "bonusUsati": 2,
         "marcatori": [
           {
@@ -5096,7 +5096,7 @@
         "rigori": 0,
         "contese": 13,
         "vinte": 6,
-        "falli": 7,
+        "falli": 8,
         "ammonizioni": 1,
         "espulsioni": 0,
         "sostituzioni": 2,
@@ -6165,6 +6165,38 @@
       {
         "msg": "🎙️ Douglas Luiz serve Conceiçao in Z4.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z4 superiore: Conceiçao (TU) contro Comuzzo (CPU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Conceiçao gioca 8🧤 e impone il seme guida: Guantone",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Comuzzo risponde con 9🚩 — FALLO!",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Conceiçao 8🧤 vs Comuzzo 9🚩 → vince Conceiçao (Attaccante col seme guida)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🟨 Fallo di Comuzzo (2 falli totali)",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Conceiçao vince il contrasto in Z4 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🟨 Fallo del difensore fuori area — punizione (nessun rigore).",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Conceiçao serve Kolo Muani in Z5.",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -6197,6 +6229,6 @@
         "entrante": "Cambiaso"
       }
     ],
-    "secondiTrascorsi": 516
+    "secondiTrascorsi": 532
   }
 }

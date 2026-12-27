@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T11:04:25.940Z",
+  "data": "2026-12-27T11:04:32.065Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3859,7 +3859,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369461934,
+    "timestamp": 1798369468062,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3881,16 +3881,16 @@
       }
     },
     "tempo": 2,
-    "mano": 11,
+    "mano": 12,
     "maxMani": 23,
     "punteggio": {
       "tu": 2,
       "cpu": 2
     },
-    "zonaPalla": 1,
-    "possessore": "tu",
-    "giocatorePalla": "tu_10",
-    "metaContesa": "inf",
+    "zonaPalla": 4,
+    "possessore": "cpu",
+    "giocatorePalla": "cpu_7",
+    "metaContesa": "sup",
     "mazzi": {
       "tu": [
         {
@@ -6397,6 +6397,14 @@
       {
         "msg": "🎙️ Kolo Muani esulta! TU 2-2 CPU.",
         "classe": "goal"
+      },
+      {
+        "msg": "🎙️ Calcio d'inizio! CPU batte dal centro con Ngom.",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Ngom serve Coulibaly in Z4.",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -6429,6 +6437,6 @@
         "entrante": "Siebert"
       }
     ],
-    "secondiTrascorsi": 555
+    "secondiTrascorsi": 561
   }
 }

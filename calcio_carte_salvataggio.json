@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:05:23.590Z",
+  "data": "2026-12-27T10:05:28.663Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3712,7 +3712,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365919589,
+    "timestamp": 1798365924658,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -4556,7 +4556,7 @@
           "zona": 0,
           "ruolo": "POR",
           "portiere": true,
-          "stamina": 6,
+          "stamina": 5,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4972,7 +4972,7 @@
     "statistiche": {
       "tu": {
         "gol": 3,
-        "tiri": 7,
+        "tiri": 8,
         "parate": 1,
         "angoli": 0,
         "pali": 0,
@@ -6369,6 +6369,22 @@
       {
         "msg": "🎙️ Kolo Muani vince il contrasto in Z1 e avanza!",
         "classe": "highlight"
+      },
+      {
+        "msg": "🧤 Butez si prepara al tiro (stamina 5/10)",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Kolo Muani va al tiro!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Portiere tira 2 → settori 2,3,5,6.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Portiere sceglie gruppo 2 → settori 2,3,5,6.",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -6394,6 +6410,6 @@
         "entrante": "Kempf"
       }
     ],
-    "secondiTrascorsi": 639
+    "secondiTrascorsi": 645
   }
 }

@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:57:55.942Z",
+  "data": "2026-12-27T10:58:14.472Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3855,7 +3855,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369071938,
+    "timestamp": 1798369090469,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3877,16 +3877,16 @@
       }
     },
     "tempo": 1,
-    "mano": 11,
+    "mano": 13,
     "maxMani": 23,
     "punteggio": {
       "tu": 0,
       "cpu": 0
     },
-    "zonaPalla": 3,
+    "zonaPalla": 1,
     "possessore": "cpu",
-    "giocatorePalla": "cpu_6",
-    "metaContesa": "inf",
+    "giocatorePalla": "cpu_9",
+    "metaContesa": "sup",
     "mazzi": {
       "tu": [
         {
@@ -4110,12 +4110,6 @@
           "seme": "guantone",
           "valore": 9,
           "label": "9"
-        },
-        {
-          "id": "c23",
-          "seme": "coppa",
-          "valore": 4,
-          "label": "4"
         }
       ],
       "cpu": [
@@ -4340,12 +4334,6 @@
           "seme": "guantone",
           "valore": 8,
           "label": "8"
-        },
-        {
-          "id": "c47",
-          "seme": "bandierina",
-          "valore": 6,
-          "label": "6"
         }
       ]
     },
@@ -4410,6 +4398,18 @@
           "seme": "guantone",
           "valore": 2,
           "label": "2"
+        },
+        {
+          "id": "c46",
+          "seme": "bandierina",
+          "valore": 7,
+          "label": "7"
+        },
+        {
+          "id": "c23",
+          "seme": "coppa",
+          "valore": 4,
+          "label": "4"
         }
       ],
       "cpu": [
@@ -4478,6 +4478,12 @@
           "seme": "guantone",
           "valore": 13,
           "label": "K"
+        },
+        {
+          "id": "c16",
+          "seme": "coppa",
+          "valore": 11,
+          "label": "J"
         }
       ]
     },
@@ -4493,8 +4499,7 @@
       "parata-super",
       "gol-super",
       "gol-super",
-      "passaggio-lungo",
-      "parata-super"
+      "passaggio-lungo"
     ],
     "mani": {
       "tu": [
@@ -4515,12 +4520,6 @@
           "seme": "palla",
           "valore": 9,
           "label": "9"
-        },
-        {
-          "id": "c46",
-          "seme": "bandierina",
-          "valore": 7,
-          "label": "7"
         }
       ],
       "cpu": [
@@ -4537,10 +4536,10 @@
           "label": "2"
         },
         {
-          "id": "c16",
-          "seme": "coppa",
-          "valore": 11,
-          "label": "J"
+          "id": "c47",
+          "seme": "bandierina",
+          "valore": 6,
+          "label": "6"
         }
       ]
     },
@@ -4566,7 +4565,7 @@
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 7,
+          "stamina": 6,
           "staminaMax": 10,
           "falli": 2,
           "falliArea": 1,
@@ -4636,9 +4635,9 @@
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 7,
           "staminaMax": 10,
-          "falli": 0,
+          "falli": 1,
           "falliArea": 0,
           "ammonito": false,
           "espulso": false,
@@ -4792,7 +4791,7 @@
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4834,7 +4833,7 @@
           "zona": 5,
           "ruolo": "ATT",
           "portiere": false,
-          "stamina": 8,
+          "stamina": 7,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -5070,12 +5069,12 @@
         "parata-super"
       ],
       "cpu": [
-        "passaggio-lungo"
+        "parata-super"
       ]
     },
     "streak": {
       "tu": 0,
-      "cpu": 2
+      "cpu": 1
     },
     "statistiche": {
       "tu": {
@@ -5088,7 +5087,7 @@
         "rigori": 0,
         "contese": 5,
         "vinte": 5,
-        "falli": 2,
+        "falli": 3,
         "ammonizioni": 0,
         "espulsioni": 0,
         "sostituzioni": 0,
@@ -5104,14 +5103,14 @@
         "pali": 1,
         "fuori": 0,
         "rigori": 1,
-        "contese": 6,
-        "vinte": 5,
+        "contese": 7,
+        "vinte": 7,
         "falli": 1,
         "ammonizioni": 0,
         "espulsioni": 0,
         "sostituzioni": 0,
-        "bonusGuadagnati": 1,
-        "bonusUsati": 0,
+        "bonusGuadagnati": 2,
+        "bonusUsati": 1,
         "marcatori": []
       }
     },
@@ -5455,9 +5454,53 @@
       {
         "msg": "🎙️ Ngom gioca K🧤 → seme guida: Guantone",
         "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ McKennie risponde con 7🚩 — FALLO!",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Ngom K🧤 vs McKennie 7🚩 → vince Ngom (Attaccante col seme guida)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🟨 Fallo di McKennie (1 falli totali)",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Ngom vince il contrasto in Z3 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🟨 Fallo del difensore fuori area — punizione (nessun rigore).",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Ngom serve Geubbels in Z1.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Z1 superiore: Geubbels (CPU) contro Kalulu (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Geubbels gioca J🏆 → seme guida: Coppa",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Kalulu risponde con 4🏆",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Geubbels J🏆 vs Kalulu 4🏆 → vince Geubbels (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Geubbels vince il contrasto in Z1 e avanza!",
+        "classe": "highlight"
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 165
+    "secondiTrascorsi": 183
   }
 }

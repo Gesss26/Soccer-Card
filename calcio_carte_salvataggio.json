@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:04:06.785Z",
+  "data": "2026-12-27T10:04:18.059Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3712,7 +3712,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365842778,
+    "timestamp": 1798365854058,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3732,16 +3732,16 @@
       }
     },
     "tempo": 2,
-    "mano": 12,
+    "mano": 13,
     "maxMani": 23,
     "punteggio": {
       "tu": 3,
       "cpu": 1
     },
-    "zonaPalla": 3,
+    "zonaPalla": 2,
     "possessore": "tu",
-    "giocatorePalla": "tu_5",
-    "metaContesa": "sup",
+    "giocatorePalla": "tu_8",
+    "metaContesa": "inf",
     "mazzi": {
       "tu": [
         {
@@ -3833,12 +3833,6 @@
           "seme": "palla",
           "valore": 10,
           "label": "10"
-        },
-        {
-          "id": "c7",
-          "seme": "palla",
-          "valore": 7,
-          "label": "7"
         }
       ],
       "cpu": [
@@ -3931,12 +3925,6 @@
           "seme": "guantone",
           "valore": 2,
           "label": "2"
-        },
-        {
-          "id": "c45",
-          "seme": "bandierina",
-          "valore": 8,
-          "label": "8"
         }
       ]
     },
@@ -4139,6 +4127,12 @@
           "seme": "coppa",
           "valore": 3,
           "label": "3"
+        },
+        {
+          "id": "c1",
+          "seme": "palla",
+          "valore": 13,
+          "label": "K"
         }
       ],
       "cpu": [
@@ -4339,6 +4333,12 @@
           "seme": "bandierina",
           "valore": 14,
           "label": "A"
+        },
+        {
+          "id": "c11",
+          "seme": "palla",
+          "valore": 3,
+          "label": "3"
         }
       ]
     },
@@ -4367,10 +4367,10 @@
           "label": "6"
         },
         {
-          "id": "c1",
+          "id": "c7",
           "seme": "palla",
-          "valore": 13,
-          "label": "K"
+          "valore": 7,
+          "label": "7"
         }
       ],
       "cpu": [
@@ -4381,16 +4381,16 @@
           "label": "2"
         },
         {
-          "id": "c11",
-          "seme": "palla",
-          "valore": 3,
-          "label": "3"
-        },
-        {
           "id": "c36",
           "seme": "guantone",
           "valore": 4,
           "label": "4"
+        },
+        {
+          "id": "c45",
+          "seme": "bandierina",
+          "valore": 8,
+          "label": "8"
         }
       ]
     },
@@ -4472,7 +4472,7 @@
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4628,7 +4628,7 @@
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 8,
+          "stamina": 7,
           "staminaMax": 10,
           "falli": 1,
           "falliArea": 0,
@@ -4965,8 +4965,8 @@
       "cpu": []
     },
     "streak": {
-      "tu": 0,
-      "cpu": 2
+      "tu": 1,
+      "cpu": 0
     },
     "statistiche": {
       "tu": {
@@ -4977,8 +4977,8 @@
         "pali": 0,
         "fuori": 1,
         "rigori": 4,
-        "contese": 17,
-        "vinte": 22,
+        "contese": 18,
+        "vinte": 23,
         "falli": 5,
         "ammonizioni": 0,
         "espulsioni": 0,
@@ -6204,6 +6204,30 @@
       {
         "msg": "🧤 PARATA! Il portiere ferma Baturina.",
         "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Z3 superiore: Douglas Luiz (TU) contro Da Cunha (CPU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Douglas Luiz gioca K⚽ e impone il seme guida: Palla",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Da Cunha risponde con 3⚽",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Douglas Luiz K⚽ vs Da Cunha 3⚽ → vince Douglas Luiz (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Douglas Luiz vince il contrasto in Z3 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Douglas Luiz serve Yildiz in Z2.",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -6229,6 +6253,6 @@
         "entrante": "Kempf"
       }
     ],
-    "secondiTrascorsi": 563
+    "secondiTrascorsi": 574
   }
 }

@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:05:16.450Z",
+  "data": "2026-12-27T10:05:23.590Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3712,7 +3712,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365912446,
+    "timestamp": 1798365919589,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3732,7 +3732,7 @@
       }
     },
     "tempo": 2,
-    "mano": 17,
+    "mano": 18,
     "maxMani": 23,
     "punteggio": {
       "tu": 3,
@@ -3803,12 +3803,6 @@
           "seme": "guantone",
           "valore": 6,
           "label": "6"
-        },
-        {
-          "id": "c37",
-          "seme": "guantone",
-          "valore": 3,
-          "label": "3"
         }
       ],
       "cpu": [
@@ -3871,12 +3865,6 @@
           "seme": "coppa",
           "valore": 10,
           "label": "10"
-        },
-        {
-          "id": "c15",
-          "seme": "coppa",
-          "valore": 12,
-          "label": "Q"
         }
       ]
     },
@@ -4109,6 +4097,12 @@
           "seme": "guantone",
           "valore": 13,
           "label": "K"
+        },
+        {
+          "id": "c35",
+          "seme": "guantone",
+          "valore": 5,
+          "label": "5"
         }
       ],
       "cpu": [
@@ -4339,6 +4333,12 @@
           "seme": "guantone",
           "valore": 9,
           "label": "9"
+        },
+        {
+          "id": "c36",
+          "seme": "guantone",
+          "valore": 4,
+          "label": "4"
         }
       ]
     },
@@ -4348,17 +4348,10 @@
       "contrasto-sicuro",
       "gol-super",
       "parata-super",
-      "tiro-fuori-area",
       "tiro-fuori-area"
     ],
     "mani": {
       "tu": [
-        {
-          "id": "c35",
-          "seme": "guantone",
-          "valore": 5,
-          "label": "5"
-        },
         {
           "id": "c21",
           "seme": "coppa",
@@ -4370,15 +4363,15 @@
           "seme": "bandierina",
           "valore": 14,
           "label": "A"
+        },
+        {
+          "id": "c37",
+          "seme": "guantone",
+          "valore": 3,
+          "label": "3"
         }
       ],
       "cpu": [
-        {
-          "id": "c36",
-          "seme": "guantone",
-          "valore": 4,
-          "label": "4"
-        },
         {
           "id": "c38",
           "seme": "guantone",
@@ -4390,6 +4383,12 @@
           "seme": "bandierina",
           "valore": 3,
           "label": "3"
+        },
+        {
+          "id": "c15",
+          "seme": "coppa",
+          "valore": 12,
+          "label": "Q"
         }
       ]
     },
@@ -4541,7 +4540,7 @@
           "zona": 5,
           "ruolo": "ATT",
           "portiere": false,
-          "stamina": 8,
+          "stamina": 7,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4585,7 +4584,7 @@
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4961,12 +4960,13 @@
     "tuECasa": true,
     "bonus": {
       "tu": [
-        "parata-super"
+        "parata-super",
+        "tiro-fuori-area"
       ],
       "cpu": []
     },
     "streak": {
-      "tu": 2,
+      "tu": 0,
       "cpu": 0
     },
     "statistiche": {
@@ -4978,13 +4978,13 @@
         "pali": 0,
         "fuori": 1,
         "rigori": 4,
-        "contese": 21,
-        "vinte": 27,
+        "contese": 22,
+        "vinte": 28,
         "falli": 5,
         "ammonizioni": 0,
         "espulsioni": 0,
         "sostituzioni": 1,
-        "bonusGuadagnati": 7,
+        "bonusGuadagnati": 8,
         "bonusUsati": 5,
         "marcatori": [
           {
@@ -6349,6 +6349,26 @@
       {
         "msg": "🎙️ Conceiçao serve Kolo Muani in Z1.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z1 inferiore: Kolo Muani (TU) contro Kaiki (CPU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Kolo Muani gioca 5🧤 e impone il seme guida: Guantone",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Kaiki risponde con 4🧤",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Kolo Muani 5🧤 vs Kaiki 4🧤 → vince Kolo Muani (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Kolo Muani vince il contrasto in Z1 e avanza!",
+        "classe": "highlight"
       }
     ],
     "cambi": [
@@ -6374,6 +6394,6 @@
         "entrante": "Kempf"
       }
     ],
-    "secondiTrascorsi": 632
+    "secondiTrascorsi": 639
   }
 }

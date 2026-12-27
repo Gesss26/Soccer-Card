@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:15:27.568Z",
+  "data": "2026-12-27T10:15:34.346Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3782,7 +3782,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366523563,
+    "timestamp": 1798366530342,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3802,7 +3802,7 @@
       }
     },
     "tempo": 1,
-    "mano": 3,
+    "mano": 4,
     "maxMani": 23,
     "punteggio": {
       "tu": 0,
@@ -4389,6 +4389,12 @@
           "seme": "guantone",
           "valore": 13,
           "label": "K"
+        },
+        {
+          "id": "c29",
+          "seme": "guantone",
+          "valore": 11,
+          "label": "J"
         }
       ],
       "cpu": [
@@ -4397,6 +4403,12 @@
           "seme": "guantone",
           "valore": 4,
           "label": "4"
+        },
+        {
+          "id": "c32",
+          "seme": "guantone",
+          "valore": 8,
+          "label": "8"
         }
       ]
     },
@@ -4419,12 +4431,6 @@
     ],
     "mani": {
       "tu": [
-        {
-          "id": "c29",
-          "seme": "guantone",
-          "valore": 11,
-          "label": "J"
-        },
         {
           "id": "c22",
           "seme": "coppa",
@@ -4462,12 +4468,6 @@
           "seme": "palla",
           "valore": 4,
           "label": "4"
-        },
-        {
-          "id": "c32",
-          "seme": "guantone",
-          "valore": 8,
-          "label": "8"
         }
       ]
     },
@@ -4619,7 +4619,7 @@
           "zona": 5,
           "ruolo": "ATT",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4663,7 +4663,7 @@
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4997,7 +4997,7 @@
       "cpu": []
     },
     "streak": {
-      "tu": 1,
+      "tu": 2,
       "cpu": 0
     },
     "statistiche": {
@@ -5010,7 +5010,7 @@
         "fuori": 0,
         "rigori": 0,
         "contese": 2,
-        "vinte": 1,
+        "vinte": 2,
         "falli": 0,
         "ammonizioni": 0,
         "espulsioni": 0,
@@ -5074,9 +5074,25 @@
       {
         "msg": "🎙️ Z1 inferiore: Kolo Muani (TU) contro Comert (CPU).",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Kolo Muani gioca J🧤 e impone il seme guida: Guantone",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Comert risponde con 8🧤",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Kolo Muani J🧤 vs Comert 8🧤 → vince Kolo Muani (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Kolo Muani vince il contrasto in Z1 e avanza!",
+        "classe": "highlight"
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 15
+    "secondiTrascorsi": 21
   }
 }

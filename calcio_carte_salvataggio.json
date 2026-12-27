@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T09:59:14.578Z",
+  "data": "2026-12-27T09:59:24.677Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3704,7 +3704,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365550574,
+    "timestamp": 1798365560667,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3730,10 +3730,10 @@
       "tu": 0,
       "cpu": 1
     },
-    "zonaPalla": 1,
-    "possessore": "cpu",
-    "giocatorePalla": "cpu_10",
-    "metaContesa": "inf",
+    "zonaPalla": 3,
+    "possessore": "tu",
+    "giocatorePalla": "tu_5",
+    "metaContesa": "sup",
     "mazzi": {
       "tu": [
         {
@@ -3915,12 +3915,6 @@
           "seme": "palla",
           "valore": 12,
           "label": "Q"
-        },
-        {
-          "id": "c19",
-          "seme": "coppa",
-          "valore": 8,
-          "label": "8"
         }
       ],
       "cpu": [
@@ -4103,12 +4097,6 @@
           "seme": "bandierina",
           "valore": 2,
           "label": "2"
-        },
-        {
-          "id": "c19",
-          "seme": "coppa",
-          "valore": 8,
-          "label": "8"
         }
       ]
     },
@@ -4367,6 +4355,12 @@
           "seme": "guantone",
           "valore": 14,
           "label": "A"
+        },
+        {
+          "id": "c19",
+          "seme": "coppa",
+          "valore": 8,
+          "label": "8"
         }
       ],
       "cpu": [
@@ -4387,6 +4381,12 @@
           "seme": "coppa",
           "valore": 4,
           "label": "4"
+        },
+        {
+          "id": "c19",
+          "seme": "coppa",
+          "valore": 8,
+          "label": "8"
         }
       ]
     },
@@ -4912,9 +4912,7 @@
     "invertiCoppie": false,
     "tuECasa": true,
     "bonus": {
-      "tu": [
-        "passaggio-lungo"
-      ],
+      "tu": [],
       "cpu": []
     },
     "streak": {
@@ -4930,14 +4928,14 @@
         "pali": 0,
         "fuori": 1,
         "rigori": 2,
-        "contese": 8,
+        "contese": 9,
         "vinte": 10,
         "falli": 4,
         "ammonizioni": 0,
         "espulsioni": 0,
         "sostituzioni": 0,
         "bonusGuadagnati": 2,
-        "bonusUsati": 1,
+        "bonusUsati": 2,
         "marcatori": []
       },
       "cpu": {
@@ -5576,9 +5574,21 @@
       {
         "msg": "🎙️ Bremer vince il contrasto in Z1 e RUBA PALLA!",
         "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ SCIVOLATA DI Bremer AI DANNI DI Baturina!",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Bremer serve Douglas Luiz in Z3.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Z3 superiore: Douglas Luiz (TU) contro Da Cunha (CPU).",
+        "classe": ""
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 274
+    "secondiTrascorsi": 285
   }
 }

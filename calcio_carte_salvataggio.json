@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:26:51.472Z",
+  "data": "2026-12-27T10:27:00.214Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3790,7 +3790,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798367207471,
+    "timestamp": 1798367216211,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3810,7 +3810,7 @@
       }
     },
     "tempo": 2,
-    "mano": 22,
+    "mano": 23,
     "maxMani": 23,
     "punteggio": {
       "tu": 2,
@@ -3851,12 +3851,6 @@
           "seme": "palla",
           "valore": 3,
           "label": "3"
-        },
-        {
-          "id": "c12",
-          "seme": "palla",
-          "valore": 2,
-          "label": "2"
         }
       ],
       "cpu": [
@@ -3883,12 +3877,6 @@
           "seme": "palla",
           "valore": 13,
           "label": "K"
-        },
-        {
-          "id": "c47",
-          "seme": "bandierina",
-          "valore": 6,
-          "label": "6"
         }
       ]
     },
@@ -4151,6 +4139,12 @@
           "seme": "coppa",
           "valore": 4,
           "label": "4"
+        },
+        {
+          "id": "c31",
+          "seme": "guantone",
+          "valore": 9,
+          "label": "9"
         }
       ],
       "cpu": [
@@ -4417,6 +4411,12 @@
           "seme": "palla",
           "valore": 10,
           "label": "10"
+        },
+        {
+          "id": "c33",
+          "seme": "guantone",
+          "valore": 7,
+          "label": "7"
         }
       ]
     },
@@ -4445,10 +4445,10 @@
           "label": "6"
         },
         {
-          "id": "c31",
-          "seme": "guantone",
-          "valore": 9,
-          "label": "9"
+          "id": "c12",
+          "seme": "palla",
+          "valore": 2,
+          "label": "2"
         }
       ],
       "cpu": [
@@ -4465,10 +4465,10 @@
           "label": "3"
         },
         {
-          "id": "c33",
-          "seme": "guantone",
-          "valore": 7,
-          "label": "7"
+          "id": "c47",
+          "seme": "bandierina",
+          "valore": 6,
+          "label": "6"
         }
       ]
     },
@@ -4494,7 +4494,7 @@
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4762,7 +4762,7 @@
           "zona": 5,
           "ruolo": "ATT",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -5077,8 +5077,8 @@
       "cpu": []
     },
     "streak": {
-      "tu": 0,
-      "cpu": 2
+      "tu": 1,
+      "cpu": 0
     },
     "statistiche": {
       "tu": {
@@ -5090,7 +5090,7 @@
         "fuori": 0,
         "rigori": 3,
         "contese": 25,
-        "vinte": 32,
+        "vinte": 33,
         "falli": 4,
         "ammonizioni": 0,
         "espulsioni": 0,
@@ -5116,7 +5116,7 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 0,
-        "contese": 18,
+        "contese": 19,
         "vinte": 11,
         "falli": 10,
         "ammonizioni": 2,
@@ -6575,6 +6575,26 @@
       {
         "msg": "🎙️ Cacciamani serve Vlasic in Z1.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z1 superiore: Vlasic (CPU) contro Kalulu (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Vlasic gioca 7🧤 → seme guida: Guantone",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Kalulu risponde con 9🧤",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Vlasic 7🧤 vs Kalulu 9🧤 → vince Kalulu (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Kalulu vince il contrasto in Z1 e RUBA PALLA!",
+        "classe": "highlight"
       }
     ],
     "cambi": [
@@ -6614,6 +6634,6 @@
         "entrante": "Casadei"
       }
     ],
-    "secondiTrascorsi": 698
+    "secondiTrascorsi": 707
   }
 }

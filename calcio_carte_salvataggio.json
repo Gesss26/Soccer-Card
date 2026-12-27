@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:20:02.037Z",
+  "data": "2026-12-27T10:20:16.361Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3786,7 +3786,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366798034,
+    "timestamp": 1798366812353,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3809,7 +3809,7 @@
     "mano": 19,
     "maxMani": 23,
     "punteggio": {
-      "tu": 0,
+      "tu": 1,
       "cpu": 0
     },
     "zonaPalla": 1,
@@ -4635,7 +4635,7 @@
           "zona": 0,
           "ruolo": "POR",
           "portiere": true,
-          "stamina": 6,
+          "stamina": 5,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -5020,8 +5020,8 @@
     },
     "statistiche": {
       "tu": {
-        "gol": 0,
-        "tiri": 4,
+        "gol": 1,
+        "tiri": 5,
         "parate": 0,
         "angoli": 0,
         "pali": 0,
@@ -5035,7 +5035,12 @@
         "sostituzioni": 0,
         "bonusGuadagnati": 4,
         "bonusUsati": 1,
-        "marcatori": []
+        "marcatori": [
+          {
+            "nome": "Kolo Muani",
+            "minuto": 36
+          }
+        ]
       },
       "cpu": {
         "gol": 0,
@@ -5692,6 +5697,34 @@
       {
         "msg": "🎙️ Kolo Muani vince il contrasto in Z1 e avanza!",
         "classe": "highlight"
+      },
+      {
+        "msg": "🧤 Lucas Perri si prepara al tiro (stamina 5/10)",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Kolo Muani va al tiro!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Miri al gruppo 1 → settori 1,2,4,5.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Portiere tira 3 → settori 4,5,7,8.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Portiere sceglie gruppo 3 → settori 4,5,7,8.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Tiro di Kolo Muani: dado 2 (casella 2).",
+        "classe": ""
+      },
+      {
+        "msg": "⚽ GOOOAL! Kolo Muani batte il portiere!",
+        "classe": "goal"
       }
     ],
     "cambi": [
@@ -5703,6 +5736,6 @@
         "entrante": "Fortini"
       }
     ],
-    "secondiTrascorsi": 289
+    "secondiTrascorsi": 303
   }
 }

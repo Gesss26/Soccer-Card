@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:56:49.456Z",
+  "data": "2026-12-27T10:57:02.769Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3855,7 +3855,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369005455,
+    "timestamp": 1798369018768,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3883,9 +3883,9 @@
       "tu": 0,
       "cpu": 0
     },
-    "zonaPalla": 5,
-    "possessore": "tu",
-    "giocatorePalla": "tu_9",
+    "zonaPalla": 3,
+    "possessore": "cpu",
+    "giocatorePalla": "cpu_5",
     "metaContesa": "sup",
     "mazzi": {
       "tu": [
@@ -4708,7 +4708,7 @@
           "zona": 0,
           "ruolo": "POR",
           "portiere": true,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -5080,7 +5080,7 @@
     "statistiche": {
       "tu": {
         "gol": 0,
-        "tiri": 0,
+        "tiri": 1,
         "parate": 1,
         "angoli": 0,
         "pali": 0,
@@ -5099,7 +5099,7 @@
       "cpu": {
         "gol": 0,
         "tiri": 2,
-        "parate": 0,
+        "parate": 1,
         "angoli": 0,
         "pali": 1,
         "fuori": 0,
@@ -5311,9 +5311,33 @@
       {
         "msg": "🎙️ Woltemade vince il contrasto in Z5 e avanza!",
         "classe": "highlight"
+      },
+      {
+        "msg": "🧤 Falcone si prepara al tiro (stamina 9/10)",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Woltemade va al tiro!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Portiere tira 2 → settori 2,3,5,6.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Portiere sceglie gruppo 2 → settori 2,3,5,6.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Tiro di Woltemade: 10 + 2 + 8 = 20 → 2 (casella 2).",
+        "classe": ""
+      },
+      {
+        "msg": "🧤 PARATA! Il portiere ferma Woltemade.",
+        "classe": "parata"
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 98
+    "secondiTrascorsi": 111
   }
 }

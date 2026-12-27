@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T09:55:26.806Z",
+  "data": "2026-12-27T09:55:41.051Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3704,7 +3704,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365322805,
+    "timestamp": 1798365337050,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3728,7 +3728,7 @@
     "maxMani": 23,
     "punteggio": {
       "tu": 0,
-      "cpu": 0
+      "cpu": 1
     },
     "zonaPalla": 1,
     "possessore": "cpu",
@@ -4400,7 +4400,7 @@
           "zona": 0,
           "ruolo": "POR",
           "portiere": true,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4941,8 +4941,8 @@
         "marcatori": []
       },
       "cpu": {
-        "gol": 0,
-        "tiri": 0,
+        "gol": 1,
+        "tiri": 1,
         "parate": 0,
         "angoli": 0,
         "pali": 0,
@@ -4956,7 +4956,12 @@
         "sostituzioni": 0,
         "bonusGuadagnati": 1,
         "bonusUsati": 0,
-        "marcatori": []
+        "marcatori": [
+          {
+            "nome": "Baturina",
+            "minuto": 10
+          }
+        ]
       }
     },
     "logCompleto": [
@@ -5059,9 +5064,29 @@
       {
         "msg": "🎙️ Baturina vince il contrasto in Z1 e avanza!",
         "classe": "highlight"
+      },
+      {
+        "msg": "🧤 Vicario si prepara al tiro (stamina 9/10)",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Baturina va al tiro!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Portiere sceglie gruppo 1 → settori 1,2,4,5.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Tiro di Baturina: dado 6 (casella 6).",
+        "classe": ""
+      },
+      {
+        "msg": "⚽ GOOOAL! Baturina batte il portiere!",
+        "classe": "goal"
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 47
+    "secondiTrascorsi": 61
   }
 }

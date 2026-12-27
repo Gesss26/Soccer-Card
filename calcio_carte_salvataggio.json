@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:57:11.094Z",
+  "data": "2026-12-27T10:57:16.566Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3855,7 +3855,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369027090,
+    "timestamp": 1798369032564,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3883,10 +3883,10 @@
       "tu": 0,
       "cpu": 0
     },
-    "zonaPalla": 3,
-    "possessore": "cpu",
-    "giocatorePalla": "cpu_5",
-    "metaContesa": "sup",
+    "zonaPalla": 4,
+    "possessore": "tu",
+    "giocatorePalla": "tu_8",
+    "metaContesa": "inf",
     "mazzi": {
       "tu": [
         {
@@ -5355,9 +5355,17 @@
       {
         "msg": "🎙️ Douglas Luiz vince il contrasto in Z3 e RUBA PALLA!",
         "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ SCIVOLATA DI Douglas Luiz AI DANNI DI Ilic!",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Douglas Luiz serve Yildiz in Z4.",
+        "classe": ""
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 120
+    "secondiTrascorsi": 125
   }
 }

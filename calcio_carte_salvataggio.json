@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T11:05:06.577Z",
+  "data": "2026-12-27T11:05:17.060Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3859,7 +3859,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369502577,
+    "timestamp": 1798369513057,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3881,15 +3881,15 @@
       }
     },
     "tempo": 2,
-    "mano": 14,
+    "mano": 15,
     "maxMani": 23,
     "punteggio": {
       "tu": 2,
       "cpu": 2
     },
-    "zonaPalla": 3,
+    "zonaPalla": 2,
     "possessore": "tu",
-    "giocatorePalla": "tu_5",
+    "giocatorePalla": "tu_7",
     "metaContesa": "sup",
     "mazzi": {
       "tu": [
@@ -3958,12 +3958,6 @@
           "seme": "palla",
           "valore": 8,
           "label": "8"
-        },
-        {
-          "id": "c26",
-          "seme": "guantone",
-          "valore": 14,
-          "label": "A"
         }
       ],
       "cpu": [
@@ -4032,12 +4026,6 @@
           "seme": "guantone",
           "valore": 2,
           "label": "2"
-        },
-        {
-          "id": "c34",
-          "seme": "guantone",
-          "valore": 6,
-          "label": "6"
         }
       ]
     },
@@ -4264,6 +4252,12 @@
           "seme": "coppa",
           "valore": 3,
           "label": "3"
+        },
+        {
+          "id": "c39",
+          "seme": "bandierina",
+          "valore": 14,
+          "label": "A"
         }
       ],
       "cpu": [
@@ -4488,6 +4482,12 @@
           "seme": "coppa",
           "valore": 8,
           "label": "8"
+        },
+        {
+          "id": "c46",
+          "seme": "bandierina",
+          "valore": 7,
+          "label": "7"
         }
       ]
     },
@@ -4517,8 +4517,8 @@
           "label": "Q"
         },
         {
-          "id": "c39",
-          "seme": "bandierina",
+          "id": "c26",
+          "seme": "guantone",
           "valore": 14,
           "label": "A"
         }
@@ -4537,10 +4537,10 @@
           "label": "5"
         },
         {
-          "id": "c46",
-          "seme": "bandierina",
-          "valore": 7,
-          "label": "7"
+          "id": "c34",
+          "seme": "guantone",
+          "valore": 6,
+          "label": "6"
         }
       ]
     },
@@ -4622,7 +4622,7 @@
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4778,7 +4778,7 @@
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 1,
           "falliArea": 0,
@@ -5130,8 +5130,8 @@
       "cpu": []
     },
     "streak": {
-      "tu": 0,
-      "cpu": 2
+      "tu": 1,
+      "cpu": 0
     },
     "statistiche": {
       "tu": {
@@ -5142,8 +5142,8 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 3,
-        "contese": 17,
-        "vinte": 17,
+        "contese": 18,
+        "vinte": 18,
         "falli": 7,
         "ammonizioni": 1,
         "espulsioni": 0,
@@ -6469,6 +6469,30 @@
       {
         "msg": "🧤 PARATA! Il portiere ferma Geubbels.",
         "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Z3 superiore: Douglas Luiz (TU) contro Ilic (CPU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Douglas Luiz gioca A🚩 e impone il seme guida: Bandierina",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Ilic risponde con 7🚩",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Douglas Luiz A🚩 vs Ilic 7🚩 → vince Douglas Luiz (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Douglas Luiz vince il contrasto in Z3 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Douglas Luiz serve Conceiçao in Z2.",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -6501,6 +6525,6 @@
         "entrante": "Siebert"
       }
     ],
-    "secondiTrascorsi": 595
+    "secondiTrascorsi": 606
   }
 }

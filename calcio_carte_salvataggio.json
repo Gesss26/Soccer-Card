@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T09:56:54.676Z",
+  "data": "2026-12-27T09:57:03.684Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3704,7 +3704,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365410670,
+    "timestamp": 1798365419682,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3724,7 +3724,7 @@
       }
     },
     "tempo": 1,
-    "mano": 10,
+    "mano": 11,
     "maxMani": 23,
     "punteggio": {
       "tu": 0,
@@ -4281,6 +4281,12 @@
           "seme": "guantone",
           "valore": 10,
           "label": "10"
+        },
+        {
+          "id": "c31",
+          "seme": "guantone",
+          "valore": 9,
+          "label": "9"
         }
       ],
       "cpu": [
@@ -4331,6 +4337,12 @@
           "seme": "guantone",
           "valore": 10,
           "label": "10"
+        },
+        {
+          "id": "c32",
+          "seme": "guantone",
+          "valore": 8,
+          "label": "8"
         }
       ]
     },
@@ -4353,12 +4365,6 @@
     "mani": {
       "tu": [
         {
-          "id": "c31",
-          "seme": "guantone",
-          "valore": 9,
-          "label": "9"
-        },
-        {
           "id": "c23",
           "seme": "coppa",
           "valore": 4,
@@ -4372,12 +4378,6 @@
         }
       ],
       "cpu": [
-        {
-          "id": "c32",
-          "seme": "guantone",
-          "valore": 8,
-          "label": "8"
-        },
         {
           "id": "c10",
           "seme": "palla",
@@ -4414,7 +4414,7 @@
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4682,7 +4682,7 @@
           "zona": 5,
           "ruolo": "ATT",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4918,8 +4918,8 @@
       "cpu": []
     },
     "streak": {
-      "tu": 0,
-      "cpu": 2
+      "tu": 1,
+      "cpu": 0
     },
     "statistiche": {
       "tu": {
@@ -4931,7 +4931,7 @@
         "fuori": 0,
         "rigori": 1,
         "contese": 3,
-        "vinte": 2,
+        "vinte": 3,
         "falli": 3,
         "ammonizioni": 0,
         "espulsioni": 0,
@@ -5256,9 +5256,25 @@
       {
         "msg": "🎙️ Douvikas 10🧤 vs Kalulu 10🧤 → PAREGGIO (Carte di pari valore)",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Douvikas rigioca 8🧤",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Kalulu risponde con 9🧤",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Douvikas 8🧤 vs Kalulu 9🧤 → vince Kalulu (Entrambi col seme — valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Kalulu vince il contrasto in Z1 e RUBA PALLA!",
+        "classe": "highlight"
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 135
+    "secondiTrascorsi": 144
   }
 }

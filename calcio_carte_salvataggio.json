@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T11:00:02.762Z",
+  "data": "2026-12-27T11:00:14.856Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3855,7 +3855,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369198762,
+    "timestamp": 1798369210850,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3877,15 +3877,15 @@
       }
     },
     "tempo": 1,
-    "mano": 18,
+    "mano": 19,
     "maxMani": 23,
     "punteggio": {
       "tu": 0,
       "cpu": 1
     },
-    "zonaPalla": 1,
-    "possessore": "cpu",
-    "giocatorePalla": "cpu_9",
+    "zonaPalla": 4,
+    "possessore": "tu",
+    "giocatorePalla": "tu_7",
     "metaContesa": "sup",
     "mazzi": {
       "tu": [
@@ -4068,12 +4068,6 @@
           "seme": "coppa",
           "valore": 11,
           "label": "J"
-        },
-        {
-          "id": "c4",
-          "seme": "palla",
-          "valore": 10,
-          "label": "10"
         }
       ],
       "cpu": [
@@ -4256,12 +4250,6 @@
           "seme": "palla",
           "valore": 12,
           "label": "Q"
-        },
-        {
-          "id": "c50",
-          "seme": "bandierina",
-          "valore": 3,
-          "label": "3"
         }
       ]
     },
@@ -4518,6 +4506,12 @@
           "seme": "palla",
           "valore": 12,
           "label": "Q"
+        },
+        {
+          "id": "c4",
+          "seme": "palla",
+          "valore": 10,
+          "label": "10"
         }
       ],
       "cpu": [
@@ -4538,6 +4532,12 @@
           "seme": "bandierina",
           "valore": 4,
           "label": "4"
+        },
+        {
+          "id": "c50",
+          "seme": "bandierina",
+          "valore": 3,
+          "label": "3"
         }
       ]
     },
@@ -4558,18 +4558,18 @@
           "nome": "Vicario"
         },
         {
-          "id": "tu_1",
+          "id": "tu_pan_1_sost",
           "squadra": "tu",
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 4,
+          "stamina": 10,
           "staminaMax": 10,
-          "falli": 4,
-          "falliArea": 2,
-          "ammonito": true,
+          "falli": 0,
+          "falliArea": 0,
+          "ammonito": false,
           "espulso": false,
-          "nome": "Kalulu"
+          "nome": "Gatti"
         },
         {
           "id": "tu_2",
@@ -4881,7 +4881,7 @@
           "falli": 0,
           "ammonito": false,
           "espulso": false,
-          "entrato": false,
+          "entrato": true,
           "sostituito": false,
           "nome": "Gatti"
         },
@@ -4954,6 +4954,21 @@
           "entrato": false,
           "sostituito": false,
           "nome": "Alajbegovic"
+        },
+        {
+          "id": "tu_1_usc",
+          "squadra": "tu",
+          "ruolo": "DIF",
+          "portiere": false,
+          "stamina": 4,
+          "staminaMax": 10,
+          "falli": 4,
+          "falliArea": 2,
+          "ammonito": true,
+          "espulso": false,
+          "entrato": true,
+          "sostituito": true,
+          "nome": "Kalulu"
         }
       ],
       "cpu": [
@@ -5083,12 +5098,12 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 0,
-        "contese": 8,
+        "contese": 9,
         "vinte": 8,
         "falli": 4,
         "ammonizioni": 1,
         "espulsioni": 0,
-        "sostituzioni": 0,
+        "sostituzioni": 1,
         "bonusGuadagnati": 2,
         "bonusUsati": 1,
         "marcatori": []
@@ -5721,9 +5736,37 @@
       {
         "msg": "⚽ GOOOAL! Geubbels batte il portiere!",
         "classe": "goal"
+      },
+      {
+        "msg": "⚽ GOAL di Geubbels al 34'!",
+        "classe": "goal"
+      },
+      {
+        "msg": "🎙️ Geubbels esulta! CPU 1-0 TU.",
+        "classe": "goal"
+      },
+      {
+        "msg": "🎙️ Calcio d'inizio! TU batte dal centro con McKennie.",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ McKennie serve Conceiçao in Z4.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Z4 superiore: Conceiçao (TU) contro D. Veiga (CPU).",
+        "classe": ""
       }
     ],
-    "cambi": [],
-    "secondiTrascorsi": 291
+    "cambi": [
+      {
+        "squadra": "tu",
+        "uscente": "Kalulu",
+        "staminaUscente": 4,
+        "cartelliniUscente": "🟨",
+        "entrante": "Gatti"
+      }
+    ],
+    "secondiTrascorsi": 303
   }
 }

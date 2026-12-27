@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:27:00.214Z",
+  "data": "2026-12-27T10:27:05.654Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3790,7 +3790,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798367216211,
+    "timestamp": 1798367221652,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3816,10 +3816,10 @@
       "tu": 2,
       "cpu": 0
     },
-    "zonaPalla": 1,
-    "possessore": "cpu",
-    "giocatorePalla": "cpu_9",
-    "metaContesa": "sup",
+    "zonaPalla": 2,
+    "possessore": "tu",
+    "giocatorePalla": "tu_4",
+    "metaContesa": "inf",
     "mazzi": {
       "tu": [
         {
@@ -6595,6 +6595,14 @@
       {
         "msg": "🎙️ Kalulu vince il contrasto in Z1 e RUBA PALLA!",
         "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ SCIVOLATA DI Kalulu AI DANNI DI Vlasic!",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Kalulu serve Celik in Z2.",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -6634,6 +6642,6 @@
         "entrante": "Casadei"
       }
     ],
-    "secondiTrascorsi": 707
+    "secondiTrascorsi": 713
   }
 }

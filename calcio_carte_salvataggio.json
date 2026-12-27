@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:22:42.561Z",
+  "data": "2026-12-27T10:22:49.785Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3786,7 +3786,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366958557,
+    "timestamp": 1798366965781,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3812,9 +3812,9 @@
       "tu": 1,
       "cpu": 0
     },
-    "zonaPalla": 5,
-    "possessore": "tu",
-    "giocatorePalla": "tu_10",
+    "zonaPalla": 3,
+    "possessore": "cpu",
+    "giocatorePalla": "cpu_6",
     "metaContesa": "inf",
     "mazzi": {
       "tu": [
@@ -5059,7 +5059,7 @@
       "cpu": {
         "gol": 0,
         "tiri": 0,
-        "parate": 4,
+        "parate": 5,
         "angoli": 0,
         "pali": 0,
         "fuori": 0,
@@ -6055,6 +6055,10 @@
       {
         "msg": "🎙️ Tiro di Kolo Muani: dado 5 (casella 5).",
         "classe": ""
+      },
+      {
+        "msg": "🧤 PARATA! Il portiere ferma Kolo Muani.",
+        "classe": "parata"
       }
     ],
     "cambi": [
@@ -6073,6 +6077,6 @@
         "entrante": "Gineitis"
       }
     ],
-    "secondiTrascorsi": 450
+    "secondiTrascorsi": 457
   }
 }

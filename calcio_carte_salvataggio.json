@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:19:52.584Z",
+  "data": "2026-12-27T10:19:57.566Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3786,7 +3786,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366788580,
+    "timestamp": 1798366793562,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3997,12 +3997,6 @@
           "seme": "guantone",
           "valore": 12,
           "label": "Q"
-        },
-        {
-          "id": "c40",
-          "seme": "bandierina",
-          "valore": 13,
-          "label": "K"
         }
       ],
       "cpu": [
@@ -4179,12 +4173,6 @@
           "seme": "guantone",
           "valore": 13,
           "label": "K"
-        },
-        {
-          "id": "c24",
-          "seme": "coppa",
-          "valore": 3,
-          "label": "3"
         }
       ]
     },
@@ -4297,6 +4285,12 @@
           "seme": "coppa",
           "valore": 3,
           "label": "3"
+        },
+        {
+          "id": "c2",
+          "seme": "palla",
+          "valore": 12,
+          "label": "Q"
         }
       ],
       "cpu": [
@@ -4438,16 +4432,16 @@
           "label": "4"
         },
         {
-          "id": "c2",
-          "seme": "palla",
-          "valore": 12,
-          "label": "Q"
-        },
-        {
           "id": "c5",
           "seme": "palla",
           "valore": 9,
           "label": "9"
+        },
+        {
+          "id": "c40",
+          "seme": "bandierina",
+          "valore": 13,
+          "label": "K"
         }
       ],
       "cpu": [
@@ -4468,6 +4462,12 @@
           "seme": "palla",
           "valore": 11,
           "label": "J"
+        },
+        {
+          "id": "c24",
+          "seme": "coppa",
+          "valore": 3,
+          "label": "3"
         }
       ]
     },
@@ -5027,7 +5027,7 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 2,
-        "contese": 11,
+        "contese": 12,
         "vinte": 15,
         "falli": 2,
         "ammonizioni": 0,
@@ -5672,6 +5672,14 @@
       {
         "msg": "🎙️ McKennie serve Kolo Muani in Z1.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z1 inferiore: Kolo Muani (TU) contro Comert (CPU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Kolo Muani gioca Q⚽ e impone il seme guida: Palla",
+        "classe": "highlight"
       }
     ],
     "cambi": [
@@ -5683,6 +5691,6 @@
         "entrante": "Fortini"
       }
     ],
-    "secondiTrascorsi": 280
+    "secondiTrascorsi": 285
   }
 }

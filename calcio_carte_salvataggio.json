@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:06:31.661Z",
+  "data": "2026-12-27T10:06:43.672Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3712,7 +3712,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365987658,
+    "timestamp": 1798365999665,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3736,7 +3736,7 @@
     "maxMani": 23,
     "punteggio": {
       "tu": 3,
-      "cpu": 1
+      "cpu": 2
     },
     "zonaPalla": 5,
     "possessore": "cpu",
@@ -4399,7 +4399,7 @@
           "zona": 0,
           "ruolo": "POR",
           "portiere": true,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4974,7 +4974,6 @@
     "tuECasa": true,
     "bonus": {
       "tu": [
-        "parata-super",
         "tiro-fuori-area"
       ],
       "cpu": [
@@ -5001,7 +5000,7 @@
         "espulsioni": 0,
         "sostituzioni": 1,
         "bonusGuadagnati": 8,
-        "bonusUsati": 5,
+        "bonusUsati": 6,
         "marcatori": [
           {
             "nome": "Kolo Muani",
@@ -5018,8 +5017,8 @@
         ]
       },
       "cpu": {
-        "gol": 1,
-        "tiri": 2,
+        "gol": 2,
+        "tiri": 3,
         "parate": 4,
         "angoli": 0,
         "pali": 0,
@@ -5037,6 +5036,10 @@
           {
             "nome": "Baturina",
             "minuto": 10
+          },
+          {
+            "nome": "Baturina",
+            "minuto": 87
           }
         ]
       }
@@ -6529,6 +6532,30 @@
       {
         "msg": "🎙️ Baturina vince il contrasto in Z5 e avanza!",
         "classe": "highlight"
+      },
+      {
+        "msg": "🧤 Vicario si prepara al tiro (stamina 8/10)",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Baturina va al tiro!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Tiro di Baturina: dado 2 (casella 2).",
+        "classe": ""
+      },
+      {
+        "msg": "⚽ GOOOAL! Baturina batte il portiere!",
+        "classe": "goal"
+      },
+      {
+        "msg": "⚽ GOAL di Baturina al 87'!",
+        "classe": "goal"
+      },
+      {
+        "msg": "🎙️ Baturina esulta! CPU 2-3 TU.",
+        "classe": "goal"
       }
     ],
     "cambi": [
@@ -6561,6 +6588,6 @@
         "entrante": "Milla"
       }
     ],
-    "secondiTrascorsi": 707
+    "secondiTrascorsi": 720
   }
 }

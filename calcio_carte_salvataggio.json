@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:20:34.686Z",
+  "data": "2026-12-27T10:20:42.567Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3786,7 +3786,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366830682,
+    "timestamp": 1798366838563,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3806,15 +3806,15 @@
       }
     },
     "tempo": 1,
-    "mano": 21,
+    "mano": 22,
     "maxMani": 23,
     "punteggio": {
       "tu": 1,
       "cpu": 0
     },
-    "zonaPalla": 5,
-    "possessore": "cpu",
-    "giocatorePalla": "cpu_9",
+    "zonaPalla": 4,
+    "possessore": "tu",
+    "giocatorePalla": "tu_3",
     "metaContesa": "sup",
     "mazzi": {
       "tu": [
@@ -3985,12 +3985,6 @@
           "seme": "bandierina",
           "valore": 10,
           "label": "10"
-        },
-        {
-          "id": "c3",
-          "seme": "palla",
-          "valore": 11,
-          "label": "J"
         }
       ],
       "cpu": [
@@ -4155,12 +4149,6 @@
           "seme": "coppa",
           "valore": 4,
           "label": "4"
-        },
-        {
-          "id": "c51",
-          "seme": "bandierina",
-          "valore": 2,
-          "label": "2"
         }
       ]
     },
@@ -4285,6 +4273,12 @@
           "seme": "guantone",
           "valore": 4,
           "label": "4"
+        },
+        {
+          "id": "c5",
+          "seme": "palla",
+          "valore": 9,
+          "label": "9"
         }
       ],
       "cpu": [
@@ -4413,6 +4407,12 @@
           "seme": "guantone",
           "valore": 13,
           "label": "K"
+        },
+        {
+          "id": "c11",
+          "seme": "palla",
+          "valore": 3,
+          "label": "3"
         }
       ]
     },
@@ -4432,12 +4432,6 @@
     "mani": {
       "tu": [
         {
-          "id": "c5",
-          "seme": "palla",
-          "valore": 9,
-          "label": "9"
-        },
-        {
           "id": "c40",
           "seme": "bandierina",
           "valore": 13,
@@ -4448,6 +4442,12 @@
           "seme": "guantone",
           "valore": 12,
           "label": "Q"
+        },
+        {
+          "id": "c3",
+          "seme": "palla",
+          "valore": 11,
+          "label": "J"
         }
       ],
       "cpu": [
@@ -4458,16 +4458,16 @@
           "label": "2"
         },
         {
-          "id": "c11",
-          "seme": "palla",
-          "valore": 3,
-          "label": "3"
-        },
-        {
           "id": "c24",
           "seme": "coppa",
           "valore": 3,
           "label": "3"
+        },
+        {
+          "id": "c51",
+          "seme": "bandierina",
+          "valore": 2,
+          "label": "2"
         }
       ]
     },
@@ -4493,7 +4493,7 @@
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4761,7 +4761,7 @@
           "zona": 5,
           "ruolo": "ATT",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -5015,8 +5015,8 @@
       "cpu": []
     },
     "streak": {
-      "tu": 0,
-      "cpu": 1
+      "tu": 1,
+      "cpu": 0
     },
     "statistiche": {
       "tu": {
@@ -5028,7 +5028,7 @@
         "fuori": 0,
         "rigori": 2,
         "contese": 12,
-        "vinte": 16,
+        "vinte": 17,
         "falli": 2,
         "ammonizioni": 0,
         "espulsioni": 0,
@@ -5050,7 +5050,7 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 0,
-        "contese": 8,
+        "contese": 9,
         "vinte": 4,
         "falli": 5,
         "ammonizioni": 1,
@@ -5765,6 +5765,26 @@
       {
         "msg": "🎙️ Braganca serve Vlasic in Z5.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z5 superiore: Vlasic (CPU) contro Kalulu (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Vlasic gioca 3⚽ → seme guida: Palla",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Kalulu risponde con 9⚽",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Vlasic 3⚽ vs Kalulu 9⚽ → vince Kalulu (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Kalulu vince il contrasto in Z5 e RUBA PALLA!",
+        "classe": "highlight"
       }
     ],
     "cambi": [
@@ -5776,6 +5796,6 @@
         "entrante": "Fortini"
       }
     ],
-    "secondiTrascorsi": 322
+    "secondiTrascorsi": 330
   }
 }

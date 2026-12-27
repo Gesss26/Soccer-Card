@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T09:57:40.202Z",
+  "data": "2026-12-27T09:57:54.950Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3704,7 +3704,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365456200,
+    "timestamp": 1798365470946,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3730,10 +3730,10 @@
       "tu": 0,
       "cpu": 1
     },
-    "zonaPalla": 4,
-    "possessore": "tu",
-    "giocatorePalla": "tu_8",
-    "metaContesa": "inf",
+    "zonaPalla": 3,
+    "possessore": "cpu",
+    "giocatorePalla": "cpu_5",
+    "metaContesa": "sup",
     "mazzi": {
       "tu": [
         {
@@ -4555,7 +4555,7 @@
           "zona": 0,
           "ruolo": "POR",
           "portiere": true,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4913,9 +4913,7 @@
     "invertiCoppie": false,
     "tuECasa": true,
     "bonus": {
-      "tu": [
-        "tiro-fuori-area"
-      ],
+      "tu": [],
       "cpu": []
     },
     "streak": {
@@ -4925,7 +4923,7 @@
     "statistiche": {
       "tu": {
         "gol": 0,
-        "tiri": 1,
+        "tiri": 2,
         "parate": 0,
         "angoli": 0,
         "pali": 0,
@@ -4938,13 +4936,13 @@
         "espulsioni": 0,
         "sostituzioni": 0,
         "bonusGuadagnati": 1,
-        "bonusUsati": 0,
+        "bonusUsati": 1,
         "marcatori": []
       },
       "cpu": {
         "gol": 1,
         "tiri": 1,
-        "parate": 1,
+        "parate": 2,
         "angoli": 0,
         "pali": 0,
         "fuori": 0,
@@ -5373,9 +5371,33 @@
       {
         "msg": "🟨 Fallo del difensore fuori area — punizione (nessun rigore).",
         "classe": "parata"
+      },
+      {
+        "msg": "🧤 Butez si prepara al tiro (stamina 8/10)",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Yildiz va al tiro!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Portiere tira 4 → settori 5,6,8,9.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Portiere sceglie gruppo 4 → settori 5,6,8,9.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Tiro di Yildiz: dado 5 (casella 5).",
+        "classe": ""
+      },
+      {
+        "msg": "🧤 PARATA! Il portiere ferma Yildiz.",
+        "classe": "parata"
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 180
+    "secondiTrascorsi": 195
   }
 }

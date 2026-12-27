@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:02:28.669Z",
+  "data": "2026-12-27T10:02:34.076Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3708,7 +3708,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365744665,
+    "timestamp": 1798365750073,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3731,7 +3731,7 @@
     "mano": 7,
     "maxMani": 23,
     "punteggio": {
-      "tu": 1,
+      "tu": 2,
       "cpu": 1
     },
     "zonaPalla": 1,
@@ -4952,7 +4952,7 @@
     },
     "statistiche": {
       "tu": {
-        "gol": 1,
+        "gol": 2,
         "tiri": 5,
         "parate": 0,
         "angoli": 0,
@@ -4971,6 +4971,10 @@
           {
             "nome": "Kolo Muani",
             "minuto": 42
+          },
+          {
+            "nome": "Kolo Muani",
+            "minuto": 57
           }
         ]
       },
@@ -5958,6 +5962,10 @@
       {
         "msg": "🎙️ Tiro di Kolo Muani: dado 1 (casella 1).",
         "classe": ""
+      },
+      {
+        "msg": "⚽ GOOOAL! Kolo Muani batte il portiere!",
+        "classe": "goal"
       }
     ],
     "cambi": [
@@ -5976,6 +5984,6 @@
         "entrante": "Kaiki"
       }
     ],
-    "secondiTrascorsi": 465
+    "secondiTrascorsi": 470
   }
 }

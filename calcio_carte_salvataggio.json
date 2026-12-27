@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:18:31.570Z",
+  "data": "2026-12-27T10:18:37.974Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -1562,6 +1562,10 @@
           },
           "Oristanio": {
             "gialli": 0,
+            "squalificato": false
+          },
+          "Coco": {
+            "gialli": 1,
             "squalificato": false
           }
         },
@@ -3782,7 +3786,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366707566,
+    "timestamp": 1798366713968,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -4029,12 +4033,6 @@
           "seme": "guantone",
           "valore": 3,
           "label": "3"
-        },
-        {
-          "id": "c14",
-          "seme": "coppa",
-          "valore": 13,
-          "label": "K"
         }
       ],
       "cpu": [
@@ -4247,12 +4245,6 @@
           "seme": "guantone",
           "valore": 9,
           "label": "9"
-        },
-        {
-          "id": "c28",
-          "seme": "guantone",
-          "valore": 12,
-          "label": "Q"
         }
       ]
     },
@@ -4329,6 +4321,12 @@
           "seme": "bandierina",
           "valore": 12,
           "label": "Q"
+        },
+        {
+          "id": "c48",
+          "seme": "bandierina",
+          "valore": 5,
+          "label": "5"
         }
       ],
       "cpu": [
@@ -4409,6 +4407,12 @@
           "seme": "bandierina",
           "valore": 3,
           "label": "3"
+        },
+        {
+          "id": "c28",
+          "seme": "guantone",
+          "valore": 12,
+          "label": "Q"
         }
       ]
     },
@@ -4429,12 +4433,6 @@
     "mani": {
       "tu": [
         {
-          "id": "c48",
-          "seme": "bandierina",
-          "valore": 5,
-          "label": "5"
-        },
-        {
           "id": "c25",
           "seme": "coppa",
           "valore": 2,
@@ -4445,6 +4443,12 @@
           "seme": "guantone",
           "valore": 4,
           "label": "4"
+        },
+        {
+          "id": "c14",
+          "seme": "coppa",
+          "valore": 13,
+          "label": "K"
         }
       ],
       "cpu": [
@@ -4646,11 +4650,11 @@
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 7,
+          "stamina": 6,
           "staminaMax": 10,
-          "falli": 2,
-          "falliArea": 1,
-          "ammonito": false,
+          "falli": 4,
+          "falliArea": 2,
+          "ammonito": true,
           "espulso": false,
           "nome": "Coco"
         },
@@ -5009,7 +5013,7 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 1,
-        "contese": 8,
+        "contese": 9,
         "vinte": 11,
         "falli": 1,
         "ammonizioni": 0,
@@ -5029,8 +5033,8 @@
         "rigori": 0,
         "contese": 4,
         "vinte": 1,
-        "falli": 3,
-        "ammonizioni": 0,
+        "falli": 4,
+        "ammonizioni": 1,
         "espulsioni": 0,
         "sostituzioni": 0,
         "bonusGuadagnati": 0,
@@ -5450,9 +5454,33 @@
       {
         "msg": "🎙️ Conceiçao serve Woltemade in Z1.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z1 superiore: Woltemade (TU) contro Coco (CPU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Woltemade gioca 5🚩 e impone il seme guida: Bandierina",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Coco risponde con Q🧤 — FALLO!",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Woltemade 5🚩 vs Coco Q🧤 → vince Woltemade (Attaccante col seme guida)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🟨 Fallo di Coco (4 falli totali, 2 in area)",
+        "classe": "parata"
+      },
+      {
+        "msg": "🟨 AMMONIZIONE per Coco (3 falli totali)",
+        "classe": "parata"
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 199
+    "secondiTrascorsi": 205
   }
 }

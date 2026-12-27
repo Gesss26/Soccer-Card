@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T11:03:49.352Z",
+  "data": "2026-12-27T11:03:56.482Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3859,7 +3859,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369425351,
+    "timestamp": 1798369432476,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3887,10 +3887,10 @@
       "tu": 1,
       "cpu": 2
     },
-    "zonaPalla": 4,
-    "possessore": "cpu",
-    "giocatorePalla": "cpu_8",
-    "metaContesa": "inf",
+    "zonaPalla": 2,
+    "possessore": "tu",
+    "giocatorePalla": "tu_7",
+    "metaContesa": "sup",
     "mazzi": {
       "tu": [
         {
@@ -5127,9 +5127,7 @@
     "invertiCoppie": true,
     "tuECasa": true,
     "bonus": {
-      "tu": [
-        "passaggio-lungo"
-      ],
+      "tu": [],
       "cpu": []
     },
     "streak": {
@@ -5152,7 +5150,7 @@
         "espulsioni": 0,
         "sostituzioni": 2,
         "bonusGuadagnati": 2,
-        "bonusUsati": 1,
+        "bonusUsati": 2,
         "marcatori": [
           {
             "nome": "Woltemade",
@@ -6304,6 +6302,14 @@
       {
         "msg": "🎙️ Celik vince il contrasto in Z4 e RUBA PALLA!",
         "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ SCIVOLATA DI Celik AI DANNI DI Pierotti!",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Celik serve Conceiçao in Z2.",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -6336,6 +6342,6 @@
         "entrante": "Siebert"
       }
     ],
-    "secondiTrascorsi": 518
+    "secondiTrascorsi": 525
   }
 }

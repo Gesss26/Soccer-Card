@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T11:00:55.931Z",
+  "data": "2026-12-27T11:01:00.436Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3855,7 +3855,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369251927,
+    "timestamp": 1798369256432,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -5839,6 +5839,14 @@
       {
         "msg": "🎙️ Nico Gonzalez vince il contrasto in Z4 e RUBA PALLA!",
         "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ SCIVOLATA DI Nico Gonzalez AI DANNI DI Gallo!",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Nico Gonzalez serve Kolo Muani in Z5.",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -5857,6 +5865,6 @@
         "entrante": "Nico Gonzalez"
       }
     ],
-    "secondiTrascorsi": 345
+    "secondiTrascorsi": 349
   }
 }

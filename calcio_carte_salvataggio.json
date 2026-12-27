@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T09:54:56.245Z",
+  "data": "2026-12-27T09:55:09.676Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3704,7 +3704,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365292242,
+    "timestamp": 1798365305667,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3724,16 +3724,16 @@
       }
     },
     "tempo": 1,
-    "mano": 3,
+    "mano": 4,
     "maxMani": 23,
     "punteggio": {
       "tu": 0,
       "cpu": 0
     },
-    "zonaPalla": 3,
+    "zonaPalla": 2,
     "possessore": "cpu",
-    "giocatorePalla": "cpu_6",
-    "metaContesa": "inf",
+    "giocatorePalla": "cpu_7",
+    "metaContesa": "sup",
     "mazzi": {
       "tu": [
         {
@@ -4011,18 +4011,6 @@
           "seme": "coppa",
           "valore": 2,
           "label": "2"
-        },
-        {
-          "id": "c14",
-          "seme": "coppa",
-          "valore": 13,
-          "label": "K"
-        },
-        {
-          "id": "c17",
-          "seme": "coppa",
-          "valore": 10,
-          "label": "10"
         }
       ],
       "cpu": [
@@ -4301,18 +4289,6 @@
           "seme": "guantone",
           "valore": 10,
           "label": "10"
-        },
-        {
-          "id": "c41",
-          "seme": "bandierina",
-          "valore": 12,
-          "label": "Q"
-        },
-        {
-          "id": "c13",
-          "seme": "coppa",
-          "valore": 14,
-          "label": "A"
         }
       ]
     },
@@ -4323,6 +4299,12 @@
           "seme": "bandierina",
           "valore": 10,
           "label": "10"
+        },
+        {
+          "id": "c22",
+          "seme": "coppa",
+          "valore": 5,
+          "label": "5"
         }
       ],
       "cpu": [
@@ -4331,6 +4313,18 @@
           "seme": "bandierina",
           "valore": 13,
           "label": "K"
+        },
+        {
+          "id": "c13",
+          "seme": "coppa",
+          "valore": 14,
+          "label": "A"
+        },
+        {
+          "id": "c28",
+          "seme": "guantone",
+          "valore": 12,
+          "label": "Q"
         }
       ]
     },
@@ -4354,12 +4348,6 @@
     "mani": {
       "tu": [
         {
-          "id": "c22",
-          "seme": "coppa",
-          "valore": 5,
-          "label": "5"
-        },
-        {
           "id": "c49",
           "seme": "bandierina",
           "valore": 4,
@@ -4370,6 +4358,18 @@
           "seme": "bandierina",
           "valore": 3,
           "label": "3"
+        },
+        {
+          "id": "c17",
+          "seme": "coppa",
+          "valore": 10,
+          "label": "10"
+        },
+        {
+          "id": "c14",
+          "seme": "coppa",
+          "valore": 13,
+          "label": "K"
         }
       ],
       "cpu": [
@@ -4386,8 +4386,8 @@
           "label": "6"
         },
         {
-          "id": "c28",
-          "seme": "guantone",
+          "id": "c41",
+          "seme": "bandierina",
           "valore": 12,
           "label": "Q"
         }
@@ -4485,7 +4485,7 @@
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4641,7 +4641,7 @@
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4920,7 +4920,7 @@
     },
     "streak": {
       "tu": 0,
-      "cpu": 1
+      "cpu": 2
     },
     "statistiche": {
       "tu": {
@@ -4949,8 +4949,8 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 0,
-        "contese": 0,
-        "vinte": 1,
+        "contese": 2,
+        "vinte": 2,
         "falli": 0,
         "ammonizioni": 0,
         "espulsioni": 0,
@@ -4996,9 +4996,41 @@
       {
         "msg": "🎙️ Yan Couto serve Perrone in Z3.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z3 inferiore: Perrone (CPU) contro McKennie (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Perrone gioca A🏆 → seme guida: Coppa",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ McKennie risponde con 5🏆",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Perrone A🏆 vs McKennie 5🏆 → vince Perrone (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Perrone vince il contrasto in Z3 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Perrone serve Diao in Z2.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Z2 superiore: Diao (CPU) contro Lucumì (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Diao gioca Q🧤 → seme guida: Guantone",
+        "classe": "highlight"
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 16
+    "secondiTrascorsi": 30
   }
 }

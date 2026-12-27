@@ -698,7 +698,7 @@ function apriIstruzioni() {
     '<h3>🎯 Obiettivo</h3><p>Segna più gol in 46 mani (2 tempi da 23).</p>' +
     '<h3>🃏 Contrasto</h3><p>Il possessore gioca per primo: la sua carta è il <strong>seme guida</strong>. Il difensore che gioca una carta di seme diverso da quello guida commette <strong>SEMPRE fallo</strong>.</p>' +
     '<h3>⚽ Avanzamento</h3><p>Chi vince avanza di 1 zona. Se rubi palla (vinci in difesa), la squadra rubante avanza. In Z1 o Z5 si tira in porta.</p>' +
-    '<h3>🥅 Tiro e Rigore</h3><p>Tu scegli una delle 4 famiglie di settori e il tiro va a caso in una delle sue 4 caselle; la CPU tira 1d9. Il portiere copre una famiglia (la CPU con 1d4). Se il settore copre la casella → parata. <strong>Se il difensore commette fallo in area, l\'attaccante va direttamente a tirare un rigore</strong> (salta l\'avanzamento).</p>' +
+    '<h3>🥅 Tiro e Rigore</h3><p>La casella del tiro è la somma delle carte rimaste in mano a chi tira, togliendo 9 finché è tra 1 e 9 (J=11, Q=12, K=13, A=14). Portiere 1d4 (4 settori). Se il settore copre la casella → parata. <strong>Se il difensore commette fallo in area, l\'attaccante va direttamente a tirare un rigore</strong> (salta l\'avanzamento).</p>' +
     '<h3>⚡ Stamina e Cartellini</h3><p>Ogni contrasto vinto costa 1 punto stamina. A 0 stamina o se espulso, il giocatore gioca la coppia con una carta in meno. Chi commette fallo subisce una penalità di -1 stamina. Il portiere perde 1 stamina ad ogni tiro.</p>' +
     '<h3>🟨 Falli</h3><p>Un fallo fuori area vale <strong>+1</strong> fallo. Un fallo in area vale <strong>+2</strong> falli. Ogni <strong>3 falli totali</strong> → 🟨 giallo. A <strong>6 falli totali</strong> (2° giallo) → 🟥 rosso.</p>' +
     '<h3>🚀 Tiro da Fuori Area</h3><p>Bonus utilizzabile quando vinci un contrasto in Z4 (attaccando verso destra) o Z2 (attaccando verso sinistra): tira subito in porta saltando l\'avanzamento.</p>' +
@@ -1925,6 +1925,20 @@ function mostraSceltaSettoriTU(callback) {
   window._gruppoScelto = null;
 }
 
+// Casella del tiro = somma delle carte rimaste in mano, togliendo 9 finché è tra 1 e 9
+function calcolaTiroDaCarte(att) {
+  var carte = stato.mani[att] || [];
+  if (carte.length === 0) { var d = Math.floor(Math.random() * 9) + 1; return { casella: d, testo: 'Nessuna carta: 1d9 → ' + d }; }
+  var somma = 0, nomi = [];
+  for (var i = 0; i < carte.length; i++) {
+    somma += carte[i].valore;
+    nomi.push(carte[i].valore > 10 ? carte[i].label + '(' + carte[i].valore + ')' : carte[i].label);
+  }
+  var casella = somma;
+  while (casella > 9) casella -= 9;
+  return { casella: casella, testo: nomi.join(' + ') + ' = ' + somma + ' → ' + casella };
+}
+
 function eseguiTuffoPortiere(casellaTiro, parata, dadoPortiere) {
   var pt = document.getElementById('tiro-portiere'); if (!pt) return;
   pt.classList.remove('pg-braccia-alte', 'pg-tuffo-sx', 'pg-tuffo-dx', 'pg-tuffo-centro');
@@ -2151,43 +2165,21 @@ function muoviPallaVerso(targetPercX, targetPercY, durata, callback) {
   }, durata);
 }
 
-async function eseguiTiroConGrafica(att, dif, isRigore, famigliaTiro) {
+async function eseguiTiroConGrafica(att, dif, isRigore) {
   if (stato.partitaFinita) return;
   resetPortiere();
-
-  // Quando tira il giocatore umano: prima sceglie la famiglia di settori
-  if (att === 'tu' && !famigliaTiro) {
-    document.getElementById('tiro-info').textContent = 'FASE 1 — SCEGLI DOVE TIRARE';
-    document.getElementById('tiro-dadi-info').innerHTML = '<div style="color:#ffd700;font-size:clamp(10px,1.2vw,14px);margin-top:6px">Clicca un gruppo, poi CONFERMA</div>';
-    setTimeout(function() {
-      if (stato.partitaFinita) return;
-      mostraSceltaSettoriTU(function(gruppo) {
-        log('🎙️ Miri al gruppo ' + gruppo + ' → settori ' + ZONE_PORTIERE_4[gruppo].join(',') + '.', '');
-        eseguiTiroConGrafica(att, dif, isRigore, gruppo);
-      });
-    }, 600);
-    return;
-  }
-
-  // Casella colpita: a caso nella famiglia scelta (TU) oppure 1d9 (CPU)
-  function estraiCasellaTiro() {
-    if (!famigliaTiro) return Math.floor(Math.random() * 9) + 1;
-    var settori = ZONE_PORTIERE_4[famigliaTiro];
-    return settori[Math.floor(Math.random() * settori.length)];
-  }
-
   var bonusAtt = stato.bonusUsatoQuestoTiro[att]; var bonusDif = stato.bonusUsatoQuestoTiro[dif];
   var golSuperAtt = (bonusAtt === 'gol-super'); var parataSuperAtt = (bonusDif === 'parata-super');
 
   if (golSuperAtt || parataSuperAtt) {
-    var dT = estraiCasellaTiro();
+    var tiro = calcolaTiroDaCarte(att); var dT = tiro.casella;
     var pos = CASELLE_PERC[dT];
     document.getElementById('tiro-info').textContent = "FASE 1 — Tiro dell'attaccante";
-    document.getElementById('tiro-dadi-info').innerHTML = '<div class="tiro-dadi-riga"><span class="tiro-dado-label">🎲 Attaccante:</span><div class="tiro-dado attaccante" id="dado-att">-</div></div>';
+    document.getElementById('tiro-dadi-info').innerHTML = '<div class="tiro-dadi-riga"><span class="tiro-dado-label">🃏 ' + tiro.testo + '</span><div class="tiro-dado attaccante" id="dado-att">-</div></div>';
     orientaPortiereVerso(dT);
     await animaRollDado(dT, 9, 'dado-att', 'attaccante');
     var nomeTir = (trovaGiocatorePerId(att, stato.giocatorePalla)||{}).nome || 'Attaccante';
-    log('🎙️ Tiro di ' + nomeTir + ': dado ' + dT + ' (casella ' + dT + ').', '');
+    log('🎙️ Tiro di ' + nomeTir + ': ' + tiro.testo + ' (casella ' + dT + ').', '');
 
     muoviPallaVerso(PORTA_LEFT + (pos.x / 100) * PORTA_W, PORTA_TOP + (pos.y / 100) * PORTA_H, 700, function() {
       if (stato.partitaFinita) return;
@@ -2233,17 +2225,17 @@ async function eseguiTiroConGrafica(att, dif, isRigore, famigliaTiro) {
 
     setTimeout(function() {
       if (stato.partitaFinita) return;
-      var dT = estraiCasellaTiro();
+      var tiro = calcolaTiroDaCarte(att); var dT = tiro.casella;
       var pos = CASELLE_PERC[dT];
 
       document.getElementById('tiro-info').textContent = "FASE 3 — Tiro dell'attaccante";
-      document.getElementById('tiro-dadi-info').innerHTML = '<div class="tiro-dadi-riga"><span class="tiro-dado-label">🎲 Attaccante:</span><div class="tiro-dado attaccante" id="dado-att">-</div></div>';
+      document.getElementById('tiro-dadi-info').innerHTML = '<div class="tiro-dadi-riga"><span class="tiro-dado-label">🃏 ' + tiro.testo + '</span><div class="tiro-dado attaccante" id="dado-att">-</div></div>';
 
       var nomeTir = (trovaGiocatorePerId(att, stato.giocatorePalla)||{}).nome || 'Attaccante';
 
       muoviPallaVerso(PORTA_LEFT + (pos.x / 100) * PORTA_W, PORTA_TOP + (pos.y / 100) * PORTA_H, 600, function() {
         animaRollDado(dT, 9, 'dado-att').then(function() {
-          log('🎙️ Tiro di ' + nomeTir + ': dado ' + dT + ' (casella ' + dT + ').', '');
+          log('🎙️ Tiro di ' + nomeTir + ': ' + tiro.testo + ' (casella ' + dT + ').', '');
           var parataNormale = zonaPortiere.indexOf(dT) > -1;
 
           if (parataNormale) {
@@ -2283,7 +2275,7 @@ async function eseguiTiroConGrafica(att, dif, isRigore, famigliaTiro) {
     }, 600);
   } else {
     var dP4 = Math.floor(Math.random() * 4) + 1;
-    document.getElementById('tiro-info').textContent = (att === 'tu' ? 'FASE 2' : 'FASE 1') + ' — Il portiere tira 1d4...';
+    document.getElementById('tiro-info').textContent = 'FASE 1 — Il portiere tira 1d4...';
     document.getElementById('tiro-dadi-info').innerHTML = '<div class="tiro-dadi-riga"><span class="tiro-dado-label">🧤 Portiere:</span><div class="tiro-dado portiere" id="dado-por">-</div></div>';
     animaRollDado(dP4, 4, 'dado-por').then(function() {
       log('🎙️ Portiere tira ' + dP4 + ' → settori ' + ZONE_PORTIERE_4[dP4].join(',') + '.', '');

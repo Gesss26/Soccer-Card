@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:23:27.572Z",
+  "data": "2026-12-27T10:23:36.318Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3786,7 +3786,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798367003568,
+    "timestamp": 1798367012308,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -4515,18 +4515,18 @@
           "nome": "Bremer"
         },
         {
-          "id": "tu_3",
+          "id": "tu_pan_2_sost",
           "squadra": "tu",
           "zona": 2,
-          "ruolo": "CEN",
+          "ruolo": "DIF",
           "portiere": false,
-          "stamina": 4,
+          "stamina": 10,
           "staminaMax": 10,
-          "falli": 2,
+          "falli": 0,
           "falliArea": 0,
           "ammonito": false,
           "espulso": false,
-          "nome": "Lucumì"
+          "nome": "Cambiaso"
         },
         {
           "id": "tu_4",
@@ -4557,18 +4557,18 @@
           "nome": "Douglas Luiz"
         },
         {
-          "id": "tu_6",
+          "id": "tu_pan_4_sost",
           "squadra": "tu",
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 6,
+          "stamina": 10,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
           "ammonito": false,
           "espulso": false,
-          "nome": "McKennie"
+          "nome": "Koopmeiners"
         },
         {
           "id": "tu_7",
@@ -4824,7 +4824,7 @@
           "falli": 0,
           "ammonito": false,
           "espulso": false,
-          "entrato": false,
+          "entrato": true,
           "sostituito": false,
           "nome": "Cambiaso"
         },
@@ -4852,7 +4852,7 @@
           "falli": 0,
           "ammonito": false,
           "espulso": false,
-          "entrato": false,
+          "entrato": true,
           "sostituito": false,
           "nome": "Koopmeiners"
         },
@@ -4883,6 +4883,36 @@
           "entrato": false,
           "sostituito": false,
           "nome": "Alajbegovic"
+        },
+        {
+          "id": "tu_6_usc",
+          "squadra": "tu",
+          "ruolo": "CEN",
+          "portiere": false,
+          "stamina": 6,
+          "staminaMax": 10,
+          "falli": 0,
+          "falliArea": 0,
+          "ammonito": false,
+          "espulso": false,
+          "entrato": true,
+          "sostituito": true,
+          "nome": "McKennie"
+        },
+        {
+          "id": "tu_3_usc",
+          "squadra": "tu",
+          "ruolo": "CEN",
+          "portiere": false,
+          "stamina": 4,
+          "staminaMax": 10,
+          "falli": 2,
+          "falliArea": 0,
+          "ammonito": false,
+          "espulso": false,
+          "entrato": true,
+          "sostituito": true,
+          "nome": "Lucumì"
         }
       ],
       "cpu": [
@@ -5046,7 +5076,7 @@
         "falli": 3,
         "ammonizioni": 0,
         "espulsioni": 0,
-        "sostituzioni": 0,
+        "sostituzioni": 2,
         "bonusGuadagnati": 5,
         "bonusUsati": 2,
         "marcatori": [
@@ -6131,8 +6161,22 @@
         "staminaUscente": 3,
         "cartelliniUscente": "·",
         "entrante": "Gineitis"
+      },
+      {
+        "squadra": "tu",
+        "uscente": "McKennie",
+        "staminaUscente": 6,
+        "cartelliniUscente": "·",
+        "entrante": "Koopmeiners"
+      },
+      {
+        "squadra": "tu",
+        "uscente": "Lucumì",
+        "staminaUscente": 4,
+        "cartelliniUscente": "·",
+        "entrante": "Cambiaso"
       }
     ],
-    "secondiTrascorsi": 495
+    "secondiTrascorsi": 503
   }
 }

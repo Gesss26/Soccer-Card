@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:26:08.335Z",
+  "data": "2026-12-27T10:26:12.568Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3790,7 +3790,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798367164333,
+    "timestamp": 1798367168564,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -4636,7 +4636,7 @@
           "zona": 0,
           "ruolo": "POR",
           "portiere": true,
-          "stamina": 6,
+          "stamina": 5,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -5083,7 +5083,7 @@
     "statistiche": {
       "tu": {
         "gol": 2,
-        "tiri": 7,
+        "tiri": 8,
         "parate": 1,
         "angoli": 0,
         "pali": 0,
@@ -6491,6 +6491,14 @@
       {
         "msg": "🎙️ Kolo Muani vince il contrasto in Z5 e avanza!",
         "classe": "highlight"
+      },
+      {
+        "msg": "🧤 Lucas Perri si prepara al tiro (stamina 5/10)",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Kolo Muani va al tiro!",
+        "classe": "highlight"
       }
     ],
     "cambi": [
@@ -6530,6 +6538,6 @@
         "entrante": "Casadei"
       }
     ],
-    "secondiTrascorsi": 655
+    "secondiTrascorsi": 660
   }
 }

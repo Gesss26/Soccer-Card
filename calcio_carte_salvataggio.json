@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:20:23.063Z",
+  "data": "2026-12-27T10:20:34.686Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3786,7 +3786,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366819060,
+    "timestamp": 1798366830682,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3806,15 +3806,15 @@
       }
     },
     "tempo": 1,
-    "mano": 20,
+    "mano": 21,
     "maxMani": 23,
     "punteggio": {
       "tu": 1,
       "cpu": 0
     },
-    "zonaPalla": 4,
+    "zonaPalla": 5,
     "possessore": "cpu",
-    "giocatorePalla": "cpu_7",
+    "giocatorePalla": "cpu_9",
     "metaContesa": "sup",
     "mazzi": {
       "tu": [
@@ -3991,12 +3991,6 @@
           "seme": "palla",
           "valore": 11,
           "label": "J"
-        },
-        {
-          "id": "c28",
-          "seme": "guantone",
-          "valore": 12,
-          "label": "Q"
         }
       ],
       "cpu": [
@@ -4167,12 +4161,6 @@
           "seme": "bandierina",
           "valore": 2,
           "label": "2"
-        },
-        {
-          "id": "c27",
-          "seme": "guantone",
-          "valore": 13,
-          "label": "K"
         }
       ]
     },
@@ -4291,6 +4279,12 @@
           "seme": "palla",
           "valore": 12,
           "label": "Q"
+        },
+        {
+          "id": "c36",
+          "seme": "guantone",
+          "valore": 4,
+          "label": "4"
         }
       ],
       "cpu": [
@@ -4413,6 +4407,12 @@
           "seme": "palla",
           "valore": 11,
           "label": "J"
+        },
+        {
+          "id": "c27",
+          "seme": "guantone",
+          "valore": 13,
+          "label": "K"
         }
       ]
     },
@@ -4432,12 +4432,6 @@
     "mani": {
       "tu": [
         {
-          "id": "c36",
-          "seme": "guantone",
-          "valore": 4,
-          "label": "4"
-        },
-        {
           "id": "c5",
           "seme": "palla",
           "valore": 9,
@@ -4448,6 +4442,12 @@
           "seme": "bandierina",
           "valore": 13,
           "label": "K"
+        },
+        {
+          "id": "c28",
+          "seme": "guantone",
+          "valore": 12,
+          "label": "Q"
         }
       ],
       "cpu": [
@@ -4521,7 +4521,7 @@
           "zona": 2,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 6,
+          "stamina": 5,
           "staminaMax": 10,
           "falli": 1,
           "falliArea": 0,
@@ -4733,7 +4733,7 @@
           "zona": 4,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 6,
+          "stamina": 5,
           "staminaMax": 10,
           "falli": 1,
           "falliArea": 0,
@@ -5015,8 +5015,8 @@
       "cpu": []
     },
     "streak": {
-      "tu": 1,
-      "cpu": 0
+      "tu": 0,
+      "cpu": 1
     },
     "statistiche": {
       "tu": {
@@ -5050,8 +5050,8 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 0,
-        "contese": 7,
-        "vinte": 3,
+        "contese": 8,
+        "vinte": 4,
         "falli": 5,
         "ammonizioni": 1,
         "espulsioni": 0,
@@ -5741,6 +5741,30 @@
       {
         "msg": "🎙️ Fitz-Jim serve Braganca in Z4.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z4 superiore: Braganca (CPU) contro Lucumì (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Braganca gioca K🧤 → seme guida: Guantone",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Lucumì risponde con 4🧤",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Braganca K🧤 vs Lucumì 4🧤 → vince Braganca (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Braganca vince il contrasto in Z4 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Braganca serve Vlasic in Z5.",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -5752,6 +5776,6 @@
         "entrante": "Fortini"
       }
     ],
-    "secondiTrascorsi": 310
+    "secondiTrascorsi": 322
   }
 }

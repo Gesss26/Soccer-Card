@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T09:55:41.051Z",
+  "data": "2026-12-27T09:55:47.765Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3704,7 +3704,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365337050,
+    "timestamp": 1798365343754,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3724,16 +3724,16 @@
       }
     },
     "tempo": 1,
-    "mano": 6,
+    "mano": 7,
     "maxMani": 23,
     "punteggio": {
       "tu": 0,
       "cpu": 1
     },
-    "zonaPalla": 1,
-    "possessore": "cpu",
-    "giocatorePalla": "cpu_10",
-    "metaContesa": "inf",
+    "zonaPalla": 4,
+    "possessore": "tu",
+    "giocatorePalla": "tu_7",
+    "metaContesa": "sup",
     "mazzi": {
       "tu": [
         {
@@ -5084,9 +5084,25 @@
       {
         "msg": "⚽ GOOOAL! Baturina batte il portiere!",
         "classe": "goal"
+      },
+      {
+        "msg": "⚽ GOAL di Baturina al 10'!",
+        "classe": "goal"
+      },
+      {
+        "msg": "🎙️ Baturina esulta! CPU 1-0 TU.",
+        "classe": "goal"
+      },
+      {
+        "msg": "🎙️ Calcio d'inizio! TU batte dal centro con McKennie.",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ McKennie serve Conceiçao in Z4.",
+        "classe": ""
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 61
+    "secondiTrascorsi": 68
   }
 }

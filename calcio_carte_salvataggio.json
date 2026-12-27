@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:18:37.974Z",
+  "data": "2026-12-27T10:18:42.562Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3786,7 +3786,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366713968,
+    "timestamp": 1798366718559,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -4606,7 +4606,7 @@
           "zona": 5,
           "ruolo": "ATT",
           "portiere": false,
-          "stamina": 8,
+          "stamina": 7,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4636,7 +4636,7 @@
           "zona": 0,
           "ruolo": "POR",
           "portiere": true,
-          "stamina": 7,
+          "stamina": 6,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4645,18 +4645,18 @@
           "nome": "Lucas Perri"
         },
         {
-          "id": "cpu_1",
+          "id": "cpu_pan_1_sost",
           "squadra": "cpu",
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 6,
+          "stamina": 10,
           "staminaMax": 10,
-          "falli": 4,
-          "falliArea": 2,
-          "ammonito": true,
+          "falli": 0,
+          "falliArea": 0,
+          "ammonito": false,
           "espulso": false,
-          "nome": "Coco"
+          "nome": "Fortini"
         },
         {
           "id": "cpu_2",
@@ -4912,7 +4912,7 @@
           "falli": 0,
           "ammonito": false,
           "espulso": false,
-          "entrato": false,
+          "entrato": true,
           "sostituito": false,
           "nome": "Fortini"
         },
@@ -4985,6 +4985,21 @@
           "entrato": false,
           "sostituito": false,
           "nome": "Anjorin"
+        },
+        {
+          "id": "cpu_1_usc",
+          "squadra": "cpu",
+          "ruolo": "DIF",
+          "portiere": false,
+          "stamina": 5,
+          "staminaMax": 10,
+          "falli": 4,
+          "falliArea": 2,
+          "ammonito": true,
+          "espulso": false,
+          "entrato": true,
+          "sostituito": true,
+          "nome": "Coco"
         }
       ]
     },
@@ -5001,20 +5016,20 @@
       "cpu": []
     },
     "streak": {
-      "tu": 1,
+      "tu": 2,
       "cpu": 0
     },
     "statistiche": {
       "tu": {
         "gol": 0,
-        "tiri": 3,
+        "tiri": 4,
         "parate": 0,
         "angoli": 0,
         "pali": 0,
         "fuori": 0,
-        "rigori": 1,
+        "rigori": 2,
         "contese": 9,
-        "vinte": 11,
+        "vinte": 12,
         "falli": 1,
         "ammonizioni": 0,
         "espulsioni": 0,
@@ -5036,7 +5051,7 @@
         "falli": 4,
         "ammonizioni": 1,
         "espulsioni": 0,
-        "sostituzioni": 0,
+        "sostituzioni": 1,
         "bonusGuadagnati": 0,
         "bonusUsati": 0,
         "marcatori": []
@@ -5478,9 +5493,41 @@
       {
         "msg": "🟨 AMMONIZIONE per Coco (3 falli totali)",
         "classe": "parata"
+      },
+      {
+        "msg": "🔄 CAMBIO CPU: Coco (st 5) lascia il campo. Entra Fortini.",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Woltemade vince il contrasto in Z1 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "⚽ RIGORE per fallo del difensore in area!",
+        "classe": "goal"
+      },
+      {
+        "msg": "🧤 Lucas Perri si prepara al tiro (stamina 6/10)",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Woltemade va al tiro SU RIGORE!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Miri al gruppo 2 → settori 2,3,5,6.",
+        "classe": ""
       }
     ],
-    "cambi": [],
-    "secondiTrascorsi": 205
+    "cambi": [
+      {
+        "squadra": "cpu",
+        "uscente": "Coco",
+        "staminaUscente": 5,
+        "cartelliniUscente": "🟨",
+        "entrante": "Fortini"
+      }
+    ],
+    "secondiTrascorsi": 210
   }
 }

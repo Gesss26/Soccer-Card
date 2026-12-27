@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:57:35.468Z",
+  "data": "2026-12-27T10:57:40.939Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3855,7 +3855,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369051465,
+    "timestamp": 1798369056936,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3883,10 +3883,10 @@
       "tu": 0,
       "cpu": 0
     },
-    "zonaPalla": 5,
-    "possessore": "tu",
-    "giocatorePalla": "tu_9",
-    "metaContesa": "sup",
+    "zonaPalla": 4,
+    "possessore": "cpu",
+    "giocatorePalla": "cpu_4",
+    "metaContesa": "inf",
     "mazzi": {
       "tu": [
         {
@@ -4122,12 +4122,6 @@
           "seme": "bandierina",
           "valore": 7,
           "label": "7"
-        },
-        {
-          "id": "c5",
-          "seme": "palla",
-          "valore": 9,
-          "label": "9"
         }
       ],
       "cpu": [
@@ -4364,12 +4358,6 @@
           "seme": "coppa",
           "valore": 11,
           "label": "J"
-        },
-        {
-          "id": "c39",
-          "seme": "bandierina",
-          "valore": 14,
-          "label": "A"
         }
       ]
     },
@@ -4521,6 +4509,12 @@
           "seme": "bandierina",
           "valore": 9,
           "label": "9"
+        },
+        {
+          "id": "c5",
+          "seme": "palla",
+          "valore": 9,
+          "label": "9"
         }
       ],
       "cpu": [
@@ -4541,6 +4535,12 @@
           "seme": "guantone",
           "valore": 13,
           "label": "K"
+        },
+        {
+          "id": "c39",
+          "seme": "bandierina",
+          "valore": 14,
+          "label": "A"
         }
       ]
     },
@@ -5104,7 +5104,7 @@
         "pali": 1,
         "fuori": 0,
         "rigori": 1,
-        "contese": 4,
+        "contese": 5,
         "vinte": 4,
         "falli": 1,
         "ammonizioni": 0,
@@ -5407,9 +5407,21 @@
       {
         "msg": "🎙️ Gaspar vince il contrasto in Z5 e RUBA PALLA!",
         "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ SCIVOLATA DI Gaspar AI DANNI DI Woltemade!",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Gaspar serve Gallo in Z4.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Z4 inferiore: Gallo (CPU) contro Yildiz (TU).",
+        "classe": ""
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 144
+    "secondiTrascorsi": 150
   }
 }

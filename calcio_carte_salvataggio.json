@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T09:56:49.252Z",
+  "data": "2026-12-27T09:56:54.676Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3704,7 +3704,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365405248,
+    "timestamp": 1798365410670,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3981,12 +3981,6 @@
           "seme": "palla",
           "valore": 11,
           "label": "J"
-        },
-        {
-          "id": "c40",
-          "seme": "bandierina",
-          "valore": 13,
-          "label": "K"
         }
       ],
       "cpu": [
@@ -4235,12 +4229,6 @@
           "seme": "coppa",
           "valore": 9,
           "label": "9"
-        },
-        {
-          "id": "c22",
-          "seme": "coppa",
-          "valore": 5,
-          "label": "5"
         }
       ]
     },
@@ -4287,6 +4275,12 @@
           "seme": "bandierina",
           "valore": 4,
           "label": "4"
+        },
+        {
+          "id": "c30",
+          "seme": "guantone",
+          "valore": 10,
+          "label": "10"
         }
       ],
       "cpu": [
@@ -4331,6 +4325,12 @@
           "seme": "palla",
           "valore": 11,
           "label": "J"
+        },
+        {
+          "id": "c30",
+          "seme": "guantone",
+          "valore": 10,
+          "label": "10"
         }
       ]
     },
@@ -4359,16 +4359,16 @@
           "label": "9"
         },
         {
-          "id": "c30",
-          "seme": "guantone",
-          "valore": 10,
-          "label": "10"
-        },
-        {
           "id": "c23",
           "seme": "coppa",
           "valore": 4,
           "label": "4"
+        },
+        {
+          "id": "c40",
+          "seme": "bandierina",
+          "valore": 13,
+          "label": "K"
         }
       ],
       "cpu": [
@@ -4379,16 +4379,16 @@
           "label": "8"
         },
         {
-          "id": "c30",
-          "seme": "guantone",
-          "valore": 10,
-          "label": "10"
-        },
-        {
           "id": "c10",
           "seme": "palla",
           "valore": 4,
           "label": "4"
+        },
+        {
+          "id": "c22",
+          "seme": "coppa",
+          "valore": 5,
+          "label": "5"
         }
       ]
     },
@@ -4948,7 +4948,7 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 0,
-        "contese": 5,
+        "contese": 6,
         "vinte": 6,
         "falli": 1,
         "ammonizioni": 0,
@@ -5240,9 +5240,25 @@
       {
         "msg": "🎙️ Diao serve Douvikas in Z1.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z1 superiore: Douvikas (CPU) contro Kalulu (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Douvikas gioca 10🧤 → seme guida: Guantone",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Kalulu risponde con 10🧤",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Douvikas 10🧤 vs Kalulu 10🧤 → PAREGGIO (Carte di pari valore)",
+        "classe": ""
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 129
+    "secondiTrascorsi": 135
   }
 }

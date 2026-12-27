@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:18:53.420Z",
+  "data": "2026-12-27T10:19:04.570Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3786,7 +3786,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366729415,
+    "timestamp": 1798366740566,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3806,16 +3806,16 @@
       }
     },
     "tempo": 1,
-    "mano": 13,
+    "mano": 14,
     "maxMani": 23,
     "punteggio": {
       "tu": 0,
       "cpu": 0
     },
-    "zonaPalla": 3,
+    "zonaPalla": 4,
     "possessore": "cpu",
-    "giocatorePalla": "cpu_6",
-    "metaContesa": "inf",
+    "giocatorePalla": "cpu_7",
+    "metaContesa": "sup",
     "mazzi": {
       "tu": [
         {
@@ -4027,12 +4027,6 @@
           "seme": "palla",
           "valore": 12,
           "label": "Q"
-        },
-        {
-          "id": "c37",
-          "seme": "guantone",
-          "valore": 3,
-          "label": "3"
         }
       ],
       "cpu": [
@@ -4239,12 +4233,6 @@
           "seme": "bandierina",
           "valore": 14,
           "label": "A"
-        },
-        {
-          "id": "c31",
-          "seme": "guantone",
-          "valore": 9,
-          "label": "9"
         }
       ]
     },
@@ -4327,6 +4315,12 @@
           "seme": "bandierina",
           "valore": 5,
           "label": "5"
+        },
+        {
+          "id": "c37",
+          "seme": "guantone",
+          "valore": 3,
+          "label": "3"
         }
       ],
       "cpu": [
@@ -4413,6 +4407,12 @@
           "seme": "guantone",
           "valore": 12,
           "label": "Q"
+        },
+        {
+          "id": "c31",
+          "seme": "guantone",
+          "valore": 9,
+          "label": "9"
         }
       ]
     },
@@ -4564,7 +4564,7 @@
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 8,
+          "stamina": 7,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4720,7 +4720,7 @@
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 8,
+          "stamina": 7,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -5016,8 +5016,8 @@
       "cpu": []
     },
     "streak": {
-      "tu": 2,
-      "cpu": 0
+      "tu": 0,
+      "cpu": 1
     },
     "statistiche": {
       "tu": {
@@ -5046,8 +5046,8 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 0,
-        "contese": 4,
-        "vinte": 1,
+        "contese": 5,
+        "vinte": 2,
         "falli": 4,
         "ammonizioni": 1,
         "espulsioni": 0,
@@ -5533,6 +5533,30 @@
       {
         "msg": "🧤 PARATA! Il portiere ferma Woltemade.",
         "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Z3 inferiore: Fitz-Jim (CPU) contro McKennie (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Fitz-Jim gioca 9🧤 → seme guida: Guantone",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ McKennie risponde con 3🧤",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Fitz-Jim 9🧤 vs McKennie 3🧤 → vince Fitz-Jim (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Fitz-Jim vince il contrasto in Z3 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Fitz-Jim serve Braganca in Z4.",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -5544,6 +5568,6 @@
         "entrante": "Fortini"
       }
     ],
-    "secondiTrascorsi": 220
+    "secondiTrascorsi": 232
   }
 }

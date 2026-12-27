@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T09:58:24.662Z",
+  "data": "2026-12-27T09:58:28.849Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3704,7 +3704,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365500659,
+    "timestamp": 1798365504846,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -4325,6 +4325,12 @@
           "seme": "palla",
           "valore": 4,
           "label": "4"
+        },
+        {
+          "id": "c44",
+          "seme": "bandierina",
+          "valore": 9,
+          "label": "9"
         }
       ]
     },
@@ -4381,12 +4387,6 @@
           "seme": "bandierina",
           "valore": 6,
           "label": "6"
-        },
-        {
-          "id": "c44",
-          "seme": "bandierina",
-          "valore": 9,
-          "label": "9"
         }
       ]
     },
@@ -4568,10 +4568,10 @@
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
-          "falli": 0,
-          "falliArea": 0,
+          "falli": 2,
+          "falliArea": 1,
           "ammonito": false,
           "espulso": false,
           "nome": "Chalobah"
@@ -4950,7 +4950,7 @@
         "rigori": 0,
         "contese": 7,
         "vinte": 6,
-        "falli": 4,
+        "falli": 5,
         "ammonizioni": 0,
         "espulsioni": 0,
         "sostituzioni": 0,
@@ -5456,9 +5456,21 @@
       {
         "msg": "🎙️ Woltemade gioca 6⚽ e impone il seme guida: Palla",
         "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Chalobah risponde con 9🚩 — FALLO!",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Woltemade 6⚽ vs Chalobah 9🚩 → vince Woltemade (Attaccante col seme guida)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🟨 Fallo di Chalobah (2 falli totali, 1 in area)",
+        "classe": "parata"
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 225
+    "secondiTrascorsi": 229
   }
 }

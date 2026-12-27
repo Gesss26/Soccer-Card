@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T11:00:42.941Z",
+  "data": "2026-12-27T11:00:48.391Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3855,7 +3855,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369238937,
+    "timestamp": 1798369244389,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3883,10 +3883,10 @@
       "tu": 0,
       "cpu": 1
     },
-    "zonaPalla": 5,
-    "possessore": "tu",
-    "giocatorePalla": "tu_9",
-    "metaContesa": "sup",
+    "zonaPalla": 4,
+    "possessore": "cpu",
+    "giocatorePalla": "cpu_4",
+    "metaContesa": "inf",
     "mazzi": {
       "tu": [
         {
@@ -5811,6 +5811,14 @@
       {
         "msg": "🎙️ Gaspar vince il contrasto in Z5 e RUBA PALLA!",
         "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ SCIVOLATA DI Gaspar AI DANNI DI Woltemade!",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Gaspar serve Gallo in Z4.",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -5829,6 +5837,6 @@
         "entrante": "Nico Gonzalez"
       }
     ],
-    "secondiTrascorsi": 332
+    "secondiTrascorsi": 337
   }
 }

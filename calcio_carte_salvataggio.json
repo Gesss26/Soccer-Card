@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:18:42.562Z",
+  "data": "2026-12-27T10:18:53.420Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3786,7 +3786,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366718559,
+    "timestamp": 1798366729415,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3812,10 +3812,10 @@
       "tu": 0,
       "cpu": 0
     },
-    "zonaPalla": 1,
-    "possessore": "tu",
-    "giocatorePalla": "tu_9",
-    "metaContesa": "sup",
+    "zonaPalla": 3,
+    "possessore": "cpu",
+    "giocatorePalla": "cpu_6",
+    "metaContesa": "inf",
     "mazzi": {
       "tu": [
         {
@@ -5041,7 +5041,7 @@
       "cpu": {
         "gol": 0,
         "tiri": 0,
-        "parate": 3,
+        "parate": 4,
         "angoli": 0,
         "pali": 0,
         "fuori": 0,
@@ -5517,6 +5517,22 @@
       {
         "msg": "🎙️ Miri al gruppo 2 → settori 2,3,5,6.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Portiere tira 4 → settori 5,6,8,9.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Portiere sceglie gruppo 4 → settori 5,6,8,9.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Tiro di Woltemade: dado 5 (casella 5).",
+        "classe": ""
+      },
+      {
+        "msg": "🧤 PARATA! Il portiere ferma Woltemade.",
+        "classe": "parata"
       }
     ],
     "cambi": [
@@ -5528,6 +5544,6 @@
         "entrante": "Fortini"
       }
     ],
-    "secondiTrascorsi": 210
+    "secondiTrascorsi": 220
   }
 }

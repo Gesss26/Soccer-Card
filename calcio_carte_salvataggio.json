@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:57:02.769Z",
+  "data": "2026-12-27T10:57:11.094Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3855,7 +3855,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369018768,
+    "timestamp": 1798369027090,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3877,7 +3877,7 @@
       }
     },
     "tempo": 1,
-    "mano": 7,
+    "mano": 8,
     "maxMani": 23,
     "punteggio": {
       "tu": 0,
@@ -4140,12 +4140,6 @@
           "seme": "bandierina",
           "valore": 9,
           "label": "9"
-        },
-        {
-          "id": "c30",
-          "seme": "guantone",
-          "valore": 10,
-          "label": "10"
         }
       ],
       "cpu": [
@@ -4400,12 +4394,6 @@
           "seme": "guantone",
           "valore": 13,
           "label": "K"
-        },
-        {
-          "id": "c51",
-          "seme": "bandierina",
-          "valore": 2,
-          "label": "2"
         }
       ]
     },
@@ -4446,6 +4434,12 @@
           "seme": "palla",
           "valore": 14,
           "label": "A"
+        },
+        {
+          "id": "c30",
+          "seme": "guantone",
+          "valore": 10,
+          "label": "10"
         }
       ],
       "cpu": [
@@ -4484,6 +4478,12 @@
           "seme": "palla",
           "valore": 5,
           "label": "5"
+        },
+        {
+          "id": "c36",
+          "seme": "guantone",
+          "valore": 4,
+          "label": "4"
         }
       ]
     },
@@ -4531,16 +4531,16 @@
           "label": "3"
         },
         {
-          "id": "c36",
-          "seme": "guantone",
-          "valore": 4,
-          "label": "4"
-        },
-        {
           "id": "c11",
           "seme": "palla",
           "valore": 3,
           "label": "3"
+        },
+        {
+          "id": "c51",
+          "seme": "bandierina",
+          "valore": 2,
+          "label": "2"
         }
       ]
     },
@@ -4622,7 +4622,7 @@
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4778,7 +4778,7 @@
           "zona": 3,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -5074,7 +5074,7 @@
       ]
     },
     "streak": {
-      "tu": 0,
+      "tu": 1,
       "cpu": 0
     },
     "statistiche": {
@@ -5087,7 +5087,7 @@
         "fuori": 0,
         "rigori": 0,
         "contese": 3,
-        "vinte": 3,
+        "vinte": 4,
         "falli": 1,
         "ammonizioni": 0,
         "espulsioni": 0,
@@ -5104,7 +5104,7 @@
         "pali": 1,
         "fuori": 0,
         "rigori": 1,
-        "contese": 3,
+        "contese": 4,
         "vinte": 3,
         "falli": 1,
         "ammonizioni": 0,
@@ -5335,9 +5335,29 @@
       {
         "msg": "🧤 PARATA! Il portiere ferma Woltemade.",
         "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Z3 superiore: Ilic (CPU) contro Douglas Luiz (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Ilic gioca 4🧤 → seme guida: Guantone",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Douglas Luiz risponde con 10🧤",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Ilic 4🧤 vs Douglas Luiz 10🧤 → vince Douglas Luiz (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Douglas Luiz vince il contrasto in Z3 e RUBA PALLA!",
+        "classe": "highlight"
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 111
+    "secondiTrascorsi": 120
   }
 }

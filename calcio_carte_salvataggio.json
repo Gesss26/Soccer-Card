@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:16:49.280Z",
+  "data": "2026-12-27T10:16:57.576Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3782,7 +3782,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366605280,
+    "timestamp": 1798366613570,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -4059,12 +4059,6 @@
           "seme": "coppa",
           "valore": 2,
           "label": "2"
-        },
-        {
-          "id": "c8",
-          "seme": "palla",
-          "valore": 6,
-          "label": "6"
         }
       ],
       "cpu": [
@@ -4313,12 +4307,6 @@
           "seme": "coppa",
           "valore": 5,
           "label": "5"
-        },
-        {
-          "id": "c26",
-          "seme": "guantone",
-          "valore": 14,
-          "label": "A"
         }
       ]
     },
@@ -4365,6 +4353,12 @@
           "seme": "guantone",
           "valore": 5,
           "label": "5"
+        },
+        {
+          "id": "c16",
+          "seme": "coppa",
+          "valore": 11,
+          "label": "J"
         }
       ],
       "cpu": [
@@ -4409,6 +4403,12 @@
           "seme": "coppa",
           "valore": 13,
           "label": "K"
+        },
+        {
+          "id": "c26",
+          "seme": "guantone",
+          "valore": 14,
+          "label": "A"
         }
       ]
     },
@@ -4443,10 +4443,10 @@
           "label": "5"
         },
         {
-          "id": "c16",
-          "seme": "coppa",
-          "valore": 11,
-          "label": "J"
+          "id": "c8",
+          "seme": "palla",
+          "valore": 6,
+          "label": "6"
         }
       ],
       "cpu": [
@@ -4604,7 +4604,7 @@
           "zona": 5,
           "ruolo": "ATT",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4648,10 +4648,10 @@
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 8,
           "staminaMax": 10,
-          "falli": 0,
-          "falliArea": 0,
+          "falli": 2,
+          "falliArea": 1,
           "ammonito": false,
           "espulso": false,
           "nome": "Coco"
@@ -4998,7 +4998,7 @@
       "cpu": []
     },
     "streak": {
-      "tu": 0,
+      "tu": 1,
       "cpu": 0
     },
     "statistiche": {
@@ -5010,8 +5010,8 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 0,
-        "contese": 4,
-        "vinte": 5,
+        "contese": 5,
+        "vinte": 6,
         "falli": 1,
         "ammonizioni": 0,
         "espulsioni": 0,
@@ -5030,7 +5030,7 @@
         "rigori": 0,
         "contese": 2,
         "vinte": 1,
-        "falli": 2,
+        "falli": 3,
         "ammonizioni": 0,
         "espulsioni": 0,
         "sostituzioni": 0,
@@ -5251,9 +5251,37 @@
       {
         "msg": "🎙️ Conceiçao serve Woltemade in Z1.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z1 superiore: Woltemade (TU) contro Coco (CPU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Woltemade gioca J🏆 e impone il seme guida: Coppa",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Coco risponde con A🧤 — FALLO!",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Woltemade J🏆 vs Coco A🧤 → vince Woltemade (Attaccante col seme guida)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🟨 Fallo di Coco (2 falli totali, 1 in area)",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Woltemade vince il contrasto in Z1 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "⚽ RIGORE per fallo del difensore in area!",
+        "classe": "goal"
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 96
+    "secondiTrascorsi": 105
   }
 }

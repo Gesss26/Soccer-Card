@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:59:10.935Z",
+  "data": "2026-12-27T10:59:19.336Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3855,7 +3855,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369146930,
+    "timestamp": 1798369155335,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3883,9 +3883,9 @@
       "tu": 0,
       "cpu": 0
     },
-    "zonaPalla": 5,
-    "possessore": "tu",
-    "giocatorePalla": "tu_10",
+    "zonaPalla": 3,
+    "possessore": "cpu",
+    "giocatorePalla": "cpu_6",
     "metaContesa": "inf",
     "mazzi": {
       "tu": [
@@ -5097,7 +5097,7 @@
       "cpu": {
         "gol": 0,
         "tiri": 3,
-        "parate": 1,
+        "parate": 2,
         "angoli": 0,
         "pali": 1,
         "fuori": 0,
@@ -5613,9 +5613,17 @@
       {
         "msg": "🎙️ Portiere sceglie gruppo 2 → settori 2,3,5,6.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Tiro di Kolo Muani: 9 + 9 + Q(12) = 30 → 3 (casella 3).",
+        "classe": ""
+      },
+      {
+        "msg": "🧤 PARATA! Il portiere ferma Kolo Muani.",
+        "classe": "parata"
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 240
+    "secondiTrascorsi": 248
   }
 }

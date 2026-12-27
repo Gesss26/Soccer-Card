@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:21:22.773Z",
+  "data": "2026-12-27T10:21:34.600Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3786,7 +3786,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366878768,
+    "timestamp": 1798366890597,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3806,16 +3806,16 @@
       }
     },
     "tempo": 2,
-    "mano": 2,
+    "mano": 3,
     "maxMani": 23,
     "punteggio": {
       "tu": 1,
       "cpu": 0
     },
-    "zonaPalla": 2,
+    "zonaPalla": 1,
     "possessore": "cpu",
-    "giocatorePalla": "cpu_pan_3_sost",
-    "metaContesa": "sup",
+    "giocatorePalla": "cpu_10",
+    "metaContesa": "inf",
     "mazzi": {
       "tu": [
         {
@@ -4255,6 +4255,12 @@
           "seme": "guantone",
           "valore": 6,
           "label": "6"
+        },
+        {
+          "id": "c51",
+          "seme": "bandierina",
+          "valore": 2,
+          "label": "2"
         }
       ],
       "cpu": [
@@ -4401,6 +4407,12 @@
           "seme": "guantone",
           "valore": 2,
           "label": "2"
+        },
+        {
+          "id": "c15",
+          "seme": "coppa",
+          "valore": 12,
+          "label": "Q"
         }
       ]
     },
@@ -4435,12 +4447,6 @@
           "seme": "bandierina",
           "valore": 10,
           "label": "10"
-        },
-        {
-          "id": "c51",
-          "seme": "bandierina",
-          "valore": 2,
-          "label": "2"
         }
       ],
       "cpu": [
@@ -4455,12 +4461,6 @@
           "seme": "bandierina",
           "valore": 2,
           "label": "2"
-        },
-        {
-          "id": "c15",
-          "seme": "coppa",
-          "valore": 12,
-          "label": "Q"
         },
         {
           "id": "c46",
@@ -4520,9 +4520,9 @@
           "zona": 2,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 7,
+          "stamina": 5,
           "staminaMax": 10,
-          "falli": 1,
+          "falli": 2,
           "falliArea": 0,
           "ammonito": false,
           "espulso": false,
@@ -4732,7 +4732,7 @@
           "zona": 4,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -5031,7 +5031,7 @@
     },
     "streak": {
       "tu": 0,
-      "cpu": 0
+      "cpu": 1
     },
     "statistiche": {
       "tu": {
@@ -5044,7 +5044,7 @@
         "rigori": 2,
         "contese": 14,
         "vinte": 19,
-        "falli": 2,
+        "falli": 3,
         "ammonizioni": 0,
         "espulsioni": 0,
         "sostituzioni": 0,
@@ -5065,8 +5065,8 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 0,
-        "contese": 9,
-        "vinte": 4,
+        "contese": 10,
+        "vinte": 5,
         "falli": 6,
         "ammonizioni": 1,
         "espulsioni": 0,
@@ -5880,6 +5880,38 @@
       {
         "msg": "🎙️ Fitz-Jim serve Gineitis in Z2.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z2 superiore: Gineitis (CPU) contro Lucumì (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Gineitis gioca Q🏆 → seme guida: Coppa",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Lucumì risponde con 2🚩 — FALLO!",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Gineitis Q🏆 vs Lucumì 2🚩 → vince Gineitis (Attaccante col seme guida)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🟨 Fallo di Lucumì (2 falli totali)",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Gineitis vince il contrasto in Z2 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🟨 Fallo del difensore fuori area — punizione (nessun rigore).",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Gineitis serve Simeone in Z1.",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -5898,6 +5930,6 @@
         "entrante": "Gineitis"
       }
     ],
-    "secondiTrascorsi": 370
+    "secondiTrascorsi": 382
   }
 }

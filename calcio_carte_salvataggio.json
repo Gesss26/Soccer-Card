@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T11:04:50.761Z",
+  "data": "2026-12-27T11:04:55.939Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3859,7 +3859,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369486759,
+    "timestamp": 1798369491930,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -4552,7 +4552,7 @@
           "zona": 0,
           "ruolo": "POR",
           "portiere": true,
-          "stamina": 8,
+          "stamina": 7,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -5163,7 +5163,7 @@
       },
       "cpu": {
         "gol": 2,
-        "tiri": 5,
+        "tiri": 6,
         "parate": 3,
         "angoli": 0,
         "pali": 1,
@@ -6449,6 +6449,14 @@
       {
         "msg": "🎙️ Geubbels vince il contrasto in Z5 e avanza!",
         "classe": "highlight"
+      },
+      {
+        "msg": "🧤 Vicario si prepara al tiro (stamina 7/10)",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Geubbels va al tiro!",
+        "classe": "highlight"
       }
     ],
     "cambi": [
@@ -6481,6 +6489,6 @@
         "entrante": "Siebert"
       }
     ],
-    "secondiTrascorsi": 579
+    "secondiTrascorsi": 585
   }
 }

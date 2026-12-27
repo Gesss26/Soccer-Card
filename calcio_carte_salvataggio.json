@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:25:13.209Z",
+  "data": "2026-12-27T10:25:22.652Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3786,7 +3786,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798367109208,
+    "timestamp": 1798367118649,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3806,7 +3806,7 @@
       }
     },
     "tempo": 2,
-    "mano": 16,
+    "mano": 17,
     "maxMani": 23,
     "punteggio": {
       "tu": 2,
@@ -3883,12 +3883,6 @@
           "seme": "guantone",
           "valore": 10,
           "label": "10"
-        },
-        {
-          "id": "c45",
-          "seme": "bandierina",
-          "valore": 8,
-          "label": "8"
         }
       ],
       "cpu": [
@@ -3949,12 +3943,6 @@
         {
           "id": "c17",
           "seme": "coppa",
-          "valore": 10,
-          "label": "10"
-        },
-        {
-          "id": "c30",
-          "seme": "guantone",
           "valore": 10,
           "label": "10"
         }
@@ -4183,6 +4171,12 @@
           "seme": "bandierina",
           "valore": 9,
           "label": "9"
+        },
+        {
+          "id": "c38",
+          "seme": "guantone",
+          "valore": 2,
+          "label": "2"
         }
       ],
       "cpu": [
@@ -4413,6 +4407,12 @@
           "seme": "bandierina",
           "valore": 13,
           "label": "K"
+        },
+        {
+          "id": "c30",
+          "seme": "guantone",
+          "valore": 10,
+          "label": "10"
         }
       ]
     },
@@ -4442,10 +4442,10 @@
           "label": "K"
         },
         {
-          "id": "c38",
-          "seme": "guantone",
-          "valore": 2,
-          "label": "2"
+          "id": "c45",
+          "seme": "bandierina",
+          "valore": 8,
+          "label": "8"
         }
       ],
       "cpu": [
@@ -4491,7 +4491,7 @@
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4759,7 +4759,7 @@
           "zona": 5,
           "ruolo": "ATT",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -5060,7 +5060,7 @@
     },
     "streak": {
       "tu": 0,
-      "cpu": 1
+      "cpu": 2
     },
     "statistiche": {
       "tu": {
@@ -5098,8 +5098,8 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 0,
-        "contese": 15,
-        "vinte": 8,
+        "contese": 16,
+        "vinte": 9,
         "falli": 8,
         "ammonizioni": 1,
         "espulsioni": 0,
@@ -6345,6 +6345,26 @@
       {
         "msg": "🎙️ Gineitis serve Vlasic in Z1.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z1 superiore: Vlasic (CPU) contro Kalulu (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Vlasic gioca 10🧤 → seme guida: Guantone",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Kalulu risponde con 2🧤",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Vlasic 10🧤 vs Kalulu 2🧤 → vince Vlasic (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Vlasic vince il contrasto in Z1 e avanza!",
+        "classe": "highlight"
       }
     ],
     "cambi": [
@@ -6377,6 +6397,6 @@
         "entrante": "Cambiaso"
       }
     ],
-    "secondiTrascorsi": 600
+    "secondiTrascorsi": 610
   }
 }

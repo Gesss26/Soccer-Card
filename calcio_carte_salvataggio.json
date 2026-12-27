@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:00:39.668Z",
+  "data": "2026-12-27T10:00:56.661Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3704,7 +3704,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365635662,
+    "timestamp": 1798365652658,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3724,16 +3724,16 @@
       }
     },
     "tempo": 2,
-    "mano": 2,
+    "mano": 3,
     "maxMani": 23,
     "punteggio": {
       "tu": 1,
       "cpu": 1
     },
-    "zonaPalla": 4,
+    "zonaPalla": 5,
     "possessore": "cpu",
-    "giocatorePalla": "cpu_7",
-    "metaContesa": "sup",
+    "giocatorePalla": "cpu_10",
+    "metaContesa": "inf",
     "mazzi": {
       "tu": [
         {
@@ -3885,12 +3885,6 @@
           "seme": "guantone",
           "valore": 8,
           "label": "8"
-        },
-        {
-          "id": "c36",
-          "seme": "guantone",
-          "valore": 4,
-          "label": "4"
         }
       ],
       "cpu": [
@@ -4043,12 +4037,6 @@
           "seme": "guantone",
           "valore": 5,
           "label": "5"
-        },
-        {
-          "id": "c49",
-          "seme": "bandierina",
-          "valore": 4,
-          "label": "4"
         }
       ]
     },
@@ -4185,6 +4173,12 @@
           "seme": "palla",
           "valore": 2,
           "label": "2"
+        },
+        {
+          "id": "c19",
+          "seme": "coppa",
+          "valore": 8,
+          "label": "8"
         }
       ],
       "cpu": [
@@ -4319,6 +4313,18 @@
           "seme": "coppa",
           "valore": 4,
           "label": "4"
+        },
+        {
+          "id": "c16",
+          "seme": "coppa",
+          "valore": 11,
+          "label": "J"
+        },
+        {
+          "id": "c20",
+          "seme": "coppa",
+          "valore": 7,
+          "label": "7"
         }
       ]
     },
@@ -4337,12 +4343,6 @@
     "mani": {
       "tu": [
         {
-          "id": "c19",
-          "seme": "coppa",
-          "valore": 8,
-          "label": "8"
-        },
-        {
           "id": "c18",
           "seme": "coppa",
           "valore": 9,
@@ -4359,6 +4359,12 @@
           "seme": "bandierina",
           "valore": 8,
           "label": "8"
+        },
+        {
+          "id": "c36",
+          "seme": "guantone",
+          "valore": 4,
+          "label": "4"
         }
       ],
       "cpu": [
@@ -4375,16 +4381,10 @@
           "label": "2"
         },
         {
-          "id": "c20",
-          "seme": "coppa",
-          "valore": 7,
-          "label": "7"
-        },
-        {
-          "id": "c16",
-          "seme": "coppa",
-          "valore": 11,
-          "label": "J"
+          "id": "c49",
+          "seme": "bandierina",
+          "valore": 4,
+          "label": "4"
         }
       ]
     },
@@ -4438,7 +4438,7 @@
           "zona": 2,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 7,
+          "stamina": 6,
           "staminaMax": 10,
           "falli": 2,
           "falliArea": 0,
@@ -4650,7 +4650,7 @@
           "zona": 4,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 8,
+          "stamina": 7,
           "staminaMax": 10,
           "falli": 1,
           "falliArea": 0,
@@ -4915,7 +4915,7 @@
     },
     "streak": {
       "tu": 0,
-      "cpu": 0
+      "cpu": 1
     },
     "statistiche": {
       "tu": {
@@ -4949,8 +4949,8 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 0,
-        "contese": 12,
-        "vinte": 8,
+        "contese": 13,
+        "vinte": 9,
         "falli": 7,
         "ammonizioni": 0,
         "espulsioni": 0,
@@ -5749,9 +5749,37 @@
       {
         "msg": "🎙️ Z4 superiore: Diao (CPU) contro Lucumì (TU).",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Diao gioca J🏆 → seme guida: Coppa",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Lucumì risponde con 8🏆",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Diao J🏆 vs Lucumì 8🏆 → vince Diao (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Diao vince il contrasto in Z4 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Diao serve Baturina in Z5.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Z5 inferiore: Baturina (CPU) contro Bremer (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Baturina gioca 7🏆 → seme guida: Coppa",
+        "classe": "highlight"
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 360
+    "secondiTrascorsi": 375
   }
 }

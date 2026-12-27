@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:24:12.566Z",
+  "data": "2026-12-27T10:24:27.567Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3786,7 +3786,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798367048562,
+    "timestamp": 1798367063561,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3809,7 +3809,7 @@
     "mano": 12,
     "maxMani": 23,
     "punteggio": {
-      "tu": 1,
+      "tu": 2,
       "cpu": 0
     },
     "zonaPalla": 5,
@@ -4633,7 +4633,7 @@
           "zona": 0,
           "ruolo": "POR",
           "portiere": true,
-          "stamina": 7,
+          "stamina": 6,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -5064,8 +5064,8 @@
     },
     "statistiche": {
       "tu": {
-        "gol": 1,
-        "tiri": 6,
+        "gol": 2,
+        "tiri": 7,
         "parate": 0,
         "angoli": 0,
         "pali": 0,
@@ -5083,6 +5083,10 @@
           {
             "nome": "Kolo Muani",
             "minuto": 36
+          },
+          {
+            "nome": "Kolo Muani",
+            "minuto": 67
           }
         ]
       },
@@ -6217,6 +6221,42 @@
       {
         "msg": "🎙️ Kolo Muani vince il contrasto in Z5 e avanza!",
         "classe": "highlight"
+      },
+      {
+        "msg": "🧤 Lucas Perri si prepara al tiro (stamina 6/10)",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Kolo Muani va al tiro!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Miri al gruppo 2 → settori 2,3,5,6.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Portiere tira 3 → settori 4,5,7,8.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Portiere sceglie gruppo 3 → settori 4,5,7,8.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Tiro di Kolo Muani: dado 6 (casella 6).",
+        "classe": ""
+      },
+      {
+        "msg": "⚽ GOOOAL! Kolo Muani batte il portiere!",
+        "classe": "goal"
+      },
+      {
+        "msg": "⚽ GOAL di Kolo Muani al 67'!",
+        "classe": "goal"
+      },
+      {
+        "msg": "🎙️ Kolo Muani esulta! TU 2-0 CPU.",
+        "classe": "goal"
       }
     ],
     "cambi": [
@@ -6249,6 +6289,6 @@
         "entrante": "Cambiaso"
       }
     ],
-    "secondiTrascorsi": 540
+    "secondiTrascorsi": 555
   }
 }

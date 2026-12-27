@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T11:01:58.829Z",
+  "data": "2026-12-27T11:02:05.554Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3855,7 +3855,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369314826,
+    "timestamp": 1798369321552,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3877,15 +3877,15 @@
       }
     },
     "tempo": 2,
-    "mano": 3,
+    "mano": 4,
     "maxMani": 23,
     "punteggio": {
       "tu": 1,
       "cpu": 1
     },
-    "zonaPalla": 1,
-    "possessore": "tu",
-    "giocatorePalla": "tu_9",
+    "zonaPalla": 4,
+    "possessore": "cpu",
+    "giocatorePalla": "cpu_7",
     "metaContesa": "sup",
     "mazzi": {
       "tu": [
@@ -6009,6 +6009,22 @@
       {
         "msg": "⚽ GOOOAL! Woltemade batte il portiere!",
         "classe": "goal"
+      },
+      {
+        "msg": "⚽ GOAL di Woltemade al 49'!",
+        "classe": "goal"
+      },
+      {
+        "msg": "🎙️ Woltemade esulta! TU 1-1 CPU.",
+        "classe": "goal"
+      },
+      {
+        "msg": "🎙️ Calcio d'inizio! CPU batte dal centro con Ngom.",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Ngom serve Coulibaly in Z4.",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -6034,6 +6050,6 @@
         "entrante": "Berisha"
       }
     ],
-    "secondiTrascorsi": 407
+    "secondiTrascorsi": 414
   }
 }

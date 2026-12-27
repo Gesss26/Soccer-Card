@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T09:59:09.659Z",
+  "data": "2026-12-27T09:59:14.578Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3704,7 +3704,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365545657,
+    "timestamp": 1798365550574,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3724,7 +3724,7 @@
       }
     },
     "tempo": 1,
-    "mano": 18,
+    "mano": 19,
     "maxMani": 23,
     "punteggio": {
       "tu": 0,
@@ -4215,6 +4215,12 @@
           "seme": "coppa",
           "valore": 4,
           "label": "4"
+        },
+        {
+          "id": "c28",
+          "seme": "guantone",
+          "valore": 12,
+          "label": "Q"
         }
       ],
       "cpu": [
@@ -4345,12 +4351,6 @@
     "mani": {
       "tu": [
         {
-          "id": "c28",
-          "seme": "guantone",
-          "valore": 12,
-          "label": "Q"
-        },
-        {
           "id": "c5",
           "seme": "palla",
           "valore": 9,
@@ -4426,7 +4426,7 @@
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4694,7 +4694,7 @@
           "zona": 5,
           "ruolo": "ATT",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4918,8 +4918,8 @@
       "cpu": []
     },
     "streak": {
-      "tu": 0,
-      "cpu": 2
+      "tu": 1,
+      "cpu": 0
     },
     "statistiche": {
       "tu": {
@@ -4931,7 +4931,7 @@
         "fuori": 1,
         "rigori": 2,
         "contese": 8,
-        "vinte": 9,
+        "vinte": 10,
         "falli": 4,
         "ammonizioni": 0,
         "espulsioni": 0,
@@ -5564,9 +5564,21 @@
       {
         "msg": "🎙️ Baturina gioca J🧤 → seme guida: Guantone",
         "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Bremer risponde con Q🧤",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Baturina J🧤 vs Bremer Q🧤 → vince Bremer (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Bremer vince il contrasto in Z1 e RUBA PALLA!",
+        "classe": "highlight"
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 270
+    "secondiTrascorsi": 274
   }
 }

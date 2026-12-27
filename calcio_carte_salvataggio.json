@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:17:50.408Z",
+  "data": "2026-12-27T10:17:57.565Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3782,7 +3782,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366666404,
+    "timestamp": 1798366673560,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -4633,7 +4633,7 @@
           "zona": 0,
           "ruolo": "POR",
           "portiere": true,
-          "stamina": 8,
+          "stamina": 7,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -5004,7 +5004,7 @@
     "statistiche": {
       "tu": {
         "gol": 0,
-        "tiri": 2,
+        "tiri": 3,
         "parate": 0,
         "angoli": 0,
         "pali": 0,
@@ -5379,9 +5379,29 @@
       {
         "msg": "🎙️ Woltemade vince il contrasto in Z1 e avanza!",
         "classe": "highlight"
+      },
+      {
+        "msg": "🧤 Lucas Perri si prepara al tiro (stamina 7/10)",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Woltemade va al tiro!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Miri al gruppo 4 → settori 5,6,8,9.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Portiere tira 2 → settori 2,3,5,6.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Portiere sceglie gruppo 2 → settori 2,3,5,6.",
+        "classe": ""
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 157
+    "secondiTrascorsi": 165
   }
 }

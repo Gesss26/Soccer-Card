@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T09:56:39.666Z",
+  "data": "2026-12-27T09:56:49.252Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3704,7 +3704,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798365395661,
+    "timestamp": 1798365405248,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3724,15 +3724,15 @@
       }
     },
     "tempo": 1,
-    "mano": 9,
+    "mano": 10,
     "maxMani": 23,
     "punteggio": {
       "tu": 0,
       "cpu": 1
     },
-    "zonaPalla": 2,
+    "zonaPalla": 1,
     "possessore": "cpu",
-    "giocatorePalla": "cpu_7",
+    "giocatorePalla": "cpu_9",
     "metaContesa": "sup",
     "mazzi": {
       "tu": [
@@ -4281,6 +4281,12 @@
           "seme": "coppa",
           "valore": 2,
           "label": "2"
+        },
+        {
+          "id": "c49",
+          "seme": "bandierina",
+          "valore": 4,
+          "label": "4"
         }
       ],
       "cpu": [
@@ -4346,12 +4352,6 @@
     ],
     "mani": {
       "tu": [
-        {
-          "id": "c49",
-          "seme": "bandierina",
-          "valore": 4,
-          "label": "4"
-        },
         {
           "id": "c31",
           "seme": "guantone",
@@ -4442,9 +4442,9 @@
           "zona": 2,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 8,
+          "stamina": 6,
           "staminaMax": 10,
-          "falli": 1,
+          "falli": 2,
           "falliArea": 0,
           "ammonito": false,
           "espulso": false,
@@ -4654,7 +4654,7 @@
           "zona": 4,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4919,7 +4919,7 @@
     },
     "streak": {
       "tu": 0,
-      "cpu": 1
+      "cpu": 2
     },
     "statistiche": {
       "tu": {
@@ -4932,7 +4932,7 @@
         "rigori": 1,
         "contese": 3,
         "vinte": 2,
-        "falli": 2,
+        "falli": 3,
         "ammonizioni": 0,
         "espulsioni": 0,
         "sostituzioni": 0,
@@ -4949,7 +4949,7 @@
         "fuori": 0,
         "rigori": 0,
         "contese": 5,
-        "vinte": 5,
+        "vinte": 6,
         "falli": 1,
         "ammonizioni": 0,
         "espulsioni": 0,
@@ -5216,9 +5216,33 @@
       {
         "msg": "🎙️ Diao gioca J⚽ → seme guida: Palla",
         "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Lucumì risponde con 4🚩 — FALLO!",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Diao J⚽ vs Lucumì 4🚩 → vince Diao (Attaccante col seme guida)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🟨 Fallo di Lucumì (2 falli totali)",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Diao vince il contrasto in Z2 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🟨 Fallo del difensore fuori area — punizione (nessun rigore).",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Diao serve Douvikas in Z1.",
+        "classe": ""
       }
     ],
     "cambi": [],
-    "secondiTrascorsi": 120
+    "secondiTrascorsi": 129
   }
 }

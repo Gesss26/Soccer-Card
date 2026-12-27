@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:24:04.846Z",
+  "data": "2026-12-27T10:24:12.566Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3786,7 +3786,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798367040844,
+    "timestamp": 1798367048562,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3806,7 +3806,7 @@
       }
     },
     "tempo": 2,
-    "mano": 11,
+    "mano": 12,
     "maxMani": 23,
     "punteggio": {
       "tu": 1,
@@ -3907,12 +3907,6 @@
           "seme": "bandierina",
           "valore": 9,
           "label": "9"
-        },
-        {
-          "id": "c17",
-          "seme": "coppa",
-          "valore": 10,
-          "label": "10"
         }
       ],
       "cpu": [
@@ -3999,12 +3993,6 @@
           "seme": "bandierina",
           "valore": 12,
           "label": "Q"
-        },
-        {
-          "id": "c37",
-          "seme": "guantone",
-          "valore": 3,
-          "label": "3"
         }
       ]
     },
@@ -4207,6 +4195,12 @@
           "seme": "guantone",
           "valore": 8,
           "label": "8"
+        },
+        {
+          "id": "c17",
+          "seme": "coppa",
+          "valore": 10,
+          "label": "10"
         }
       ],
       "cpu": [
@@ -4413,6 +4407,12 @@
           "seme": "bandierina",
           "valore": 9,
           "label": "9"
+        },
+        {
+          "id": "c24",
+          "seme": "coppa",
+          "valore": 3,
+          "label": "3"
         }
       ]
     },
@@ -4450,12 +4450,6 @@
       ],
       "cpu": [
         {
-          "id": "c24",
-          "seme": "coppa",
-          "valore": 3,
-          "label": "3"
-        },
-        {
           "id": "c25",
           "seme": "coppa",
           "valore": 2,
@@ -4466,6 +4460,12 @@
           "seme": "bandierina",
           "valore": 4,
           "label": "4"
+        },
+        {
+          "id": "c37",
+          "seme": "guantone",
+          "valore": 3,
+          "label": "3"
         }
       ]
     },
@@ -4617,7 +4617,7 @@
           "zona": 5,
           "ruolo": "ATT",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4661,7 +4661,7 @@
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 8,
+          "stamina": 7,
           "staminaMax": 10,
           "falli": 2,
           "falliArea": 1,
@@ -5059,7 +5059,7 @@
       "cpu": []
     },
     "streak": {
-      "tu": 0,
+      "tu": 1,
       "cpu": 0
     },
     "statistiche": {
@@ -5071,8 +5071,8 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 3,
-        "contese": 20,
-        "vinte": 27,
+        "contese": 21,
+        "vinte": 28,
         "falli": 3,
         "ammonizioni": 0,
         "espulsioni": 0,
@@ -6197,6 +6197,26 @@
       {
         "msg": "🎙️ Conceiçao serve Kolo Muani in Z5.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z5 inferiore: Kolo Muani (TU) contro Comert (CPU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Kolo Muani gioca 10🏆 e impone il seme guida: Coppa",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Comert risponde con 3🏆",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Kolo Muani 10🏆 vs Comert 3🏆 → vince Kolo Muani (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Kolo Muani vince il contrasto in Z5 e avanza!",
+        "classe": "highlight"
       }
     ],
     "cambi": [
@@ -6229,6 +6249,6 @@
         "entrante": "Cambiaso"
       }
     ],
-    "secondiTrascorsi": 532
+    "secondiTrascorsi": 540
   }
 }

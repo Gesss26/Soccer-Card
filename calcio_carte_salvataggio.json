@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T11:07:10.933Z",
+  "data": "2026-12-27T11:07:20.728Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3859,7 +3859,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369626925,
+    "timestamp": 1798369636726,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3884,7 +3884,7 @@
     "mano": 24,
     "maxMani": 23,
     "punteggio": {
-      "tu": 2,
+      "tu": 3,
       "cpu": 2
     },
     "zonaPalla": 1,
@@ -5124,8 +5124,7 @@
     "tuECasa": true,
     "bonus": {
       "tu": [
-        "parata-super",
-        "gol-super"
+        "parata-super"
       ],
       "cpu": []
     },
@@ -5135,7 +5134,7 @@
     },
     "statistiche": {
       "tu": {
-        "gol": 2,
+        "gol": 3,
         "tiri": 7,
         "parate": 3,
         "angoli": 0,
@@ -5149,7 +5148,7 @@
         "espulsioni": 0,
         "sostituzioni": 2,
         "bonusGuadagnati": 6,
-        "bonusUsati": 3,
+        "bonusUsati": 4,
         "marcatori": [
           {
             "nome": "Woltemade",
@@ -5158,6 +5157,10 @@
           {
             "nome": "Kolo Muani",
             "minuto": 65
+          },
+          {
+            "nome": "Woltemade",
+            "minuto": 90
           }
         ]
       },
@@ -6769,6 +6772,14 @@
       {
         "msg": "🎙️ Woltemade va al tiro!",
         "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Tiro di Woltemade: 6 + 6 + J(11) + 3 = 26 → 8 (casella 8).",
+        "classe": ""
+      },
+      {
+        "msg": "⚽ GOOOAL! Woltemade batte il portiere!",
+        "classe": "goal"
       }
     ],
     "cambi": [
@@ -6801,6 +6812,6 @@
         "entrante": "Siebert"
       }
     ],
-    "secondiTrascorsi": 720
+    "secondiTrascorsi": 729
   }
 }

@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T11:02:55.940Z",
+  "data": "2026-12-27T11:03:10.931Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3855,7 +3855,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798369371935,
+    "timestamp": 1798369386927,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3877,15 +3877,15 @@
       }
     },
     "tempo": 2,
-    "mano": 7,
+    "mano": 8,
     "maxMani": 23,
     "punteggio": {
       "tu": 1,
       "cpu": 2
     },
-    "zonaPalla": 2,
+    "zonaPalla": 1,
     "possessore": "tu",
-    "giocatorePalla": "tu_7",
+    "giocatorePalla": "tu_9",
     "metaContesa": "sup",
     "mazzi": {
       "tu": [
@@ -3996,24 +3996,6 @@
           "seme": "bandierina",
           "valore": 13,
           "label": "K"
-        },
-        {
-          "id": "c49",
-          "seme": "bandierina",
-          "valore": 4,
-          "label": "4"
-        },
-        {
-          "id": "c14",
-          "seme": "coppa",
-          "valore": 13,
-          "label": "K"
-        },
-        {
-          "id": "c33",
-          "seme": "guantone",
-          "valore": 7,
-          "label": "7"
         }
       ],
       "cpu": [
@@ -4124,24 +4106,6 @@
           "seme": "coppa",
           "valore": 12,
           "label": "Q"
-        },
-        {
-          "id": "c5",
-          "seme": "palla",
-          "valore": 9,
-          "label": "9"
-        },
-        {
-          "id": "c3",
-          "seme": "palla",
-          "valore": 11,
-          "label": "J"
-        },
-        {
-          "id": "c30",
-          "seme": "guantone",
-          "valore": 10,
-          "label": "10"
         }
       ]
     },
@@ -4320,6 +4284,12 @@
           "seme": "coppa",
           "valore": 6,
           "label": "6"
+        },
+        {
+          "id": "c5",
+          "seme": "palla",
+          "valore": 9,
+          "label": "9"
         }
       ],
       "cpu": [
@@ -4496,6 +4466,12 @@
           "seme": "coppa",
           "valore": 6,
           "label": "6"
+        },
+        {
+          "id": "c50",
+          "seme": "bandierina",
+          "valore": 3,
+          "label": "3"
         }
       ]
     },
@@ -4514,16 +4490,28 @@
     "mani": {
       "tu": [
         {
-          "id": "c5",
-          "seme": "palla",
-          "valore": 9,
-          "label": "9"
-        },
-        {
           "id": "c11",
           "seme": "palla",
           "valore": 3,
           "label": "3"
+        },
+        {
+          "id": "c33",
+          "seme": "guantone",
+          "valore": 7,
+          "label": "7"
+        },
+        {
+          "id": "c14",
+          "seme": "coppa",
+          "valore": 13,
+          "label": "K"
+        },
+        {
+          "id": "c49",
+          "seme": "bandierina",
+          "valore": 4,
+          "label": "4"
         }
       ],
       "cpu": [
@@ -4534,10 +4522,22 @@
           "label": "2"
         },
         {
-          "id": "c50",
-          "seme": "bandierina",
-          "valore": 3,
-          "label": "3"
+          "id": "c30",
+          "seme": "guantone",
+          "valore": 10,
+          "label": "10"
+        },
+        {
+          "id": "c3",
+          "seme": "palla",
+          "valore": 11,
+          "label": "J"
+        },
+        {
+          "id": "c5",
+          "seme": "palla",
+          "valore": 9,
+          "label": "9"
         }
       ]
     },
@@ -4647,7 +4647,7 @@
           "zona": 4,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 8,
           "staminaMax": 10,
           "falli": 1,
           "falliArea": 0,
@@ -4747,9 +4747,9 @@
           "zona": 2,
           "ruolo": "CEN",
           "portiere": false,
-          "stamina": 9,
+          "stamina": 7,
           "staminaMax": 10,
-          "falli": 0,
+          "falli": 1,
           "falliArea": 0,
           "ammonito": false,
           "espulso": false,
@@ -5114,8 +5114,8 @@
       "cpu": []
     },
     "streak": {
-      "tu": 0,
-      "cpu": 2
+      "tu": 1,
+      "cpu": 0
     },
     "statistiche": {
       "tu": {
@@ -5126,8 +5126,8 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 1,
-        "contese": 14,
-        "vinte": 12,
+        "contese": 15,
+        "vinte": 13,
         "falli": 6,
         "ammonizioni": 1,
         "espulsioni": 0,
@@ -5151,7 +5151,7 @@
         "rigori": 2,
         "contese": 14,
         "vinte": 15,
-        "falli": 4,
+        "falli": 5,
         "ammonizioni": 0,
         "espulsioni": 0,
         "sostituzioni": 1,
@@ -6145,6 +6145,38 @@
       {
         "msg": "🎙️ Conceiçao 6🏆 vs D. Veiga 6🏆 → PAREGGIO (Entrambi col seme — pari valore)",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Conceiçao gioca 9⚽",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ D. Veiga risponde con 3🚩 — FALLO!",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Conceiçao 9⚽ vs D. Veiga 3🚩 → vince Conceiçao (Nessuno ha il seme — valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🟨 Fallo di D. Veiga (1 falli totali)",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Conceiçao vince il contrasto in Z2 e avanza!",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🟨 Fallo del difensore fuori area — punizione (nessun rigore).",
+        "classe": "parata"
+      },
+      {
+        "msg": "🎙️ Conceiçao serve Woltemade in Z1.",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Z1 superiore: Woltemade (TU) contro Gaspar (CPU).",
+        "classe": ""
       }
     ],
     "cambi": [
@@ -6170,6 +6202,6 @@
         "entrante": "Berisha"
       }
     ],
-    "secondiTrascorsi": 465
+    "secondiTrascorsi": 480
   }
 }

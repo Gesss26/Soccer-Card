@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "data": "2026-12-27T10:21:34.600Z",
+  "data": "2026-12-27T10:21:42.575Z",
   "ammonizioni": {
     "versione": 1,
     "stagione": "2026/27",
@@ -3786,7 +3786,7 @@
   },
   "partitaInCorso": {
     "versione": 2,
-    "timestamp": 1798366890597,
+    "timestamp": 1798366898565,
     "difficolta": "normale",
     "tipoPartita": "1P",
     "squadraTU": "juventus",
@@ -3806,16 +3806,16 @@
       }
     },
     "tempo": 2,
-    "mano": 3,
+    "mano": 4,
     "maxMani": 23,
     "punteggio": {
       "tu": 1,
       "cpu": 0
     },
-    "zonaPalla": 1,
-    "possessore": "cpu",
-    "giocatorePalla": "cpu_10",
-    "metaContesa": "inf",
+    "zonaPalla": 2,
+    "possessore": "tu",
+    "giocatorePalla": "tu_3",
+    "metaContesa": "sup",
     "mazzi": {
       "tu": [
         {
@@ -3961,12 +3961,6 @@
           "seme": "bandierina",
           "valore": 6,
           "label": "6"
-        },
-        {
-          "id": "c26",
-          "seme": "guantone",
-          "valore": 14,
-          "label": "A"
         }
       ],
       "cpu": [
@@ -4107,12 +4101,6 @@
           "seme": "palla",
           "valore": 6,
           "label": "6"
-        },
-        {
-          "id": "c29",
-          "seme": "guantone",
-          "valore": 11,
-          "label": "J"
         }
       ]
     },
@@ -4261,6 +4249,12 @@
           "seme": "bandierina",
           "valore": 2,
           "label": "2"
+        },
+        {
+          "id": "c28",
+          "seme": "guantone",
+          "valore": 12,
+          "label": "Q"
         }
       ],
       "cpu": [
@@ -4413,6 +4407,12 @@
           "seme": "coppa",
           "valore": 12,
           "label": "Q"
+        },
+        {
+          "id": "c29",
+          "seme": "guantone",
+          "valore": 11,
+          "label": "J"
         }
       ]
     },
@@ -4437,16 +4437,16 @@
           "label": "K"
         },
         {
-          "id": "c28",
-          "seme": "guantone",
-          "valore": 12,
-          "label": "Q"
-        },
-        {
           "id": "c43",
           "seme": "bandierina",
           "valore": 10,
           "label": "10"
+        },
+        {
+          "id": "c26",
+          "seme": "guantone",
+          "valore": 14,
+          "label": "A"
         }
       ],
       "cpu": [
@@ -4506,7 +4506,7 @@
           "zona": 1,
           "ruolo": "DIF",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -4774,7 +4774,7 @@
           "zona": 5,
           "ruolo": "ATT",
           "portiere": false,
-          "stamina": 10,
+          "stamina": 9,
           "staminaMax": 10,
           "falli": 0,
           "falliArea": 0,
@@ -5030,8 +5030,8 @@
       "cpu": []
     },
     "streak": {
-      "tu": 0,
-      "cpu": 1
+      "tu": 1,
+      "cpu": 0
     },
     "statistiche": {
       "tu": {
@@ -5043,7 +5043,7 @@
         "fuori": 0,
         "rigori": 2,
         "contese": 14,
-        "vinte": 19,
+        "vinte": 20,
         "falli": 3,
         "ammonizioni": 0,
         "espulsioni": 0,
@@ -5065,7 +5065,7 @@
         "pali": 0,
         "fuori": 0,
         "rigori": 0,
-        "contese": 10,
+        "contese": 11,
         "vinte": 5,
         "falli": 6,
         "ammonizioni": 1,
@@ -5912,6 +5912,26 @@
       {
         "msg": "🎙️ Gineitis serve Simeone in Z1.",
         "classe": ""
+      },
+      {
+        "msg": "🎙️ Z1 inferiore: Simeone (CPU) contro Bremer (TU).",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Simeone gioca J🧤 → seme guida: Guantone",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Bremer risponde con Q🧤",
+        "classe": ""
+      },
+      {
+        "msg": "🎙️ Simeone J🧤 vs Bremer Q🧤 → vince Bremer (Valore più alto)",
+        "classe": "highlight"
+      },
+      {
+        "msg": "🎙️ Bremer vince il contrasto in Z1 e RUBA PALLA!",
+        "classe": "highlight"
       }
     ],
     "cambi": [
@@ -5930,6 +5950,6 @@
         "entrante": "Gineitis"
       }
     ],
-    "secondiTrascorsi": 382
+    "secondiTrascorsi": 390
   }
 }
